@@ -85,7 +85,7 @@ Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in 
 
 **Entschieden (15.12.2026): Maschinenmorgen.** Die Zukunft der Maschinen; das Thema ist sofort klar und klingt nach Geschichten.
 
-- Wunsch-Handle: **@maschinenmorgen**. Am 15.12.2026 war unter youtube.com/@maschinenmorgen kein Kanal zu finden (404). Frei ist er erst sicher, wenn er beim Anlegen reserviert ist.
+- Kanal angelegt am 15.12.2026: **@maschinenmorgen**, https://www.youtube.com/@maschinenmorgen (Kanal-ID UCL1UsSzqqS6VlqSKgs7dxJg).
 - Ähnlich klingender Kanal: „HOSE&SPÖRRLE: Mensch. Maschine. Morgen.“ – anderer Name, keine Verwechslungsgefahr, aber im Blick behalten.
 - Domain und Marke sind noch nicht geprüft.
 - Untertitel: *„Maschinenmorgen: Robotik & Zukunft, verständlich gezeichnet."*

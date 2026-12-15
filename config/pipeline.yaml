@@ -3,7 +3,8 @@
 channel:
   language: de
   name: Maschinenmorgen   # entschieden 15.12.2026
-  handle: "@maschinenmorgen"  # beim Anlegen des Kanals reservieren
+  handle: "@maschinenmorgen"
+  channel_id: UCL1UsSzqqS6VlqSKgs7dxJg   # angelegt 15.12.2026
   cadence:
     longform_per_week: 2
     shorts_per_longform: 3
