@@ -15,6 +15,7 @@ import json
 import os
 import pathlib
 import time
+import urllib.error
 import urllib.request
 import uuid
 
@@ -44,6 +45,9 @@ SCENES = [
     "Two stacks of paper: a huge stack marked with an eye symbol, a tiny stack with a hand symbol.",
     f"{MASCOT} waves next to a tall humanoid robot, both standing on a simple ground line.",
 ]
+
+
+USER_AGENT = "robotik-zukunft-pipeline/0.1 (+https://github.com/rp-ka/robotik-zukunft-pipeline)"
 
 
 def load_env():
@@ -77,14 +81,20 @@ def higgsfield_credentials():
 
 def http(method, url, headers, body=None, timeout=60):
     data = json.dumps(body).encode() if body is not None else None
+    headers = {"User-Agent": USER_AGENT, "Accept": "application/json", **headers}
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read().decode())
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        detail = e.read().decode(errors="replace")[:500]
+        raise RuntimeError(f"HTTP {e.code} bei {url}: {detail}") from None
 
 
 def download(url, path):
     path.parent.mkdir(parents=True, exist_ok=True)
-    with urllib.request.urlopen(url, timeout=120) as r:
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(req, timeout=120) as r:
         path.write_bytes(r.read())
 
 
@@ -129,6 +139,7 @@ def write_index(providers):
         )
         rows.append(f"<tr><td>{i}. {scene}</td>{cells}</tr>")
     head = "".join(f"<th>{p}</th>" for p in providers)
+    OUT.mkdir(parents=True, exist_ok=True)
     OUT.joinpath("index.html").write_text(
         "<!doctype html><meta charset='utf-8'><title>Stiltest Tusche & Neon</title>"
         "<style>body{font-family:sans-serif}td{vertical-align:top;padding:6px}</style>"
