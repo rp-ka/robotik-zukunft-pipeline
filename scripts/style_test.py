@@ -49,11 +49,30 @@ SCENES = [
 def load_env():
     env_file = ROOT / ".env"
     if env_file.exists():
-        for line in env_file.read_text().splitlines():
+        for line in env_file.read_text(encoding="utf-8-sig").splitlines():
             line = line.strip()
+            if line.startswith("export "):
+                line = line[7:].strip()
             if line and not line.startswith("#") and "=" in line:
                 k, v = line.split("=", 1)
-                os.environ.setdefault(k.strip(), v.strip())
+                v = v.strip().strip('"').strip("'")
+                if v:
+                    os.environ.setdefault(k.strip(), v)
+
+
+def higgsfield_credentials():
+    """Key-ID und Secret; akzeptiert auch einen kombinierten Key "ID:SECRET"
+    in HF_API_KEY, HIGGSFIELD_API_KEY oder HF_API_KEY_ID."""
+    key_id = os.environ.get("HF_API_KEY_ID", "")
+    secret = os.environ.get("HF_API_KEY_SECRET", "")
+    if key_id and secret:
+        return key_id, secret
+    for name in ("HF_API_KEY", "HIGGSFIELD_API_KEY", "HF_API_KEY_ID"):
+        combined = os.environ.get(name, "")
+        if ":" in combined:
+            key_id, secret = combined.split(":", 1)
+            return key_id.strip(), secret.strip()
+    return None
 
 
 def http(method, url, headers, body=None, timeout=60):
@@ -80,7 +99,7 @@ def poll(status_url, headers, done_key):
 
 def run_higgsfield(prompt):
     headers = {
-        "Authorization": f"Key {os.environ['HF_API_KEY_ID']}:{os.environ['HF_API_KEY_SECRET']}",
+        "Authorization": "Key {}:{}".format(*higgsfield_credentials()),
         "Content-Type": "application/json",
         "Idempotency-Key": str(uuid.uuid4()),
     }
@@ -126,12 +145,17 @@ def main():
     load_env()
 
     providers = []
-    if args.only in (None, "higgsfield") and os.environ.get("HF_API_KEY_ID") and os.environ.get("HF_API_KEY_SECRET"):
+    if args.only in (None, "higgsfield") and higgsfield_credentials():
         providers.append("higgsfield")
     if args.only in (None, "fal") and os.environ.get("FAL_KEY"):
         providers.append("fal")
     if not providers:
-        raise SystemExit("Keine Keys gefunden. HF_API_KEY_ID/HF_API_KEY_SECRET und/oder FAL_KEY in .env eintragen.")
+        names = sorted(k for k in os.environ if k.startswith(("HF_", "HIGGS", "FAL")))
+        raise SystemExit(
+            "Keine passenden Keys gefunden. Erwartet: HF_API_KEY_ID + HF_API_KEY_SECRET "
+            "(oder ein kombinierter Key ID:SECRET in HF_API_KEY) und/oder FAL_KEY.\n"
+            f"Gefundene Variablennamen (ohne Werte): {names or 'keine'}"
+        )
 
     for p in providers:
         for i, scene in enumerate(SCENES, 1):
