@@ -43,15 +43,15 @@ POSES = [
     ("startled", "erschrickt", "Startled: jumping slightly off the ground, arms up, eyes wide, small ink shock lines around the head."),
     ("cheering", "freut sich", "Cheering: both arms raised high, eyes are happy arcs, big open smile without teeth."),
     ("thinking", "denkt nach", "Thinking: one mitten hand touching the side of the head, eyes looking up, small ink question mark above."),
-    ("sitting", "sitzt auf der Kante", "Sitting on an invisible edge with the stubby legs dangling down in front, hands resting beside the body, relaxed smile."),
-    ("walk_1", "läuft (Phase 1)", "Side three-quarter view walking to the right, left foot forward, right foot back, arms swinging."),
-    ("walk_2", "läuft (Phase 2)", "Side three-quarter view walking to the right, right foot forward, left foot back, arms swinging the other way."),
+    ("sitting", "sitzt auf der Kante", "Sitting on a ledge that is not drawn: the body sits at the bottom of the figure, the bottom of the body forms a flat horizontal line, both stubby legs hang straight down below that line and dangle freely in the air in front, mitten hands rest flat beside the body on the same invisible line, relaxed smile. Front view."),
+    ("walk_1", "läuft (Phase 1)", "Strict side profile view, the whole robot faces right and walks to the right, the screen is seen from the side as a narrow cyan edge with one eye visible, left leg stepping forward, right leg back, arms swinging. Not a front view."),
+    ("walk_2", "läuft (Phase 2)", "Strict side profile view, the whole robot faces right and walks to the right, the screen is seen from the side as a narrow cyan edge with one eye visible, right leg stepping forward, left leg back, arms swinging the other way. Not a front view."),
     ("sad", "traurig", "Sad: head slightly lowered, eyes looking down, smile line turned slightly down, arms hanging."),
     ("holding_sign", "hält ein Schild", "Holding up a blank empty rectangular sign board with both mittens above the head, the sign is plain white with a black ink outline and no text."),
 ]
 
 
-def cutout(src, dst):
+def cutout(src, dst, holes=()):
     """Weißen Hintergrund vom Bildrand her transparent machen."""
     im = Image.open(src).convert("RGB")
     w, h = im.size
@@ -85,7 +85,8 @@ def cutout(src, dst):
     for y in range(int(h * 0.65), h):
         for x in range(w):
             r, g, b = px[x, y]
-            if min(r, g, b) > 238 and max(r, g, b) - min(r, g, b) < 20 and mp[x, y] != 128:
+            near_bg = max(abs(r - bg[0]), abs(g - bg[1]), abs(b - bg[2])) < 22 and min(bg) < 236
+            if (min(r, g, b) > 238 or near_bg) and max(r, g, b) - min(r, g, b) < 20 and mp[x, y] != 128:
                 sp[x, y] = 255
     strict = strict.filter(ImageFilter.MedianFilter(3))
     sp = strict.load()
@@ -101,6 +102,14 @@ def cutout(src, dst):
             if sp[x, y] == 128:
                 mp[x, y] = 128
     alpha = mask.point(lambda v: 0 if v == 128 else 255)
+    # gezielt eingeschlossene Papierreste entfernen (Saatpunkte in Originalkoordinaten)
+    for seed in holes:
+        probe = im.copy()
+        ImageDraw.floodfill(probe, seed, (255, 0, 255), thresh=45)
+        hole = Image.eval(probe.split()[1], lambda v: 255 if v == 0 else 0)
+        hole = Image.composite(hole, Image.new("L", (w, h), 0), Image.eval(probe.split()[0], lambda v: 255 if v == 255 else 0))
+        if 0 < hole.histogram()[255] < 15000:
+            alpha.paste(0, mask=hole)
     alpha = alpha.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.GaussianBlur(0.8))
     out = im.convert("RGBA")
     out.putalpha(alpha)
@@ -144,7 +153,7 @@ def main():
         print(f"{n} Posen erzeugt, Kosten ca. {per_image * n:.4f} $")
 
     # neutrale Pose: Master freistellen (kein API-Aufruf)
-    cutout(MASTER, OUT / "neutral.png")
+    cutout(MASTER, OUT / "neutral.png", holes=[(580, 775)])  # Papier zwischen den Füßen
     for name, _, _ in POSES:
         if (RAW / f"{name}.png").exists():
             cutout(RAW / f"{name}.png", OUT / f"{name}.png")
