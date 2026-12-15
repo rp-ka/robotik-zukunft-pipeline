@@ -14,7 +14,7 @@ Status `skript-freigegeben`. In `.env`: `ELEVENLABS_API_KEY`, `ELEVENLABS_VOICE_
 1. Probelauf ohne Kosten: `python scripts/voiceover.py videos/NNN-slug --dry-run`. Den ausgegebenen Text gegenlesen: Keine Regieanweisungen, keine `[Q#]`, Zahlen so, wie sie gesprochen werden sollen. Fehler im Skript beheben, nicht im Vertonungstext.
 2. Kosten prüfen: Ausgabe zeigt Zeichen und Dollar. Passt das nicht ins Monatsbudget (`config/pipeline.yaml`, `budget.stop_eur`), abbrechen und melden.
 3. Vertonen: `python scripts/voiceover.py videos/NNN-slug`. Das Skript vertont Kapitel für Kapitel mit Kontext zum Nachbarkapitel, damit Betonung und Tempo zusammenpassen, schreibt `voice.mp3`, `timestamps.json`, `voice_text.md`, trägt die Kosten in `costs.csv` ein und setzt den Status `vertont`.
-4. Stichprobe: Anfang, eine Kapitelgrenze und das Ende anhören (Aussprache von Namen und Fachbegriffen). Falsch ausgesprochene Wörter im Skript umschreiben (z. B. „„Optimus“ notfalls phonetisch schreiben) und nur das betroffene Kapitel neu erzeugen.
+4. Stichprobe: Anfang, eine Kapitelgrenze und das Ende anhören (Aussprache von Namen und Fachbegriffen). Falsch ausgesprochene Wörter im Skript umschreiben (z. B. „Optimus“ notfalls phonetisch schreiben) und nur das betroffene Kapitel neu erzeugen.
 
 ## Stimme testen
 
