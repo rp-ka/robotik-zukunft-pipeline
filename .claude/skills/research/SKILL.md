@@ -16,8 +16,9 @@ description: Recherchiert Quellen und Kernfakten für ein freigegebenes Video un
 3. Jede Quelle, aus der ein Fakt übernommen wird, tatsächlich öffnen. Ein Suchergebnis-Schnipsel ist keine Quelle.
 4. Pro Quelle in `sources.md` eintragen: Kürzel `Q#`, Titel mit Link, Herausgeber, Datum, 2 bis 6 Kernfakten mit Zahlen, Einordnung (Primärquelle, Herstellerangabe, Sekundärquelle).
 5. Widersprüche zwischen Quellen in einem eigenen Abschnitt „Widersprüche" festhalten.
-6. Abschnitt „Was bedeutet das für uns?": 2 bis 4 Fakten mit Bezug zu Deutschland, Österreich oder der Schweiz.
-7. Status auf `recherchiert` setzen.
+6. **Referenzanalyse (Format übernehmen, nicht Inhalte):** 3 erfolgreiche Videos zum selben oder einem ähnlichen Thema suchen (gern englischsprachig). Pro Video nur Muster notieren: Hook-Typ, erster Satz sinngemäß, Struktur, Bildwechsel-Takt, Schluss. Keine Texte, Bilder oder Formulierungen übernehmen. Ergebnis als Abschnitt „Referenzen" in `sources.md`.
+7. Abschnitt „Was bedeutet das für uns?": 2 bis 4 Fakten mit Bezug zu Deutschland, Österreich oder der Schweiz.
+8. Status auf `recherchiert` setzen.
 
 ## Qualitätsregeln
 

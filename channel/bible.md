@@ -24,7 +24,16 @@ Wir erklären Robotik und die Zukunft, die sie bringt, so, dass man danach mitre
 | Deep-Dive „So funktioniert's" | 6 bis 9 Min. | Ein technisches Problem verständlich zerlegen | Warum Roboterhände so schwer zu bauen sind |
 | Zukunfts-Szenario | 6 bis 8 Min. | Erzählte Geschichte in einem plausiblen Morgen, klar als Spekulation markiert | Ein Tag im Jahr 2035 mit einem Haushaltsroboter |
 | Lage & Vergleich | 7 bis 9 Min. | Aktueller Stand, Demo vs. Realität | Optimus, Figure, Unitree: Wer liegt wirklich vorne? |
-| Shorts „Roboter der Woche" | 30 bis 50 Sek. | Eine Neuheit, ein Aha | Aus einer Passage eines Long-Form-Videos abgeleitet |
+| Shorts „Roboter der Woche" | 30 bis 50 Sek. | Eine Neuheit, ein Aha; Hook in Sekunde 1 bis 2, Schnitt alle 1 bis 2 Sekunden, Schluss mit Funke | Aus einer Passage eines Long-Form-Videos abgeleitet |
+
+## Mischung
+
+- Mindestens 2 von 3 Long-Form-Videos sind zeitlos (Deep-Dive oder Szenario). Aktuelle Themen laufen vor allem als Shorts.
+
+## Stimme
+
+- Ruhige, erzählende deutsche ElevenLabs-Stimme, eher tief, kein Werbeton. Die Stimme passt zum Inhalt: ernst bei ernsten Themen, verschmitzt bei Funke-Momenten.
+- Eine Stimme für alle Videos; Stimm-ID in `.env` (`ELEVENLABS_VOICE_ID`). Auswahl aus 3 Hörproben in Phase 0.
 
 ## Ton und Sprache
 
@@ -36,7 +45,7 @@ Wir erklären Robotik und die Zukunft, die sie bringt, so, dass man danach mitre
 
 ## Aufbau eines Long-Form-Videos (Baukasten, kein Template)
 
-Pflicht: Hook in den ersten 15 Sekunden, ein roter Faden, mindestens ein „Was bedeutet das für uns?"-Moment, ein ehrliches Fazit mit Meinung. Die Reihenfolge der übrigen Bausteine wechselt. Strukturtypen zur Auswahl:
+Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in den ersten 15 Sekunden, ein roter Faden, mindestens ein „Was bedeutet das für uns?"-Moment, ein ehrliches Fazit mit Meinung. Die Reihenfolge der übrigen Bausteine wechselt. Strukturtypen zur Auswahl:
 
 1. **Rätsel → Auflösung:** Paradox aufmachen, Schicht für Schicht erklären.
 2. **Countdown:** 3 bis 5 Gründe oder Hürden, die letzte ist die überraschendste.
