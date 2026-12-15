@@ -2,7 +2,8 @@
 
 channel:
   language: de
-  name: null            # wird nach Entscheidung eingetragen (Vorschläge: channel/bible.md)
+  name: Maschinenmorgen   # entschieden 15.12.2026
+  handle: "@maschinenmorgen"  # beim Anlegen des Kanals reservieren
   cadence:
     longform_per_week: 2
     shorts_per_longform: 3

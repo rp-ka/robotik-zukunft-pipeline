@@ -81,16 +81,12 @@ Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in 
 
 > Dieses Video wurde mit KI-Unterstützung produziert: Skript-Entwurf mit Claude, Stimme mit ElevenLabs, Illustrationen mit FLUX. Recherche, Faktencheck und Endabnahme durch einen Menschen. Quellen siehe unten.
 
-## Kanalname: 5 Vorschläge
+## Kanalname
 
-Verfügbarkeit (YouTube-Handle, Domain, Marke) ist noch **nicht** geprüft.
+**Entschieden (15.12.2026): Maschinenmorgen.** Die Zukunft der Maschinen; das Thema ist sofort klar und klingt nach Geschichten.
 
-| Name | Idee | Für | Gegen |
-| --- | --- | --- | --- |
-| **Neonfeder** (Empfehlung) | Feder = Tusche, Neon = Maschine: der Stil steckt im Namen | Einzigartig, gut merkbar, passt zu jedem Thema | Sagt nicht sofort „Robotik" |
-| Maschinenmorgen | Die Zukunft der Maschinen | Thema sofort klar, klingt nach Geschichten | Etwas lang |
-| Blechverstand | Augenzwinkernd: Wie denkt eine Maschine? | Humor, eigenständig | Könnte nach reinem KI-Kanal klingen |
-| Roboterzeit | Schlicht und suchfreundlich | Gut für Suche, sofort verständlich | Generisch, wahrscheinlich ähnliche Namen vorhanden |
-| Funkenflug | Nach dem Maskottchen Funke | Figur und Kanal verschmelzen | Gängiges Wort, schwer als Marke |
-
-Vorschlag für den Untertitel: *„Neonfeder: Robotik & Zukunft, verständlich gezeichnet."*
+- Wunsch-Handle: **@maschinenmorgen**. Am 15.12.2026 war unter youtube.com/@maschinenmorgen kein Kanal zu finden (404). Frei ist er erst sicher, wenn er beim Anlegen reserviert ist.
+- Ähnlich klingender Kanal: „HOSE&SPÖRRLE: Mensch. Maschine. Morgen.“ – anderer Name, keine Verwechslungsgefahr, aber im Blick behalten.
+- Domain und Marke sind noch nicht geprüft.
+- Untertitel: *„Maschinenmorgen: Robotik & Zukunft, verständlich gezeichnet."*
+- Verworfene Vorschläge: Neonfeder, Blechverstand, Roboterzeit, Funkenflug.
