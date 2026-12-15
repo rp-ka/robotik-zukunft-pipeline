@@ -40,7 +40,7 @@ Verbindlich ist `channel/mascot.md` (Design-Lock, Referenzbogen, Posen-Bibliothe
 Beschreibung für Prompts (nur zusammen mit den Referenzbildern):
 
 ```text
-the robot mascot exactly as in the reference images: a small friendly robot, wide rounded-rectangle head with cross-hatching, one horizontal glowing neon cyan visor with exactly one round eye inside, one thin straight antenna on the top right of the head with a glowing neon cyan ball tip, small upright boxy body narrower than the head, thin stick arms with round mitten hands, short straight stick legs with small flat feet, no mouth, neon only on visor and antenna tip, drawn in the same black ink style
+the robot mascot exactly as in the reference images: a small cute robot with an old CRT television head with very rounded corners and a cross-hatched black ink frame, small round knobs on both sides, whole screen glowing neon cyan, two big round friendly eyes with white highlights and a small smile line on the screen, thin antenna on the top right with a neon cyan ball, short ribbed body, short arms with thick round mitten hands, short thick stubby legs with round feet, neon only on the screen and the antenna ball, drawn in the same black ink and cross-hatching style
 ```
 
 Für Szenenbilder, in die Funke später per Render gesetzt wird, im Szenen-Teil Platz freihalten: `Composition: … empty paper area in the lower right third for a small character.` Dann keinen weiteren kleinen Roboter in die Szene schreiben.

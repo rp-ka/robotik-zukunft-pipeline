@@ -29,7 +29,7 @@ models:
       master: channel/mascot/master.png
       views: channel/mascot/            # view_front/34/side/back.png
       poses: channel/mascot/poses/      # freigestellte Posen, im Render eingesetzt
-      version: null                     # wird nach Freigabe 2 auf 1.0 gesetzt
+      version: "1.0"                    # Freigabe 2 am 15.12.2026
     mascot_alternatives:         # noch ungetestet, siehe channel/mascot.md
       higgsfield_img2img: soul-2-image-to-image   # zuerst testen, 0,0032 $/Bild (720p)
       higgsfield_soul_id: null                    # custom_reference_id; Training 2,50 $, nur nach Freigabe

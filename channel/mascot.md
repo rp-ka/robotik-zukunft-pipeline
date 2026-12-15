@@ -8,20 +8,23 @@ Funke muss in jedem Video sofort wiedererkennbar sein. Der Stiltest vom 15.12.20
 
 Diese Merkmale sind verbindlich. Weicht ein Bild in einem Punkt ab, wird es verworfen.
 
+Master ist `channel/mascot/master.png` (Runde 2, Variante R2-02, aus Entwurf 04), gewählt am 15.12.2026. Vorgabe dazu: freundliche Augen, insgesamt knuffig. Gemeint ist Kindchenschema: großer Kopf, kurze Glieder, weiche Rundungen. Der Stil „Tusche & Neon" bleibt.
+
 | Merkmal | Festlegung |
 | --- | --- |
-| Kopf | Abgerundetes Rechteck, breiter als hoch (etwa 4:3), mit Kreuzschraffur. Der Kopf ist das größte Teil der Figur. |
-| Gesicht | Ein waagerechtes Neon-Cyan-Visier über fast die ganze Kopfbreite. Darin **genau ein** rundes Auge: schwarzer Ring, schwarze Pupille, ein weißer Lichtpunkt. |
-| Antenne | Eine dünne, gerade Antenne oben rechts auf dem Kopf, mit Neon-Cyan-Kugel an der Spitze. |
-| Körper | Kleiner, aufrechter Kasten, schmaler als der Kopf, mit Kreuzschraffur. Keine Knöpfe, keine Aufschriften. |
-| Arme | Zwei dünne Strich-Arme mit runden Fäustlingen, keine einzelnen Finger. |
-| Beine | Zwei kurze, gerade Strich-Beine mit kleinen flachen Füßen. |
-| Proportionen | Kopf etwa 45 % der Gesamthöhe, Körper 25 %, Beine 30 %. Kopf und Antenne zusammen etwas höher als Körper und Beine. |
+| Kopf | Kleiner alter Röhrenfernseher mit stark abgerundeten Ecken, leicht bauchig. Rahmen in Tusche mit Kreuzschraffur, links und rechts je ein kleiner runder Knopf als „Ohr". Der Kopf ist das größte Teil der Figur. |
+| Gesicht | Der ganze Bildschirm leuchtet Neon-Cyan. Darauf **zwei** große, runde, freundliche Augen nebeneinander in der oberen Hälfte: schwarze Pupille, weißer Ring, je ein weißer Glanzpunkt. Darunter mittig ein kleiner, schmaler Lächelstrich in Schwarz. |
+| Antenne | Eine dünne Antenne oben rechts, leicht schräg, mit großer Neon-Cyan-Kugel an der Spitze. |
+| Körper | Kurzer, runder Kasten mit waagerechten Rippen (wie ein Gerätegehäuse), schmaler als der Kopf. Keine Knöpfe, keine Aufschriften. |
+| Arme | Kurze, dünne Arme mit dicken, runden Fäustlingen, keine einzelnen Finger. |
+| Beine | Kurze, dicke Stummelbeine mit runden Füßen, mit Schraffur. |
+| Proportionen | Kopf etwa 50 % der Gesamthöhe, Körper 30 %, Beine 20 %. Mit Antenne etwas über die Hälfte Kopf. |
 | Größe in der Welt | Reicht einem erwachsenen Menschen bis zum Knie. |
-| Farbe | Nur Tusche. Neon-Cyan **ausschließlich** auf Visier und Antennenspitze. |
-| Nicht erlaubt | Zweites Auge, Mund, Augenbrauen, Kleidung, Werkzeuge am Körper, Räder, Ketten, Farbe am Körper. |
+| Farbe | Nur Tusche. Neon-Cyan **ausschließlich** auf Bildschirm und Antennenkugel. |
+| Mund | Normal ein kleiner Lächelstrich. Offener Mund nur bei großer Freude oder Staunen, nie Zähne. |
+| Nicht erlaubt | Zähne, offener Mund außer bei großer Freude oder Staunen, böse oder schmale Augen, Augenbrauen nach unten, Kleidung, Werkzeuge am Körper, Räder, Ketten, Farbe am Körper, kantige Formen. |
 
-Gefühle zeigt Funke ohne Mund. Das Auge ändert die Größe (staunt), wird zum Strich (zufrieden) oder zum Halbkreis (traurig). Dazu kommen Körperhaltung und Tusche-Effektlinien (Schweißtropfen, Schreckstriche, kleine Sterne).
+Gefühle zeigt Funke vor allem über die Augen auf dem Bildschirm: werden größer (staunt), werden zu lächelnden Bögen (freut sich), schauen nach unten mit hängendem Lächelstrich (traurig), werden zu Spiralkringeln (verwirrt). Der Lächelstrich ändert sich nur leicht. Dazu kommen Körperhaltung und Tusche-Effektlinien (Schweißtropfen, Schreckstriche, kleine Sterne).
 
 ## 2. Referenzbogen (Model Sheet)
 
@@ -30,9 +33,9 @@ Ja, dafür braucht es eine Bildvorlage aus mehreren Perspektiven. Sie liegt in `
 | Datei | Inhalt |
 | --- | --- |
 | `master.png` | Das freigegebene Ur-Bild: Funke von vorne, neutral, ganzer Körper, leerer Papierhintergrund. Alles andere wird davon abgeleitet. |
-| `turnaround.png` | Ein Bogen mit fünf Ansichten nebeneinander, gleiche Größe, gleiche Grundlinie: vorne, ¾ links, Seite links, hinten, ¾ rechts. |
-| `view_front.png`, `view_34.png`, `view_side.png`, `view_back.png` | Die Ansichten einzeln zugeschnitten, damit pro Szene die passende Perspektive als Referenz gewählt werden kann. |
-| `expressions.png` | Fünf Ausdrücke, nur Kopf: neutral, staunt, freut sich, erschrickt, traurig. |
+| `turnaround.png` | Die vier Ansichten nebeneinander auf einem Bogen: vorne, ¾, Seite, hinten. |
+| `view_front.png`, `view_34.png`, `view_side.png`, `view_back.png` | Die Ansichten einzeln, damit pro Szene die passende Perspektive als Referenz gewählt werden kann. `view_front.png` ist eine Kopie von `master.png`. |
+| `expr_happy.png`, `expr_amazed.png`, `expr_curious.png`, `expr_thinking.png`, `expr_worried.png` | Fünf Ausdrücke, ganzer Körper von vorne: freut sich, staunt, neugierig, denkt nach, besorgt. `expressions.png` fasst sie auf einem Bogen zusammen. |
 | `poses/*.png` | Die Posen-Bibliothek (siehe 4), freigestellt mit transparentem Hintergrund. |
 | `mascot.yaml` | Versionsnummer, Freigabedatum, verwendetes Modell und Prompts, mit denen die Bilder entstanden sind. |
 
@@ -80,12 +83,12 @@ Reihenfolge: erst Image-to-Image mit `master.png` gegen FLUX 2 Edit testen (dies
 
 Ein Bild wird nur verwendet, wenn alle Punkte stimmen. Sonst neu erzeugen (höchstens 2 Versuche), danach auf Weg A ausweichen.
 
-1. Genau ein Auge, rund, im Neon-Visier.
-2. Antenne oben rechts, Neon-Kugel an der Spitze.
-3. Kopf breiter als hoch und größer als der Körper.
-4. Strich-Arme mit Fäustlingen, Strich-Beine.
-5. Neon nur auf Visier und Antennenspitze.
-6. Kein Mund, keine zweite Figur, die wie Funke aussieht.
+1. Fernseher-Kopf mit runden Ecken, ganzer Bildschirm Neon-Cyan.
+2. Zwei große, runde, freundliche Augen mit Glanzpunkten, kleiner Lächelstrich.
+3. Antenne oben rechts, Neon-Kugel an der Spitze.
+4. Kopf etwa halbe Körperhöhe, kurze Arme mit dicken Fäustlingen, dicke Stummelbeine mit runden Füßen.
+5. Neon nur auf Bildschirm und Antennenkugel.
+6. Wirkt knuffig: keine kantigen Formen, keine Zähne, offener Mund nur bei großer Freude oder Staunen, kein böser Blick, keine zweite Figur, die wie Funke aussieht.
 
 Die Prüfung macht Claude beim Bebildern und schreibt das Ergebnis pro Bild in `storyboard.json` (`mascot_check: ok` oder die Abweichung). Im Zweifel entscheidet der Mensch bei Freigabe 3.
 
