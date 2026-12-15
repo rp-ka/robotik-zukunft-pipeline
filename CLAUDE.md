@@ -21,11 +21,11 @@ Jeder Videoordner `videos/NNN-slug/` enthält eine Datei `status` mit genau eine
 | `recherchiert` | `sources.md` fertig | Claude (Skill `research`) |
 | `skript-entwurf` | `script.md` fertig, Faktencheck und Varianzcheck bestanden | Claude (Skill `script`) |
 | `skript-freigegeben` | Freigabe 2: Skript gelesen und korrigiert | Mensch |
-| `vertont` | `voice.mp3` und `timestamps.json` vorhanden | Claude (Skill `voice`, folgt) |
+| `vertont` | `voice.mp3` und `timestamps.json` vorhanden | Claude (Skill `voice`) |
 | `storyboard` | `storyboard.json` fertig | Claude (Skill `storyboard`, folgt) |
 | `bebildert` | `assets/` vollständig | Claude (Skill `visuals`, folgt) |
 | `gerendert` | `render.mp4`, Thumbnails und `metadata.json` fertig | Claude (Skills `render`, `thumbnail`, folgen) |
-| `hochgeladen` | privat auf YouTube mit `publishAt` | Claude (Skill `publish`, folgt) |
+| `hochgeladen` | privat auf YouTube mit `publishAt` | Claude (Skill `publish`) |
 | `freigegeben` | Freigabe 3: Video angesehen, bleibt geplant | Mensch |
 
 Claude setzt niemals einen der drei Freigabe-Status selbst.

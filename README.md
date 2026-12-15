@@ -23,17 +23,18 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | --- | --- | --- |
 | Recherche | `research` | fertig |
 | Skript | `script` | fertig |
-| Stimme + Zeitstempel | `voice` | folgt (braucht ElevenLabs-Key) |
+| Stimme + Zeitstempel | `voice` | Skript fertig (`scripts/voiceover.py`), braucht ElevenLabs Starter |
 | Storyboard | `storyboard` | folgt |
 | Bilder | `visuals` | folgt (braucht fal.ai-Key) |
 | Render | `render` | folgt (Remotion) |
 | Thumbnail + Metadaten | `thumbnail` | folgt |
-| Upload | `publish` | folgt (braucht Google-Cloud-Projekt) |
+| Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |
 
 Pilotvideo: `videos/001-roboterhaende/`, Status `skript-entwurf`.
 
 ## Einrichtung
 
 1. `.env.example` nach `.env` kopieren und Keys eintragen (nur lokal).
+   Für den Upload zusätzlich `pip install -r requirements.txt` und den OAuth-Client als `secrets/client_secret.json`.
 2. Claude Code im Repo starten: `claude`
 3. Beispiel: „Führe den Skill `research` für videos/002-… aus."

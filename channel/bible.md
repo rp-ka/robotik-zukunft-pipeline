@@ -79,7 +79,7 @@ Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in 
 
 **Hinweis in jeder Videobeschreibung:**
 
-> Dieses Video wurde mit KI-Unterstützung produziert: Skript-Entwurf mit Claude, Stimme mit ElevenLabs, Illustrationen mit FLUX. Recherche, Faktencheck und Endabnahme durch einen Menschen. Quellen siehe unten.
+> Dieses Video wurde mit KI-Unterstützung produziert: Skript-Entwurf mit Claude, Stimme mit ElevenLabs, Illustrationen mit KI-Bildmodellen. Recherche, Faktencheck und Endabnahme durch einen Menschen. Quellen siehe unten.
 
 ## Kanalname
 
