@@ -65,7 +65,8 @@ Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in 
 
 - Arbeitsname **Funke**: ein kleiner, freundlicher Roboter mit einem großen Neon-Auge, Antenne mit leuchtender Spitze, kurzer Körper, Stummelbeine.
 - Rolle: stummer Begleiter. Zeigt auf Dinge, staunt, scheitert sympathisch (lässt die Tasse fallen). Spricht nicht, gibt keine Ratschläge.
-- Taucht in jedem Long-Form-Video mindestens dreimal auf und am Ende jedes Shorts.
+- Taucht in jedem Long-Form-Video mindestens dreimal auf (einmal in den ersten 30 Sekunden) und am Ende jedes Shorts.
+- Muss immer gleich aussehen: Design-Lock, Referenzbogen aus mehreren Perspektiven und Posen-Bibliothek in `channel/mascot.md`.
 
 ## Leitplanken
 

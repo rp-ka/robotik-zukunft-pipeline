@@ -17,7 +17,8 @@ Status `recherchiert`, `sources.md` vorhanden.
 4. **Volltext** schreiben: 140 Wörter pro Minute, Ziel aus `brief.md`. Regieanweisungen in eckigen Klammern:
    - `[BILD: …]` was zu sehen ist (für das Storyboard)
    - `[NEON: …]` was aufleuchtet
-   - `[FUNKE: …]` was das Maskottchen tut
+   - `[FUNKE: …]` Pose aus der Posen-Bibliothek in `channel/mascot.md` (z. B. `[FUNKE: zeigt nach rechts]`), wird im Render eingesetzt
+   - `[FUNKE-SZENE: …]` nur wenn Funke mit der Szene interagiert; Bild entsteht mit Referenzbildern
    - `[PAUSE]` kurze Sprechpause
    - `[TEXT: …]` Texteinblendung, höchstens 4 Wörter
 5. Jede Tatsachenbehauptung mit `[Q#]` belegen.

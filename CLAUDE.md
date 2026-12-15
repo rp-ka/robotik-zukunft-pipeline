@@ -6,6 +6,7 @@ Dieses Repo produziert deutschsprachige YouTube-Videos zum Thema Robotik und Zuk
 
 - `channel/bible.md`: Zielgruppe, Ton, Formate, Leitplanken. Gilt für jeden Text.
 - `channel/prompts.md`: Bildstil, Prompt-Vorlagen, Maskottchen, Thumbnail-Regeln.
+- `channel/mascot.md`: Maskottchen Funke: Design-Lock, Referenzbogen, Posen-Bibliothek, Prüfliste. Funke nie nur aus Text erzeugen.
 - `channel/hooks.md`: Hook-Bibliothek und Varianzregeln.
 - `config/pipeline.yaml`: Budget, Modelle, Taktung.
 

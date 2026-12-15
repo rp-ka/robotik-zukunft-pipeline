@@ -35,11 +35,15 @@ Avoid: color other than neon cyan, photorealism, 3D render, gradients, text, wat
 
 ## Maskottchen „Funke"
 
-Referenzbilder liegen in `channel/mascot/` (in Phase 0 erzeugen: vorne, seitlich, drei Gesichtsausdrücke). Beschreibung für Prompts:
+Verbindlich ist `channel/mascot.md` (Design-Lock, Referenzbogen, Posen-Bibliothek, Prüfliste). Funke wird **nie nur aus Text** erzeugt: Entweder kommt er als fertige Pose aus `channel/mascot/poses/` in den Render, oder das Bild wird mit `channel/mascot/master.png` und der passenden Ansicht als Referenzbild erzeugt.
+
+Beschreibung für Prompts (nur zusammen mit den Referenzbildern):
 
 ```text
-a small friendly robot mascot: rounded rectangular head with one large glowing neon cyan eye, thin antenna with a glowing tip, short boxy body, stubby legs, drawn in the same black ink style
+the robot mascot exactly as in the reference images: a small friendly robot, wide rounded-rectangle head with cross-hatching, one horizontal glowing neon cyan visor with exactly one round eye inside, one thin straight antenna on the top right of the head with a glowing neon cyan ball tip, small upright boxy body narrower than the head, thin stick arms with round mitten hands, short straight stick legs with small flat feet, no mouth, neon only on visor and antenna tip, drawn in the same black ink style
 ```
+
+Für Szenenbilder, in die Funke später per Render gesetzt wird, im Szenen-Teil Platz freihalten: `Composition: … empty paper area in the lower right third for a small character.` Dann keinen weiteren kleinen Roboter in die Szene schreiben.
 
 ## Thumbnails
 

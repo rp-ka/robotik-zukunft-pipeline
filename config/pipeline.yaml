@@ -24,7 +24,15 @@ models:
   images:
     provider: fal.ai
     scene: flux-2-flash
-    mascot: flux-2-edit
+    mascot: flux-2-edit          # nur für FUNKE-SZENE, immer mit Referenzbildern
+    mascot_refs:                 # siehe channel/mascot.md
+      master: channel/mascot/master.png
+      views: channel/mascot/            # view_front/34/side/back.png
+      poses: channel/mascot/poses/      # freigestellte Posen, im Render eingesetzt
+      version: null                     # wird nach Freigabe 2 auf 1.0 gesetzt
+    mascot_alternatives:         # noch ungetestet, siehe channel/mascot.md
+      higgsfield_img2img: soul-2-image-to-image   # zuerst testen, 0,0032 $/Bild (720p)
+      higgsfield_soul_id: null                    # custom_reference_id; Training 2,50 $, nur nach Freigabe
     thumbnail: flux-2
     images_per_minute: 10
     max_retries_per_image: 2
