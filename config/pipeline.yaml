@@ -5,6 +5,7 @@ channel:
   name: Maschinenmorgen   # entschieden 15.12.2026
   handle: "@maschinenmorgen"
   channel_id: UCL1UsSzqqS6VlqSKgs7dxJg   # angelegt 15.12.2026
+  branding: channel/branding/   # profile.png, banner.png, description.md
   cadence:
     longform_per_week: 2
     shorts_per_longform: 3
