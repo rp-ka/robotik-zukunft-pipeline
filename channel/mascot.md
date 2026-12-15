@@ -57,7 +57,7 @@ Funke wird **nicht** in die Szene hineingeneriert. Er ist eine fertige, freigest
 - Bewegung im Render: hereinlaufen (Wackeln), Antenne blinkt, Auge wird groß, kleine Sprünge.
 - Passt für: zeigen, staunen, winken, nicken, erschrecken, am Ende jedes Shorts.
 
-Start-Bibliothek, 12 Posen: steht neutral, winkt, zeigt nach links, zeigt nach rechts, staunt, erschrickt, freut sich (Arme hoch), denkt nach (Fäustling am Kopf), sitzt auf der Kante, läuft (2 Phasen), traurig, hält ein leeres Schild (Text kommt im Render darauf).
+Start-Bibliothek in `channel/mascot/poses/` (13 Dateien, freigestellt, erzeugt mit `scripts/mascot_poses.py`): `neutral` (freigestelltes Master), `waving`, `point_left`, `point_right`, `amazed`, `startled`, `cheering`, `thinking`, `sitting`, `walk_1` und `walk_2` (zwei Laufphasen), `sad`, `holding_sign` (leeres Schild, Text kommt im Render darauf). Beim Zeigen hat Funke ausnahmsweise einen Zeigefinger.
 
 ### Weg B: Szene mit Referenz, für echte Interaktion
 
