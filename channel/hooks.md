@@ -1,0 +1,26 @@
+# Hook-Bibliothek
+
+Die ersten 15 Sekunden entscheiden. Jeder Hook verspricht etwas, das das Video wirklich einlöst.
+
+## Varianzregeln
+
+- Nie denselben Hook-Typ in zwei aufeinanderfolgenden Videos.
+- Kein Einstiegssatz darf mit dem eines der letzten 10 Videos beginnen.
+- Hook-Typ und Ergebnis (Wiedergabedauer nach 30 Sekunden) nach jedem Video in der Tabelle unten nachtragen. Die Analytics-Stufe pflegt das später automatisch.
+
+## Hook-Typen
+
+| Typ | Muster | Beispiel |
+| --- | --- | --- |
+| Paradox | Etwas Schweres ist leicht, etwas Leichtes ist schwer | „Ein Roboter kann einen Rückwärtssalto. Aber eine Tasse Kaffee reichen? Da wird's schwierig." |
+| Konkrete Zahl | Eine überraschende Zahl, sofort eingeordnet | „Siebenundzwanzig Knochen. So viele stecken in deiner Hand, und jeder davon ist ein Problem für Ingenieure." |
+| Wissenslücke | Eine Frage, die jeder schon hatte, aber keiner beantworten kann | „Warum stehen in Fabriken seit fünfzig Jahren Roboter, aber in keiner Küche?" |
+| Szenario | „Stell dir vor…" mit einem konkreten Moment | „Es ist 2035. Du kommst nach Hause, und jemand hat schon gekocht." |
+| Mythos-Check | Eine verbreitete Behauptung, die gleich geprüft wird | „Humanoide Roboter nehmen uns bald die Jobs weg. Stimmt das, oder ist das Marketing?" |
+| Vorher/Nachher | Damals erträumt, heute gebaut | „1988 hat ein Roboterforscher etwas vorhergesagt, das bis heute stimmt." |
+
+## Protokoll
+
+| Video | Hook-Typ | Struktur | Ø Wiedergabe nach 30 s |
+| --- | --- | --- | --- |
+| 001-roboterhaende | Paradox | Rätsel → Auflösung | offen |

@@ -1,0 +1,38 @@
+# Zentrale Einstellungen der Pipeline. Preise Stand 15.12.2026.
+
+channel:
+  language: de
+  name: null            # wird nach Entscheidung eingetragen (Vorschläge: channel/bible.md)
+  cadence:
+    longform_per_week: 2
+    shorts_per_longform: 3
+  longform_minutes: [6, 9]
+
+budget:
+  monthly_eur: 50
+  stop_eur: 45          # Pipeline stoppt kostenpflichtige Aufrufe ab diesem Monatsstand
+  usd_per_eur: 1.08     # Kurs vom 03.12.2026, monatlich prüfen
+  vat: 0.19
+
+models:
+  llm: claude-code-pro  # Skripte im Claude-Pro-Abo; Fallback API: claude-haiku-5-5 / claude-sonnet-5-5
+  tts:
+    provider: elevenlabs
+    plan: starter        # 75.000 Zeichen/Monat
+    model: eleven_multilingual_v2
+    voice_id_env: ELEVENLABS_VOICE_ID
+  images:
+    provider: fal.ai
+    scene: flux-2-flash
+    mascot: flux-2-edit
+    thumbnail: flux-2
+    images_per_minute: 10
+    max_retries_per_image: 2
+  transcription: whisper-local
+  render: remotion       # Alternative: ffmpeg
+
+upload:
+  privacy_on_upload: private
+  publish_hour_local: 17
+  timezone: Europe/Berlin
+  contains_synthetic_media: false   # true, sobald realistische Elemente vorkommen

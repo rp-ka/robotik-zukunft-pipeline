@@ -1,0 +1,54 @@
+# Bildstil und Prompt-Vorlagen
+
+Alle Bilder werden mit FLUX über fal.ai erzeugt. Prompts auf Englisch. Text im Bild wird nie vom Modell erzeugt, sondern im Render gesetzt.
+
+## Modelle
+
+| Zweck | Modell (fal.ai) | Auflösung | Preis (Stand 15.12.2026) |
+| --- | --- | --- | --- |
+| Szenenbilder | FLUX 2 Flash | 1920×1080 | 0,005 $/Megapixel |
+| Maskottchen-Szenen | FLUX 2 Edit mit Referenzbildern aus `channel/mascot/` | 1920×1080 | 0,012 $/Megapixel |
+| Thumbnails | FLUX 2 | 1280×720 | 0,012 $/Megapixel |
+
+## Stil-Präfix (immer voranstellen)
+
+```text
+Hand-drawn black ink illustration with cross-hatching on warm off-white paper texture, loose expressive linework, no color except glowing neon cyan (#00E5FF) on all robotic and AI elements, high contrast, generous negative space, editorial illustration style, no text, no letters, no logos.
+```
+
+## Szenen-Teil
+
+`Scene: {was zu sehen ist}. Composition: {Bildaufbau, z. B. "subject on the right third, empty paper on the left for text"}.`
+
+Regeln für den Szenen-Teil:
+
+- Genau ein Hauptmotiv pro Bild, eine Aktion.
+- Neon nur auf Maschinenteilen nennen („glowing neon cyan sensors on the fingertips").
+- Menschen ohne erkennbare echte Person: „an older woman", nie Namen.
+- Keine Markennamen, keine Logos.
+
+## Ausschlussliste (an jeden Prompt anhängen)
+
+```text
+Avoid: color other than neon cyan, photorealism, 3D render, gradients, text, watermark, logo, extra fingers on humans.
+```
+
+## Maskottchen „Funke"
+
+Referenzbilder liegen in `channel/mascot/` (in Phase 0 erzeugen: vorne, seitlich, drei Gesichtsausdrücke). Beschreibung für Prompts:
+
+```text
+a small friendly robot mascot: rounded rectangular head with one large glowing neon cyan eye, thin antenna with a glowing tip, short boxy body, stubby legs, drawn in the same black ink style
+```
+
+## Thumbnails
+
+- Papierhintergrund, ein Motiv in Tusche auf der rechten Hälfte, links Platz für Text.
+- Ein einziges leuchtendes Detail.
+- Maximal 3 Wörter, fette schwarze Schrift, das Schlüsselwort in Neon mit schwarzer Kontur (im Render gesetzt).
+- Drei Varianten pro Video für YouTube „Test & Compare".
+- Beispiel: `docs/style-samples/A_thumbnail.png`.
+
+## Qualitätsprüfung pro Bild
+
+Ein Bild wird neu erzeugt, wenn: Farbe außer Neon-Cyan auftaucht, Text oder Buchstaben im Bild sind, Hände von Menschen fehlerhaft sind, das Neon auf menschlichen Dingen liegt oder der Stil sichtbar von den Beispielen abweicht. Höchstens 2 Neuversuche pro Bild, danach Szene vereinfachen.
