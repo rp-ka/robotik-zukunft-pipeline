@@ -1,6 +1,6 @@
 # Skript 001: Warum Roboterhände so schwer zu bauen sind
 
-- **Status:** Entwurf, wartet auf Freigabe 2
+- **Status:** Freigabe 2 erteilt am 16.12.2026 (RP)
 - **Format:** Deep-Dive · **Hook:** Paradox · **Struktur:** Rätsel → Auflösung
 - **Länge:** ca. 750 gesprochene Wörter, also rund 5,5 Minuten bei 140 Wörtern pro Minute
 
@@ -70,7 +70,7 @@ Die Lösung? Man macht es wie die Natur. Laut Tesla sitzen bei der neueren Optim
 [BILD: Unterarm eines Roboters im Querschnitt, leuchtende Seilzüge laufen zur Hand]
 [NEON: Seilzüge]
 
-Nur: Seile dehnen sich, reiben und verhalten sich nie ganz gleich. Und wer viel Geschicklichkeit einbaut, verliert oft an Kraft [Q2]. Deine Hand kann eine Nadel einfädeln und mit über sechshundert Newton zudrücken [Q2]. Beides in einer Roboterhand zu vereinen, ist bis heute ein Kompromiss.
+Nur: Seile dehnen sich, reiben und verhalten sich nie ganz gleich. Und wer viel Geschicklichkeit einbaut, verliert oft an Kraft [Q2]. Deine Hand kann eine Nadel einfädeln und im nächsten Moment mit großer Kraft zudrücken [Q2]. Beides in einer Roboterhand zu vereinen, ist bis heute ein Kompromiss.
 
 [TEXT: Geschick oder Kraft?]
 
@@ -96,7 +96,7 @@ Tastsensoren gibt es. Aber sie sind teuer, oft sperrig, und Roboterhände haben 
 [BILD: Zwei Stapel Papier: ein riesiger Stapel mit Augen-Symbol, ein winziger mit Hand-Symbol]
 [NEON: Augen-Symbol und Hand-Symbol]
 
-Moderne Roboter lernen aus Daten. Für das Sehen gibt es davon gigantische Mengen: Milliarden Fotos und Videos. Für das Tasten nicht. Tastdatensätze sind im Vergleich noch winzig [Q6].
+Moderne Roboter lernen aus Daten. Für das Sehen gibt es davon gigantische Mengen. Für das Tasten nicht. Tastdatensätze sind im Vergleich noch winzig [Q6].
 
 Es geht aber voran. Ein Team der Zhejiang-Universität hat 2026 einem Roboter Sehen, Tasten und Lernen kombiniert beigebracht. Ergebnis: fünfundachtzig Prozent Erfolg bei fünf schwierigen Aufgaben mit fünfundzwanzig verschiedenen Gegenständen [Q6].
 
@@ -171,7 +171,7 @@ Werden nach der Vertonung aus `timestamps.json` erzeugt. Reihenfolge: Saltos ja,
 | Optimus: Antriebe im Unterarm, 22 Freiheitsgrade | Q4 | belegt, Herstellerangabe, im Skript als „laut Tesla" markiert |
 | Patent 2026: drei Seile pro Finger | Q5 | belegt |
 | Geschick geht auf Kosten der Kraft | Q2 | belegt |
-| über 600 Newton Griffkraft | Q2 | belegt (662 N, 90. Perzentil junger Männer); Formulierung „deine Hand" ist vereinfacht, bei Freigabe prüfen |
+| große Griffkraft | Q2 | belegt (bis 662 N gemessen); bei Freigabe zu „mit großer Kraft“ entschärft |
 | 13 Nanometer, 15 Millisekunden | Q1 | belegt, Sekundärquelle |
 | etwa ein Fünftel der Tast-Hirnfläche für die Hand | Q2 | belegt (ca. 20 %) |
 | Kamera erkennt nicht, wie kurz das Ei vor dem Bruch ist | Q6 | belegt |
@@ -185,9 +185,9 @@ Werden nach der Vertonung aus `timestamps.json` erzeugt. Reihenfolge: Saltos ja,
 
 Erstes Video des Kanals, kein Vergleich möglich. Hook-Typ „Paradox" und Struktur „Rätsel → Auflösung" sind damit für Video 002 gesperrt.
 
-## Offene Punkte für Freigabe 2
+## Entscheidungen bei Freigabe 2 (16.12.2026)
 
-- „Milliarden Fotos und Videos" ist eine allgemeine Einordnung ohne eigene Quelle; streichen oder belegen.
+- „Milliarden Fotos und Videos“ gestrichen (keine eigene Quelle).
+- Griffkraft entschärft zu „mit großer Kraft zudrücken“.
+- Länge bleibt bei rund 5,5 Minuten.
 - Fresko-Anspielung im Fazit-Bild: Komposition nur angelehnt, keine Kopie des Kunstwerks.
-- Griffkraft-Satz ggf. entschärfen zu „mit großer Kraft zudrücken".
-- Länge: rund 5,5 Minuten, also unter den 6 bis 9 Minuten der Kanal-Bibel. Vorschlag: Kapitel 5 (Lernen) um ein Beispiel erweitern oder Länge so lassen.
