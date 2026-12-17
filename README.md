@@ -27,7 +27,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Storyboard | `storyboard` | fertig (`scripts/storyboard.py`) |
 | Bilder | `visuals` | Skript fertig (`scripts/visuals.py`, Higgsfield) |
 | Render | `render` | Skript fertig (`scripts/render.py`, ffmpeg) |
-| Thumbnail + Metadaten | `thumbnail` | folgt |
+| Thumbnail + Metadaten | `thumbnail` | Skript fertig (`scripts/thumbnail.py`) |
 | Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |
 | Verteilung Shorts | `distribute` | Skript fertig (`scripts/distribute.py`): YouTube und Instagram per API, TikTok als Paket |
 

@@ -24,7 +24,7 @@ Jeder Videoordner `videos/NNN-slug/` enthält eine Datei `status` mit genau eine
 | `vertont` | `voice.mp3` und `timestamps.json` vorhanden | Claude (Skill `voice`) |
 | `storyboard` | `storyboard.json` fertig | Claude (Skill `storyboard`) |
 | `bebildert` | `assets/` vollständig | Claude (Skill `visuals`) |
-| `gerendert` | `render.mp4`, Thumbnails und `metadata.json` fertig | Claude (Skills `render`, `thumbnail`, folgen) |
+| `gerendert` | `render.mp4`, Thumbnails und `metadata.json` fertig | Claude (Skills `render`, `thumbnail`) |
 | `hochgeladen` | privat auf YouTube mit `publishAt` | Claude (Skill `publish`) |
 | `freigegeben` | Freigabe 3: Video angesehen, bleibt geplant | Mensch |
 | `verteilt` | Shorts auf YouTube, Instagram und TikTok verteilt oder als Paket bereit | Claude (Skill `distribute`) |
