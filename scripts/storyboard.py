@@ -42,8 +42,8 @@ POSE_HINTS = {  # deutsches Stichwort im Skript → Datei in channel/mascot/pose
     "jubel": "cheering", "denkt": "thinking", "nachdenk": "thinking", "sitzt": "sitting",
     "läuft": "walk_1", "traurig": "sad", "schild": "holding_sign", "schaut": "neutral",
 }
-SCENE_USD = 0.0032   # Higgsfield Soul 2 (Schätzung, visuals.py fragt den echten Preis ab)
-MASCOT_USD = 0.04    # Qwen Image 3 Edit über Higgsfield, mit Referenzbildern
+SCENE_USD = 0.004    # Higgsfield Soul 2 (Schätzung, visuals.py fragt den echten Preis ab)
+MASCOT_USD = 0.075   # Qwen Image 3 Edit über Higgsfield, mit Referenzbildern
 
 
 def guess_pose(text):

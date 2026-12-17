@@ -6,15 +6,15 @@ Alle Bilder werden über die Higgsfield-API erzeugt (`scripts/visuals.py`), fal.
 
 | Zweck | Modell | Auflösung | Preis (Stand 17.12.2026) |
 | --- | --- | --- | --- |
-| Szenenbilder | Higgsfield Soul 2 (`higgsfield-ai/soul/v2/standard`), 16:9 | wird auf 1920×1080 gebracht | ca. 0,0032 $/Bild |
-| Maskottchen-Szenen | Qwen Image 3 Edit über Higgsfield, mit Referenzbildern aus `channel/mascot/` | 16:9, 2K | ca. 0,04 $/Bild |
+| Szenenbilder | Higgsfield Soul 2 (`higgsfield-ai/soul/v2/standard`), 16:9 | wird auf 1920×1080 gebracht | 0,004 $/Bild, liefert 1696×954 |
+| Maskottchen-Szenen | Qwen Image 3 Edit über Higgsfield, mit Referenzbildern aus `channel/mascot/` | 16:9, 2K (2048×1152) | 0,075 $/Bild |
 | Ersatz | FLUX 2 Flash / FLUX 2 Edit über fal.ai | 1920×1080 | 0,005 / 0,012 $/Megapixel |
 | Thumbnails | FLUX 2 | 1280×720 | 0,012 $/Megapixel |
 
 ## Stil-Präfix (immer voranstellen)
 
 ```text
-Hand-drawn black ink illustration with cross-hatching on warm off-white paper texture, loose expressive linework, no color except glowing neon cyan (#00E5FF) on all robotic and AI elements, high contrast, generous negative space, editorial illustration style, no text, no letters, no logos.
+Hand-drawn black ink illustration with cross-hatching on warm cream off-white paper texture (not grey), loose expressive linework, no color except glowing neon cyan (#00E5FF) on all robotic and AI elements, high contrast, generous negative space, editorial illustration style, no text, no letters, no logos.
 ```
 
 ## Szenen-Teil
@@ -31,7 +31,7 @@ Regeln für den Szenen-Teil:
 ## Ausschlussliste (an jeden Prompt anhängen)
 
 ```text
-Avoid: color other than neon cyan, photorealism, 3D render, gradients, text, watermark, logo, extra fingers on humans.
+Avoid: color other than neon cyan, grey or cold paper, scribbles or symbols on objects, photorealism, 3D render, gradients, text, watermark, logo, extra fingers on humans.
 ```
 
 ## Maskottchen „Funke"

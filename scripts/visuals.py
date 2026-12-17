@@ -33,7 +33,7 @@ API = "https://api.higgsfield.ai"
 SCENE_MODEL = "higgsfield-ai/soul/v2/standard"
 MASCOT_MODEL = "alibaba/qwen-image-3/edit"
 SIZE = (1920, 1080)
-FALLBACK_USD = {SCENE_MODEL: 0.0032, MASCOT_MODEL: 0.04}
+FALLBACK_USD = {SCENE_MODEL: 0.004, MASCOT_MODEL: 0.075}  # laut /estimate am 17.12.2026
 
 
 def headers():
@@ -106,12 +106,20 @@ def log_cost(video, item, usd):
         w.writerow([datetime.date.today().isoformat(), "visuals", item, f"{usd:.4f}"])
 
 
+def ids(values):
+    """Einstellungs-Nummern aus "001,016" oder 1 16 (PowerShell macht aus 001,016 eine Zahlenliste)."""
+    out = set()
+    for v in values or []:
+        out |= {p.strip().zfill(3) for p in str(v).replace(" ", ",").split(",") if p.strip()}
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser(description="Bilder zum Storyboard über Higgsfield erzeugen")
     ap.add_argument("video")
     ap.add_argument("--dry-run", action="store_true", help="nur Preise abfragen, nichts erzeugen")
-    ap.add_argument("--only", help="nur diese Einstellungen, z. B. 001,016,019")
-    ap.add_argument("--redo", help="diese Einstellungen neu erzeugen, auch wenn das Bild existiert")
+    ap.add_argument("--only", nargs="+", help='nur diese Einstellungen, z. B. "001,016,019" oder 1 16 19')
+    ap.add_argument("--redo", nargs="+", help="diese Einstellungen neu erzeugen, auch wenn das Bild existiert")
     ap.add_argument("--budget", type=float, default=1.50, help="Obergrenze in $ für diesen Lauf")
     args = ap.parse_args()
 
@@ -127,8 +135,8 @@ def main():
 
     data = json.loads((video / "storyboard.json").read_text(encoding="utf-8"))
     shots = data["shots"]
-    redo = set(args.redo.split(",")) if args.redo else set()
-    only = set(args.only.split(",")) | redo if (args.only or redo) else None
+    redo = ids(args.redo)
+    only = ids(args.only) | redo if (args.only or redo) else None
     todo = [s for s in shots if (only is None or s["id"] in only)
             and (s["id"] in redo or not (video / s["image"]).exists())]
     if not todo:
