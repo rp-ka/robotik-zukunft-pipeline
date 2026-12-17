@@ -23,7 +23,9 @@ models:
     provider: elevenlabs
     plan: starter        # 75.000 Zeichen/Monat
     model: eleven_multilingual_v2
-    voice_id_env: ELEVENLABS_VOICE_ID
+    voice_name: KonradKlar        # "Deep, Warm and Storytelling", gewählt am 17.12.2026
+    voice_id: NlRO8ABjJNJNYaRaLiPJ
+    voice_id_env: ELEVENLABS_VOICE_ID   # optional, sonst --voice-id
   images:
     provider: fal.ai
     scene: flux-2-flash

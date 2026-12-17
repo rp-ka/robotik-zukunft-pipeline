@@ -34,6 +34,7 @@ Wir erklären Robotik und die Zukunft, die sie bringt, so, dass man danach mitre
 
 - Ruhige, erzählende deutsche ElevenLabs-Stimme, eher tief, kein Werbeton. Die Stimme passt zum Inhalt: ernst bei ernsten Themen, verschmitzt bei Funke-Momenten.
 - Eine Stimme für alle Videos; Stimm-ID in `.env` (`ELEVENLABS_VOICE_ID`). Auswahl aus 3 Hörproben in Phase 0.
+- **Gewählt am 17.12.2026: KonradKlar** („Deep, Warm and Storytelling", ID `NlRO8ABjJNJNYaRaLiPJ`), aus der ElevenLabs-Library. Verworfen: Jonas Falk, Zayn.
 
 ## Ton und Sprache
 

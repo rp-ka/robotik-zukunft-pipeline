@@ -1,0 +1,3684 @@
+{
+ "voice_id": "NlRO8ABjJNJNYaRaLiPJ",
+ "model": "eleven_multilingual_v2",
+ "duration": 325.12,
+ "chapters": [
+  {
+   "title": "Hook",
+   "start": 0.0,
+   "end": 19.618
+  },
+  {
+   "title": "Kapitel 1: Das Rätsel hat einen Namen",
+   "start": 19.618,
+   "end": 59.899
+  },
+  {
+   "title": "Kapitel 2: Deine Hand ist ein Wunderwerk",
+   "start": 59.899,
+   "end": 102.818
+  },
+  {
+   "title": "Kapitel 3: Hürde eins, der Antrieb",
+   "start": 102.818,
+   "end": 175.099
+  },
+  {
+   "title": "Kapitel 4: Hürde zwei, das Gefühl",
+   "start": 175.099,
+   "end": 217.835
+  },
+  {
+   "title": "Kapitel 5: Hürde drei, das Lernen",
+   "start": 217.835,
+   "end": 253.048
+  },
+  {
+   "title": "Kapitel 6: Was bedeutet das für uns?",
+   "start": 253.048,
+   "end": 296.438
+  },
+  {
+   "title": "Fazit",
+   "start": 296.438,
+   "end": 325.12
+  }
+ ],
+ "words": [
+  {
+   "word": "Roboter",
+   "start": 0.0,
+   "end": 0.534
+  },
+  {
+   "word": "können",
+   "start": 0.615,
+   "end": 0.894
+  },
+  {
+   "word": "heute",
+   "start": 0.964,
+   "end": 1.289
+  },
+  {
+   "word": "Saltos",
+   "start": 1.358,
+   "end": 1.811
+  },
+  {
+   "word": "schlagen.",
+   "start": 1.846,
+   "end": 2.473
+  },
+  {
+   "word": "Sie",
+   "start": 2.694,
+   "end": 2.821
+  },
+  {
+   "word": "laufen",
+   "start": 2.868,
+   "end": 3.17
+  },
+  {
+   "word": "Treppen",
+   "start": 3.216,
+   "end": 3.576
+  },
+  {
+   "word": "hoch,",
+   "start": 3.634,
+   "end": 4.11
+  },
+  {
+   "word": "tanzen,",
+   "start": 4.133,
+   "end": 4.783
+  },
+  {
+   "word": "halten",
+   "start": 4.888,
+   "end": 5.213
+  },
+  {
+   "word": "die",
+   "start": 5.259,
+   "end": 5.341
+  },
+  {
+   "word": "Balance,",
+   "start": 5.387,
+   "end": 5.863
+  },
+  {
+   "word": "wenn",
+   "start": 5.909,
+   "end": 6.072
+  },
+  {
+   "word": "man",
+   "start": 6.107,
+   "end": 6.223
+  },
+  {
+   "word": "sie",
+   "start": 6.258,
+   "end": 6.351
+  },
+  {
+   "word": "schubst.",
+   "start": 6.397,
+   "end": 6.978
+  },
+  {
+   "word": "Aber",
+   "start": 7.93,
+   "end": 8.15
+  },
+  {
+   "word": "gib",
+   "start": 8.197,
+   "end": 8.371
+  },
+  {
+   "word": "einem",
+   "start": 8.429,
+   "end": 8.684
+  },
+  {
+   "word": "Roboter",
+   "start": 8.766,
+   "end": 9.218
+  },
+  {
+   "word": "eine",
+   "start": 9.288,
+   "end": 9.474
+  },
+  {
+   "word": "Tasse",
+   "start": 9.532,
+   "end": 9.81
+  },
+  {
+   "word": "Kaffee,",
+   "start": 9.868,
+   "end": 10.321
+  },
+  {
+   "word": "die",
+   "start": 10.379,
+   "end": 10.519
+  },
+  {
+   "word": "er",
+   "start": 10.577,
+   "end": 10.67
+  },
+  {
+   "word": "dir",
+   "start": 10.728,
+   "end": 10.867
+  },
+  {
+   "word": "reichen",
+   "start": 10.925,
+   "end": 11.273
+  },
+  {
+   "word": "soll,",
+   "start": 11.331,
+   "end": 11.645
+  },
+  {
+   "word": "und",
+   "start": 11.703,
+   "end": 11.97
+  },
+  {
+   "word": "es",
+   "start": 12.074,
+   "end": 12.249
+  },
+  {
+   "word": "wird",
+   "start": 12.318,
+   "end": 12.504
+  },
+  {
+   "word": "plötzlich",
+   "start": 12.539,
+   "end": 13.026
+  },
+  {
+   "word": "richtig",
+   "start": 13.131,
+   "end": 13.526
+  },
+  {
+   "word": "schwierig.",
+   "start": 13.56,
+   "end": 14.327
+  },
+  {
+   "word": "Warum",
+   "start": 14.617,
+   "end": 14.907
+  },
+  {
+   "word": "ist",
+   "start": 14.965,
+   "end": 15.104
+  },
+  {
+   "word": "ausgerechnet",
+   "start": 15.174,
+   "end": 15.766
+  },
+  {
+   "word": "das",
+   "start": 15.789,
+   "end": 15.917
+  },
+  {
+   "word": "Einfachste",
+   "start": 15.987,
+   "end": 16.532
+  },
+  {
+   "word": "so",
+   "start": 16.59,
+   "end": 16.718
+  },
+  {
+   "word": "schwer?",
+   "start": 16.776,
+   "end": 17.252
+  },
+  {
+   "word": "Genau",
+   "start": 17.601,
+   "end": 17.868
+  },
+  {
+   "word": "das",
+   "start": 17.914,
+   "end": 18.065
+  },
+  {
+   "word": "schauen",
+   "start": 18.1,
+   "end": 18.355
+  },
+  {
+   "word": "wir",
+   "start": 18.402,
+   "end": 18.494
+  },
+  {
+   "word": "uns",
+   "start": 18.541,
+   "end": 18.657
+  },
+  {
+   "word": "heute",
+   "start": 18.692,
+   "end": 18.947
+  },
+  {
+   "word": "an.",
+   "start": 19.005,
+   "end": 19.551
+  },
+  {
+   "word": "Dieses",
+   "start": 19.618,
+   "end": 20.024
+  },
+  {
+   "word": "Rätsel",
+   "start": 20.129,
+   "end": 20.558
+  },
+  {
+   "word": "ist",
+   "start": 20.64,
+   "end": 20.849
+  },
+  {
+   "word": "älter",
+   "start": 20.988,
+   "end": 21.418
+  },
+  {
+   "word": "als",
+   "start": 21.522,
+   "end": 21.743
+  },
+  {
+   "word": "die",
+   "start": 21.801,
+   "end": 21.894
+  },
+  {
+   "word": "meisten",
+   "start": 21.94,
+   "end": 22.312
+  },
+  {
+   "word": "heutigen",
+   "start": 22.381,
+   "end": 22.799
+  },
+  {
+   "word": "Roboter.",
+   "start": 22.869,
+   "end": 23.565
+  },
+  {
+   "word": "1988",
+   "start": 24.111,
+   "end": 24.413
+  },
+  {
+   "word": "hat",
+   "start": 24.471,
+   "end": 24.564
+  },
+  {
+   "word": "der",
+   "start": 24.587,
+   "end": 24.703
+  },
+  {
+   "word": "Roboterforscher",
+   "start": 24.761,
+   "end": 25.586
+  },
+  {
+   "word": "Hans",
+   "start": 25.644,
+   "end": 25.876
+  },
+  {
+   "word": "Moravec",
+   "start": 25.934,
+   "end": 26.445
+  },
+  {
+   "word": "etwas",
+   "start": 26.514,
+   "end": 26.851
+  },
+  {
+   "word": "aufgeschrieben,",
+   "start": 26.932,
+   "end": 27.78
+  },
+  {
+   "word": "das",
+   "start": 27.826,
+   "end": 27.989
+  },
+  {
+   "word": "bis",
+   "start": 28.047,
+   "end": 28.163
+  },
+  {
+   "word": "heute",
+   "start": 28.221,
+   "end": 28.534
+  },
+  {
+   "word": "stimmt:",
+   "start": 28.593,
+   "end": 29.173
+  },
+  {
+   "word": "Was",
+   "start": 29.463,
+   "end": 29.637
+  },
+  {
+   "word": "uns",
+   "start": 29.707,
+   "end": 29.823
+  },
+  {
+   "word": "schwerfällt,",
+   "start": 29.846,
+   "end": 30.671
+  },
+  {
+   "word": "wie",
+   "start": 30.856,
+   "end": 31.054
+  },
+  {
+   "word": "Schach",
+   "start": 31.112,
+   "end": 31.46
+  },
+  {
+   "word": "oder",
+   "start": 31.565,
+   "end": 31.739
+  },
+  {
+   "word": "Mathematik,",
+   "start": 31.785,
+   "end": 32.54
+  },
+  {
+   "word": "fällt",
+   "start": 32.598,
+   "end": 32.888
+  },
+  {
+   "word": "Computern",
+   "start": 32.946,
+   "end": 33.539
+  },
+  {
+   "word": "leicht.",
+   "start": 33.643,
+   "end": 34.212
+  },
+  {
+   "word": "Und",
+   "start": 34.502,
+   "end": 34.63
+  },
+  {
+   "word": "was",
+   "start": 34.676,
+   "end": 34.804
+  },
+  {
+   "word": "uns",
+   "start": 34.862,
+   "end": 34.967
+  },
+  {
+   "word": "leichtfällt,",
+   "start": 35.025,
+   "end": 35.617
+  },
+  {
+   "word": "wie",
+   "start": 35.64,
+   "end": 35.837
+  },
+  {
+   "word": "Sehen,",
+   "start": 35.907,
+   "end": 36.406
+  },
+  {
+   "word": "Greifen,",
+   "start": 36.453,
+   "end": 37.022
+  },
+  {
+   "word": "sich",
+   "start": 37.091,
+   "end": 37.323
+  },
+  {
+   "word": "bewegen,",
+   "start": 37.381,
+   "end": 37.985
+  },
+  {
+   "word": "ist",
+   "start": 38.171,
+   "end": 38.415
+  },
+  {
+   "word": "für",
+   "start": 38.473,
+   "end": 38.624
+  },
+  {
+   "word": "Maschinen",
+   "start": 38.67,
+   "end": 39.193
+  },
+  {
+   "word": "extrem",
+   "start": 39.297,
+   "end": 40.052
+  },
+  {
+   "word": "schwer.",
+   "start": 40.156,
+   "end": 40.76
+  },
+  {
+   "word": "Ein",
+   "start": 41.108,
+   "end": 41.271
+  },
+  {
+   "word": "Computer",
+   "start": 41.329,
+   "end": 41.816
+  },
+  {
+   "word": "schlägt",
+   "start": 41.863,
+   "end": 42.258
+  },
+  {
+   "word": "seit",
+   "start": 42.304,
+   "end": 42.513
+  },
+  {
+   "word": "Jahrzehnten",
+   "start": 42.571,
+   "end": 43.303
+  },
+  {
+   "word": "jeden",
+   "start": 43.419,
+   "end": 43.709
+  },
+  {
+   "word": "Schachgroßmeister.",
+   "start": 43.755,
+   "end": 44.858
+  },
+  {
+   "word": "Aber",
+   "start": 45.149,
+   "end": 45.369
+  },
+  {
+   "word": "die",
+   "start": 45.404,
+   "end": 45.485
+  },
+  {
+   "word": "Figur",
+   "start": 45.532,
+   "end": 45.903
+  },
+  {
+   "word": "selbst",
+   "start": 45.961,
+   "end": 46.333
+  },
+  {
+   "word": "aufheben",
+   "start": 46.402,
+   "end": 46.96
+  },
+  {
+   "word": "und",
+   "start": 47.064,
+   "end": 47.25
+  },
+  {
+   "word": "sauber",
+   "start": 47.32,
+   "end": 47.68
+  },
+  {
+   "word": "auf",
+   "start": 47.714,
+   "end": 47.83
+  },
+  {
+   "word": "ein",
+   "start": 47.9,
+   "end": 48.016
+  },
+  {
+   "word": "anderes",
+   "start": 48.086,
+   "end": 48.399
+  },
+  {
+   "word": "Feld",
+   "start": 48.457,
+   "end": 48.678
+  },
+  {
+   "word": "setzen?",
+   "start": 48.713,
+   "end": 49.235
+  },
+  {
+   "word": "Daran",
+   "start": 49.526,
+   "end": 49.897
+  },
+  {
+   "word": "scheitern",
+   "start": 49.955,
+   "end": 50.408
+  },
+  {
+   "word": "Roboter",
+   "start": 50.478,
+   "end": 50.93
+  },
+  {
+   "word": "bis",
+   "start": 50.988,
+   "end": 51.186
+  },
+  {
+   "word": "heute",
+   "start": 51.255,
+   "end": 51.546
+  },
+  {
+   "word": "regelmäßig.",
+   "start": 51.615,
+   "end": 52.451
+  },
+  {
+   "word": "Das",
+   "start": 53.287,
+   "end": 53.473
+  },
+  {
+   "word": "nennt",
+   "start": 53.531,
+   "end": 53.717
+  },
+  {
+   "word": "man",
+   "start": 53.763,
+   "end": 53.891
+  },
+  {
+   "word": "das",
+   "start": 53.937,
+   "end": 54.135
+  },
+  {
+   "word": "Moravec-Paradox.",
+   "start": 54.32,
+   "end": 55.807
+  },
+  {
+   "word": "Und",
+   "start": 56.097,
+   "end": 56.294
+  },
+  {
+   "word": "nirgends",
+   "start": 56.364,
+   "end": 56.817
+  },
+  {
+   "word": "sieht",
+   "start": 56.84,
+   "end": 57.049
+  },
+  {
+   "word": "man",
+   "start": 57.107,
+   "end": 57.223
+  },
+  {
+   "word": "es",
+   "start": 57.281,
+   "end": 57.386
+  },
+  {
+   "word": "so",
+   "start": 57.444,
+   "end": 57.618
+  },
+  {
+   "word": "deutlich",
+   "start": 57.699,
+   "end": 58.187
+  },
+  {
+   "word": "wie",
+   "start": 58.349,
+   "end": 58.581
+  },
+  {
+   "word": "an",
+   "start": 58.686,
+   "end": 58.825
+  },
+  {
+   "word": "der",
+   "start": 58.872,
+   "end": 58.976
+  },
+  {
+   "word": "Hand.",
+   "start": 59.034,
+   "end": 59.835
+  },
+  {
+   "word": "Schau",
+   "start": 59.899,
+   "end": 60.12
+  },
+  {
+   "word": "mal",
+   "start": 60.166,
+   "end": 60.317
+  },
+  {
+   "word": "kurz",
+   "start": 60.387,
+   "end": 60.723
+  },
+  {
+   "word": "auf",
+   "start": 60.828,
+   "end": 60.979
+  },
+  {
+   "word": "deine",
+   "start": 61.037,
+   "end": 61.339
+  },
+  {
+   "word": "eigene",
+   "start": 61.397,
+   "end": 61.803
+  },
+  {
+   "word": "Hand.",
+   "start": 61.861,
+   "end": 62.384
+  },
+  {
+   "word": "Darin",
+   "start": 62.639,
+   "end": 62.976
+  },
+  {
+   "word": "stecken",
+   "start": 63.022,
+   "end": 63.382
+  },
+  {
+   "word": "siebenundzwanzig",
+   "start": 63.44,
+   "end": 64.299
+  },
+  {
+   "word": "Knochen,",
+   "start": 64.357,
+   "end": 65.031
+  },
+  {
+   "word": "über",
+   "start": 65.216,
+   "end": 65.46
+  },
+  {
+   "word": "dreißig",
+   "start": 65.507,
+   "end": 65.983
+  },
+  {
+   "word": "Muskeln",
+   "start": 66.041,
+   "end": 66.528
+  },
+  {
+   "word": "und",
+   "start": 66.668,
+   "end": 66.911
+  },
+  {
+   "word": "mehr",
+   "start": 67.051,
+   "end": 67.329
+  },
+  {
+   "word": "als",
+   "start": 67.399,
+   "end": 67.596
+  },
+  {
+   "word": "hundert",
+   "start": 67.643,
+   "end": 68.003
+  },
+  {
+   "word": "Bänder",
+   "start": 68.061,
+   "end": 68.479
+  },
+  {
+   "word": "und",
+   "start": 68.827,
+   "end": 69.082
+  },
+  {
+   "word": "Sehnen.",
+   "start": 69.245,
+   "end": 69.942
+  },
+  {
+   "word": "Allein",
+   "start": 70.232,
+   "end": 70.557
+  },
+  {
+   "word": "deine",
+   "start": 70.603,
+   "end": 70.812
+  },
+  {
+   "word": "Finger",
+   "start": 70.87,
+   "end": 71.149
+  },
+  {
+   "word": "haben",
+   "start": 71.207,
+   "end": 71.521
+  },
+  {
+   "word": "rund",
+   "start": 71.579,
+   "end": 71.95
+  },
+  {
+   "word": "zwanzig",
+   "start": 72.136,
+   "end": 72.774
+  },
+  {
+   "word": "Achsen,",
+   "start": 72.879,
+   "end": 73.471
+  },
+  {
+   "word": "um",
+   "start": 73.634,
+   "end": 73.773
+  },
+  {
+   "word": "die",
+   "start": 73.831,
+   "end": 73.959
+  },
+  {
+   "word": "sie",
+   "start": 74.005,
+   "end": 74.11
+  },
+  {
+   "word": "sich",
+   "start": 74.168,
+   "end": 74.33
+  },
+  {
+   "word": "bewegen",
+   "start": 74.389,
+   "end": 74.783
+  },
+  {
+   "word": "können.",
+   "start": 74.841,
+   "end": 75.387
+  },
+  {
+   "word": "Damit",
+   "start": 75.608,
+   "end": 75.921
+  },
+  {
+   "word": "beherrschst",
+   "start": 75.979,
+   "end": 76.478
+  },
+  {
+   "word": "du",
+   "start": 76.502,
+   "end": 76.618
+  },
+  {
+   "word": "etwa",
+   "start": 76.699,
+   "end": 76.989
+  },
+  {
+   "word": "dreiunddreißig",
+   "start": 77.036,
+   "end": 77.86
+  },
+  {
+   "word": "verschiedene",
+   "start": 77.895,
+   "end": 78.406
+  },
+  {
+   "word": "Griffe:",
+   "start": 78.464,
+   "end": 78.94
+  },
+  {
+   "word": "den",
+   "start": 79.102,
+   "end": 79.276
+  },
+  {
+   "word": "Pinzettengriff",
+   "start": 79.334,
+   "end": 80.124
+  },
+  {
+   "word": "für",
+   "start": 80.228,
+   "end": 80.402
+  },
+  {
+   "word": "eine",
+   "start": 80.449,
+   "end": 80.658
+  },
+  {
+   "word": "Nadel,",
+   "start": 80.716,
+   "end": 81.296
+  },
+  {
+   "word": "den",
+   "start": 81.552,
+   "end": 81.714
+  },
+  {
+   "word": "Kraftgriff",
+   "start": 81.772,
+   "end": 82.399
+  },
+  {
+   "word": "für",
+   "start": 82.504,
+   "end": 82.678
+  },
+  {
+   "word": "einen",
+   "start": 82.736,
+   "end": 82.991
+  },
+  {
+   "word": "Hammer,",
+   "start": 83.05,
+   "end": 83.56
+  },
+  {
+   "word": "den",
+   "start": 83.746,
+   "end": 83.909
+  },
+  {
+   "word": "vorsichtigen",
+   "start": 83.978,
+   "end": 84.64
+  },
+  {
+   "word": "Griff",
+   "start": 84.698,
+   "end": 84.977
+  },
+  {
+   "word": "für",
+   "start": 85.081,
+   "end": 85.267
+  },
+  {
+   "word": "ein",
+   "start": 85.313,
+   "end": 85.453
+  },
+  {
+   "word": "rohes",
+   "start": 85.511,
+   "end": 85.894
+  },
+  {
+   "word": "Ei.",
+   "start": 86.057,
+   "end": 86.521
+  },
+  {
+   "word": "Und",
+   "start": 87.067,
+   "end": 87.241
+  },
+  {
+   "word": "jetzt",
+   "start": 87.299,
+   "end": 87.554
+  },
+  {
+   "word": "kommt",
+   "start": 87.624,
+   "end": 87.844
+  },
+  {
+   "word": "das",
+   "start": 87.868,
+   "end": 88.007
+  },
+  {
+   "word": "Spannende:",
+   "start": 88.042,
+   "end": 88.773
+  },
+  {
+   "word": "Die",
+   "start": 88.994,
+   "end": 89.121
+  },
+  {
+   "word": "meisten",
+   "start": 89.179,
+   "end": 89.528
+  },
+  {
+   "word": "großen",
+   "start": 89.574,
+   "end": 89.934
+  },
+  {
+   "word": "Muskeln,",
+   "start": 89.981,
+   "end": 90.41
+  },
+  {
+   "word": "die",
+   "start": 90.433,
+   "end": 90.526
+  },
+  {
+   "word": "deine",
+   "start": 90.573,
+   "end": 90.816
+  },
+  {
+   "word": "Finger",
+   "start": 90.863,
+   "end": 91.107
+  },
+  {
+   "word": "bewegen,",
+   "start": 91.153,
+   "end": 91.676
+  },
+  {
+   "word": "sitzen",
+   "start": 91.734,
+   "end": 92.047
+  },
+  {
+   "word": "gar",
+   "start": 92.105,
+   "end": 92.268
+  },
+  {
+   "word": "nicht",
+   "start": 92.303,
+   "end": 92.488
+  },
+  {
+   "word": "in",
+   "start": 92.546,
+   "end": 92.604
+  },
+  {
+   "word": "der",
+   "start": 92.651,
+   "end": 92.755
+  },
+  {
+   "word": "Hand.",
+   "start": 92.802,
+   "end": 93.289
+  },
+  {
+   "word": "Sie",
+   "start": 93.51,
+   "end": 93.649
+  },
+  {
+   "word": "sitzen",
+   "start": 93.707,
+   "end": 94.021
+  },
+  {
+   "word": "im",
+   "start": 94.056,
+   "end": 94.16
+  },
+  {
+   "word": "Unterarm.",
+   "start": 94.265,
+   "end": 95.019
+  },
+  {
+   "word": "Von",
+   "start": 95.31,
+   "end": 95.507
+  },
+  {
+   "word": "dort",
+   "start": 95.553,
+   "end": 95.832
+  },
+  {
+   "word": "ziehen",
+   "start": 95.89,
+   "end": 96.25
+  },
+  {
+   "word": "lange",
+   "start": 96.354,
+   "end": 96.633
+  },
+  {
+   "word": "Sehnen",
+   "start": 96.703,
+   "end": 97.19
+  },
+  {
+   "word": "wie",
+   "start": 97.272,
+   "end": 97.434
+  },
+  {
+   "word": "Seile",
+   "start": 97.492,
+   "end": 97.957
+  },
+  {
+   "word": "bis",
+   "start": 98.061,
+   "end": 98.282
+  },
+  {
+   "word": "in",
+   "start": 98.351,
+   "end": 98.409
+  },
+  {
+   "word": "die",
+   "start": 98.456,
+   "end": 98.537
+  },
+  {
+   "word": "Fingerspitzen.",
+   "start": 98.584,
+   "end": 99.501
+  },
+  {
+   "word": "Merk",
+   "start": 99.849,
+   "end": 100.081
+  },
+  {
+   "word": "dir",
+   "start": 100.139,
+   "end": 100.244
+  },
+  {
+   "word": "das.",
+   "start": 100.29,
+   "end": 100.755
+  },
+  {
+   "word": "Das",
+   "start": 101.045,
+   "end": 101.219
+  },
+  {
+   "word": "wird",
+   "start": 101.277,
+   "end": 101.428
+  },
+  {
+   "word": "gleich",
+   "start": 101.474,
+   "end": 101.753
+  },
+  {
+   "word": "wichtig.",
+   "start": 101.811,
+   "end": 102.763
+  },
+  {
+   "word": "Wer",
+   "start": 102.818,
+   "end": 103.027
+  },
+  {
+   "word": "eine",
+   "start": 103.073,
+   "end": 103.236
+  },
+  {
+   "word": "Roboterhand",
+   "start": 103.282,
+   "end": 103.875
+  },
+  {
+   "word": "bauen",
+   "start": 103.933,
+   "end": 104.223
+  },
+  {
+   "word": "will,",
+   "start": 104.281,
+   "end": 104.536
+  },
+  {
+   "word": "braucht",
+   "start": 104.571,
+   "end": 104.931
+  },
+  {
+   "word": "für",
+   "start": 104.989,
+   "end": 105.163
+  },
+  {
+   "word": "jede",
+   "start": 105.221,
+   "end": 105.477
+  },
+  {
+   "word": "Bewegung",
+   "start": 105.535,
+   "end": 106.034
+  },
+  {
+   "word": "einen",
+   "start": 106.115,
+   "end": 106.359
+  },
+  {
+   "word": "Antrieb.",
+   "start": 106.464,
+   "end": 107.114
+  },
+  {
+   "word": "Und",
+   "start": 107.404,
+   "end": 107.543
+  },
+  {
+   "word": "da",
+   "start": 107.59,
+   "end": 107.683
+  },
+  {
+   "word": "hat",
+   "start": 107.741,
+   "end": 107.88
+  },
+  {
+   "word": "die",
+   "start": 107.915,
+   "end": 107.984
+  },
+  {
+   "word": "Natur",
+   "start": 108.042,
+   "end": 108.53
+  },
+  {
+   "word": "einen",
+   "start": 108.588,
+   "end": 108.832
+  },
+  {
+   "word": "riesigen",
+   "start": 108.936,
+   "end": 109.494
+  },
+  {
+   "word": "Vorsprung.",
+   "start": 109.552,
+   "end": 110.26
+  },
+  {
+   "word": "Ein",
+   "start": 110.515,
+   "end": 110.701
+  },
+  {
+   "word": "Muskel",
+   "start": 110.759,
+   "end": 111.131
+  },
+  {
+   "word": "liefert",
+   "start": 111.212,
+   "end": 111.607
+  },
+  {
+   "word": "pro",
+   "start": 111.665,
+   "end": 111.851
+  },
+  {
+   "word": "Kilogramm",
+   "start": 111.92,
+   "end": 112.454
+  },
+  {
+   "word": "etwa",
+   "start": 112.559,
+   "end": 112.849
+  },
+  {
+   "word": "fünfmal",
+   "start": 112.954,
+   "end": 113.499
+  },
+  {
+   "word": "so",
+   "start": 113.557,
+   "end": 113.65
+  },
+  {
+   "word": "viel",
+   "start": 113.708,
+   "end": 113.906
+  },
+  {
+   "word": "Leistung",
+   "start": 113.964,
+   "end": 114.428
+  },
+  {
+   "word": "wie",
+   "start": 114.649,
+   "end": 114.811
+  },
+  {
+   "word": "ein",
+   "start": 114.869,
+   "end": 114.997
+  },
+  {
+   "word": "typischer",
+   "start": 115.055,
+   "end": 115.508
+  },
+  {
+   "word": "Elektromotor.",
+   "start": 115.577,
+   "end": 116.599
+  },
+  {
+   "word": "Packt",
+   "start": 116.889,
+   "end": 117.145
+  },
+  {
+   "word": "man",
+   "start": 117.203,
+   "end": 117.331
+  },
+  {
+   "word": "also",
+   "start": 117.377,
+   "end": 117.598
+  },
+  {
+   "word": "genug",
+   "start": 117.656,
+   "end": 117.934
+  },
+  {
+   "word": "Motoren",
+   "start": 117.992,
+   "end": 118.48
+  },
+  {
+   "word": "für",
+   "start": 118.538,
+   "end": 118.666
+  },
+  {
+   "word": "zwanzig",
+   "start": 118.724,
+   "end": 119.13
+  },
+  {
+   "word": "Fingerachsen",
+   "start": 119.153,
+   "end": 119.734
+  },
+  {
+   "word": "in",
+   "start": 119.792,
+   "end": 119.862
+  },
+  {
+   "word": "eine",
+   "start": 119.931,
+   "end": 120.129
+  },
+  {
+   "word": "Hand,",
+   "start": 120.175,
+   "end": 120.512
+  },
+  {
+   "word": "wird",
+   "start": 120.697,
+   "end": 120.918
+  },
+  {
+   "word": "sie",
+   "start": 120.965,
+   "end": 121.081
+  },
+  {
+   "word": "dick,",
+   "start": 121.139,
+   "end": 121.51
+  },
+  {
+   "word": "schwer",
+   "start": 121.568,
+   "end": 121.963
+  },
+  {
+   "word": "und",
+   "start": 122.067,
+   "end": 122.265
+  },
+  {
+   "word": "träge.",
+   "start": 122.334,
+   "end": 122.95
+  },
+  {
+   "word": "Elon",
+   "start": 123.24,
+   "end": 123.577
+  },
+  {
+   "word": "Musk",
+   "start": 123.635,
+   "end": 123.913
+  },
+  {
+   "word": "hat",
+   "start": 123.96,
+   "end": 124.064
+  },
+  {
+   "word": "über",
+   "start": 124.122,
+   "end": 124.308
+  },
+  {
+   "word": "frühe",
+   "start": 124.366,
+   "end": 124.703
+  },
+  {
+   "word": "Entwürfe",
+   "start": 124.761,
+   "end": 125.249
+  },
+  {
+   "word": "von",
+   "start": 125.307,
+   "end": 125.469
+  },
+  {
+   "word": "Teslas",
+   "start": 125.527,
+   "end": 125.934
+  },
+  {
+   "word": "Roboter",
+   "start": 125.992,
+   "end": 126.421
+  },
+  {
+   "word": "Optimus",
+   "start": 126.526,
+   "end": 127.048
+  },
+  {
+   "word": "gesagt,",
+   "start": 127.396,
+   "end": 127.954
+  },
+  {
+   "word": "das",
+   "start": 128.012,
+   "end": 128.221
+  },
+  {
+   "word": "führe",
+   "start": 128.279,
+   "end": 128.627
+  },
+  {
+   "word": "zu",
+   "start": 128.697,
+   "end": 128.871
+  },
+  {
+   "word": "„riesigen",
+   "start": 128.917,
+   "end": 129.51
+  },
+  {
+   "word": "Händen,",
+   "start": 129.568,
+   "end": 129.963
+  },
+  {
+   "word": "die",
+   "start": 129.997,
+   "end": 130.114
+  },
+  {
+   "word": "komisch",
+   "start": 130.172,
+   "end": 130.543
+  },
+  {
+   "word": "aussehen\".",
+   "start": 130.613,
+   "end": 131.286
+  },
+  {
+   "word": "Die",
+   "start": 131.576,
+   "end": 131.716
+  },
+  {
+   "word": "Lösung?",
+   "start": 131.774,
+   "end": 132.366
+  },
+  {
+   "word": "Man",
+   "start": 132.586,
+   "end": 132.784
+  },
+  {
+   "word": "macht",
+   "start": 132.842,
+   "end": 133.144
+  },
+  {
+   "word": "es",
+   "start": 133.248,
+   "end": 133.353
+  },
+  {
+   "word": "wie",
+   "start": 133.457,
+   "end": 133.608
+  },
+  {
+   "word": "die",
+   "start": 133.655,
+   "end": 133.771
+  },
+  {
+   "word": "Natur.",
+   "start": 133.829,
+   "end": 134.816
+  },
+  {
+   "word": "Laut",
+   "start": 135.164,
+   "end": 135.431
+  },
+  {
+   "word": "Tesla",
+   "start": 135.489,
+   "end": 135.988
+  },
+  {
+   "word": "sitzen",
+   "start": 136.093,
+   "end": 136.453
+  },
+  {
+   "word": "bei",
+   "start": 136.511,
+   "end": 136.638
+  },
+  {
+   "word": "der",
+   "start": 136.685,
+   "end": 136.801
+  },
+  {
+   "word": "neueren",
+   "start": 136.859,
+   "end": 137.3
+  },
+  {
+   "word": "Optimus-Hand",
+   "start": 137.405,
+   "end": 138.101
+  },
+  {
+   "word": "alle",
+   "start": 138.264,
+   "end": 138.589
+  },
+  {
+   "word": "Antriebe",
+   "start": 138.67,
+   "end": 139.193
+  },
+  {
+   "word": "im",
+   "start": 139.216,
+   "end": 139.309
+  },
+  {
+   "word": "Unterarm,",
+   "start": 139.39,
+   "end": 139.982
+  },
+  {
+   "word": "und",
+   "start": 140.028,
+   "end": 140.156
+  },
+  {
+   "word": "die",
+   "start": 140.203,
+   "end": 140.319
+  },
+  {
+   "word": "Hand",
+   "start": 140.377,
+   "end": 140.644
+  },
+  {
+   "word": "hat",
+   "start": 140.713,
+   "end": 140.899
+  },
+  {
+   "word": "zweiundzwanzig",
+   "start": 140.957,
+   "end": 141.805
+  },
+  {
+   "word": "Freiheitsgrade.",
+   "start": 141.84,
+   "end": 142.838
+  },
+  {
+   "word": "Ein",
+   "start": 143.128,
+   "end": 143.268
+  },
+  {
+   "word": "Patent",
+   "start": 143.326,
+   "end": 143.72
+  },
+  {
+   "word": "von",
+   "start": 143.778,
+   "end": 143.929
+  },
+  {
+   "word": "2026",
+   "start": 143.987,
+   "end": 145.381
+  },
+  {
+   "word": "zeigt:",
+   "start": 145.485,
+   "end": 145.973
+  },
+  {
+   "word": "Drei",
+   "start": 146.263,
+   "end": 146.565
+  },
+  {
+   "word": "dünne",
+   "start": 146.635,
+   "end": 146.925
+  },
+  {
+   "word": "Seile",
+   "start": 146.995,
+   "end": 147.32
+  },
+  {
+   "word": "pro",
+   "start": 147.378,
+   "end": 147.54
+  },
+  {
+   "word": "Finger",
+   "start": 147.61,
+   "end": 147.935
+  },
+  {
+   "word": "laufen",
+   "start": 148.039,
+   "end": 148.457
+  },
+  {
+   "word": "vom",
+   "start": 148.527,
+   "end": 148.724
+  },
+  {
+   "word": "Unterarm",
+   "start": 148.829,
+   "end": 149.351
+  },
+  {
+   "word": "durchs",
+   "start": 149.409,
+   "end": 149.618
+  },
+  {
+   "word": "Handgelenk",
+   "start": 149.676,
+   "end": 150.327
+  },
+  {
+   "word": "bis",
+   "start": 150.489,
+   "end": 150.721
+  },
+  {
+   "word": "in",
+   "start": 150.826,
+   "end": 150.93
+  },
+  {
+   "word": "die",
+   "start": 150.977,
+   "end": 151.07
+  },
+  {
+   "word": "Fingerglieder.",
+   "start": 151.128,
+   "end": 152.045
+  },
+  {
+   "word": "Künstliche",
+   "start": 152.3,
+   "end": 152.869
+  },
+  {
+   "word": "Sehnen",
+   "start": 152.939,
+   "end": 153.334
+  },
+  {
+   "word": "also.",
+   "start": 153.438,
+   "end": 154.03
+  },
+  {
+   "word": "Nur:",
+   "start": 154.32,
+   "end": 154.808
+  },
+  {
+   "word": "Seile",
+   "start": 155.098,
+   "end": 155.574
+  },
+  {
+   "word": "dehnen",
+   "start": 155.679,
+   "end": 156.12
+  },
+  {
+   "word": "sich,",
+   "start": 156.178,
+   "end": 156.608
+  },
+  {
+   "word": "reiben",
+   "start": 156.77,
+   "end": 157.281
+  },
+  {
+   "word": "und",
+   "start": 157.502,
+   "end": 157.78
+  },
+  {
+   "word": "verhalten",
+   "start": 157.862,
+   "end": 158.454
+  },
+  {
+   "word": "sich",
+   "start": 158.512,
+   "end": 158.721
+  },
+  {
+   "word": "nie",
+   "start": 158.837,
+   "end": 159.069
+  },
+  {
+   "word": "ganz",
+   "start": 159.173,
+   "end": 159.475
+  },
+  {
+   "word": "gleich.",
+   "start": 159.545,
+   "end": 160.114
+  },
+  {
+   "word": "Und",
+   "start": 160.404,
+   "end": 160.555
+  },
+  {
+   "word": "wer",
+   "start": 160.601,
+   "end": 160.729
+  },
+  {
+   "word": "viel",
+   "start": 160.787,
+   "end": 160.996
+  },
+  {
+   "word": "Geschicklichkeit",
+   "start": 161.054,
+   "end": 161.844
+  },
+  {
+   "word": "einbaut,",
+   "start": 161.913,
+   "end": 162.471
+  },
+  {
+   "word": "verliert",
+   "start": 162.656,
+   "end": 163.121
+  },
+  {
+   "word": "oft",
+   "start": 163.226,
+   "end": 163.539
+  },
+  {
+   "word": "an",
+   "start": 163.643,
+   "end": 163.794
+  },
+  {
+   "word": "Kraft.",
+   "start": 163.876,
+   "end": 164.468
+  },
+  {
+   "word": "Deine",
+   "start": 164.758,
+   "end": 165.025
+  },
+  {
+   "word": "Hand",
+   "start": 165.072,
+   "end": 165.327
+  },
+  {
+   "word": "kann",
+   "start": 165.408,
+   "end": 165.606
+  },
+  {
+   "word": "eine",
+   "start": 165.664,
+   "end": 165.861
+  },
+  {
+   "word": "Nadel",
+   "start": 165.919,
+   "end": 166.267
+  },
+  {
+   "word": "einfädeln",
+   "start": 166.349,
+   "end": 166.976
+  },
+  {
+   "word": "und",
+   "start": 167.08,
+   "end": 167.231
+  },
+  {
+   "word": "im",
+   "start": 167.289,
+   "end": 167.37
+  },
+  {
+   "word": "nächsten",
+   "start": 167.428,
+   "end": 167.788
+  },
+  {
+   "word": "Moment",
+   "start": 167.823,
+   "end": 168.195
+  },
+  {
+   "word": "mit",
+   "start": 168.253,
+   "end": 168.415
+  },
+  {
+   "word": "großer",
+   "start": 168.473,
+   "end": 168.856
+  },
+  {
+   "word": "Kraft",
+   "start": 168.926,
+   "end": 169.286
+  },
+  {
+   "word": "zudrücken.",
+   "start": 169.344,
+   "end": 170.11
+  },
+  {
+   "word": "Beides",
+   "start": 170.459,
+   "end": 170.83
+  },
+  {
+   "word": "in",
+   "start": 170.888,
+   "end": 170.946
+  },
+  {
+   "word": "einer",
+   "start": 171.004,
+   "end": 171.213
+  },
+  {
+   "word": "Roboterhand",
+   "start": 171.26,
+   "end": 171.887
+  },
+  {
+   "word": "zu",
+   "start": 171.945,
+   "end": 172.049
+  },
+  {
+   "word": "vereinen,",
+   "start": 172.107,
+   "end": 172.641
+  },
+  {
+   "word": "ist",
+   "start": 172.688,
+   "end": 172.931
+  },
+  {
+   "word": "bis",
+   "start": 173.036,
+   "end": 173.233
+  },
+  {
+   "word": "heute",
+   "start": 173.303,
+   "end": 173.616
+  },
+  {
+   "word": "ein",
+   "start": 173.686,
+   "end": 173.825
+  },
+  {
+   "word": "Kompromiss.",
+   "start": 173.883,
+   "end": 175.033
+  },
+  {
+   "word": "Die",
+   "start": 175.099,
+   "end": 175.262
+  },
+  {
+   "word": "zweite",
+   "start": 175.308,
+   "end": 175.656
+  },
+  {
+   "word": "Hürde",
+   "start": 175.714,
+   "end": 176.028
+  },
+  {
+   "word": "ist",
+   "start": 176.109,
+   "end": 176.318
+  },
+  {
+   "word": "noch",
+   "start": 176.423,
+   "end": 176.62
+  },
+  {
+   "word": "größer.",
+   "start": 176.678,
+   "end": 177.351
+  },
+  {
+   "word": "Deine",
+   "start": 177.642,
+   "end": 177.897
+  },
+  {
+   "word": "Fingerspitzen",
+   "start": 177.943,
+   "end": 178.559
+  },
+  {
+   "word": "spüren",
+   "start": 178.605,
+   "end": 179.023
+  },
+  {
+   "word": "ein",
+   "start": 179.104,
+   "end": 179.279
+  },
+  {
+   "word": "Muster,",
+   "start": 179.337,
+   "end": 179.813
+  },
+  {
+   "word": "das",
+   "start": 179.917,
+   "end": 180.115
+  },
+  {
+   "word": "nur",
+   "start": 180.184,
+   "end": 180.358
+  },
+  {
+   "word": "dreizehn",
+   "start": 180.416,
+   "end": 181.008
+  },
+  {
+   "word": "Nanometer",
+   "start": 181.067,
+   "end": 181.705
+  },
+  {
+   "word": "tief",
+   "start": 181.775,
+   "end": 182.03
+  },
+  {
+   "word": "ist.",
+   "start": 182.111,
+   "end": 182.518
+  },
+  {
+   "word": "Und",
+   "start": 182.808,
+   "end": 182.959
+  },
+  {
+   "word": "du",
+   "start": 182.982,
+   "end": 183.087
+  },
+  {
+   "word": "reagierst",
+   "start": 183.168,
+   "end": 183.76
+  },
+  {
+   "word": "auf",
+   "start": 183.818,
+   "end": 183.911
+  },
+  {
+   "word": "eine",
+   "start": 183.981,
+   "end": 184.143
+  },
+  {
+   "word": "Berührung",
+   "start": 184.201,
+   "end": 184.805
+  },
+  {
+   "word": "in",
+   "start": 184.886,
+   "end": 185.014
+  },
+  {
+   "word": "rund",
+   "start": 185.084,
+   "end": 185.409
+  },
+  {
+   "word": "fünfzehn",
+   "start": 185.548,
+   "end": 186.117
+  },
+  {
+   "word": "Millisekunden.",
+   "start": 186.187,
+   "end": 187.115
+  },
+  {
+   "word": "Etwa",
+   "start": 187.58,
+   "end": 187.963
+  },
+  {
+   "word": "ein",
+   "start": 188.044,
+   "end": 188.323
+  },
+  {
+   "word": "Fünftel",
+   "start": 188.393,
+   "end": 188.799
+  },
+  {
+   "word": "der",
+   "start": 188.869,
+   "end": 188.996
+  },
+  {
+   "word": "Hirnfläche,",
+   "start": 189.054,
+   "end": 189.739
+  },
+  {
+   "word": "die",
+   "start": 189.809,
+   "end": 189.948
+  },
+  {
+   "word": "für",
+   "start": 190.006,
+   "end": 190.146
+  },
+  {
+   "word": "den",
+   "start": 190.181,
+   "end": 190.343
+  },
+  {
+   "word": "Tastsinn",
+   "start": 190.413,
+   "end": 190.877
+  },
+  {
+   "word": "zuständig",
+   "start": 190.935,
+   "end": 191.516
+  },
+  {
+   "word": "ist,",
+   "start": 191.574,
+   "end": 191.899
+  },
+  {
+   "word": "gehört",
+   "start": 192.085,
+   "end": 192.526
+  },
+  {
+   "word": "allein",
+   "start": 192.711,
+   "end": 193.129
+  },
+  {
+   "word": "deiner",
+   "start": 193.199,
+   "end": 193.489
+  },
+  {
+   "word": "Hand.",
+   "start": 193.547,
+   "end": 194.035
+  },
+  {
+   "word": "Ein",
+   "start": 195.033,
+   "end": 195.208
+  },
+  {
+   "word": "Roboter",
+   "start": 195.266,
+   "end": 195.649
+  },
+  {
+   "word": "dagegen",
+   "start": 195.707,
+   "end": 196.194
+  },
+  {
+   "word": "sieht",
+   "start": 196.253,
+   "end": 196.462
+  },
+  {
+   "word": "vor",
+   "start": 196.508,
+   "end": 196.636
+  },
+  {
+   "word": "allem",
+   "start": 196.67,
+   "end": 196.868
+  },
+  {
+   "word": "mit",
+   "start": 196.914,
+   "end": 197.065
+  },
+  {
+   "word": "Kameras.",
+   "start": 197.135,
+   "end": 197.913
+  },
+  {
+   "word": "Aber",
+   "start": 198.203,
+   "end": 198.424
+  },
+  {
+   "word": "ein",
+   "start": 198.458,
+   "end": 198.551
+  },
+  {
+   "word": "Kamerabild",
+   "start": 198.609,
+   "end": 199.213
+  },
+  {
+   "word": "verrät",
+   "start": 199.271,
+   "end": 199.643
+  },
+  {
+   "word": "nicht,",
+   "start": 199.724,
+   "end": 200.13
+  },
+  {
+   "word": "wie",
+   "start": 200.188,
+   "end": 200.362
+  },
+  {
+   "word": "kurz",
+   "start": 200.432,
+   "end": 200.769
+  },
+  {
+   "word": "ein",
+   "start": 200.838,
+   "end": 201.013
+  },
+  {
+   "word": "Ei",
+   "start": 201.117,
+   "end": 201.28
+  },
+  {
+   "word": "davor",
+   "start": 201.338,
+   "end": 201.744
+  },
+  {
+   "word": "ist,",
+   "start": 201.767,
+   "end": 201.976
+  },
+  {
+   "word": "zu",
+   "start": 202.011,
+   "end": 202.15
+  },
+  {
+   "word": "zerbrechen.",
+   "start": 202.22,
+   "end": 202.94
+  },
+  {
+   "word": "Dafür",
+   "start": 203.288,
+   "end": 203.625
+  },
+  {
+   "word": "müsste",
+   "start": 203.671,
+   "end": 203.915
+  },
+  {
+   "word": "der",
+   "start": 203.973,
+   "end": 204.078
+  },
+  {
+   "word": "Roboter",
+   "start": 204.124,
+   "end": 204.484
+  },
+  {
+   "word": "gleichzeitig",
+   "start": 204.53,
+   "end": 205.204
+  },
+  {
+   "word": "wissen,",
+   "start": 205.25,
+   "end": 205.529
+  },
+  {
+   "word": "wo",
+   "start": 205.552,
+   "end": 205.645
+  },
+  {
+   "word": "seine",
+   "start": 205.691,
+   "end": 205.924
+  },
+  {
+   "word": "Finger",
+   "start": 205.97,
+   "end": 206.225
+  },
+  {
+   "word": "sind,",
+   "start": 206.295,
+   "end": 206.667
+  },
+  {
+   "word": "wo",
+   "start": 206.852,
+   "end": 206.98
+  },
+  {
+   "word": "das",
+   "start": 207.027,
+   "end": 207.177
+  },
+  {
+   "word": "Ei",
+   "start": 207.282,
+   "end": 207.468
+  },
+  {
+   "word": "ist,",
+   "start": 207.503,
+   "end": 207.909
+  },
+  {
+   "word": "wie",
+   "start": 208.095,
+   "end": 208.257
+  },
+  {
+   "word": "fest",
+   "start": 208.327,
+   "end": 208.617
+  },
+  {
+   "word": "er",
+   "start": 208.675,
+   "end": 208.768
+  },
+  {
+   "word": "drückt",
+   "start": 208.826,
+   "end": 209.174
+  },
+  {
+   "word": "und",
+   "start": 209.523,
+   "end": 209.708
+  },
+  {
+   "word": "ob",
+   "start": 209.79,
+   "end": 209.929
+  },
+  {
+   "word": "es",
+   "start": 209.987,
+   "end": 210.057
+  },
+  {
+   "word": "rutscht.",
+   "start": 210.138,
+   "end": 210.695
+  },
+  {
+   "word": "Tastsensoren",
+   "start": 210.951,
+   "end": 211.74
+  },
+  {
+   "word": "gibt",
+   "start": 211.787,
+   "end": 212.007
+  },
+  {
+   "word": "es.",
+   "start": 212.065,
+   "end": 212.332
+  },
+  {
+   "word": "Aber",
+   "start": 212.553,
+   "end": 212.773
+  },
+  {
+   "word": "sie",
+   "start": 212.808,
+   "end": 212.936
+  },
+  {
+   "word": "sind",
+   "start": 212.971,
+   "end": 213.157
+  },
+  {
+   "word": "teuer,",
+   "start": 213.226,
+   "end": 213.656
+  },
+  {
+   "word": "oft",
+   "start": 213.737,
+   "end": 213.993
+  },
+  {
+   "word": "sperrig,",
+   "start": 214.039,
+   "end": 214.619
+  },
+  {
+   "word": "und",
+   "start": 214.724,
+   "end": 214.852
+  },
+  {
+   "word": "Roboterhände",
+   "start": 214.921,
+   "end": 215.583
+  },
+  {
+   "word": "haben",
+   "start": 215.641,
+   "end": 215.873
+  },
+  {
+   "word": "bisher",
+   "start": 215.92,
+   "end": 216.21
+  },
+  {
+   "word": "nur",
+   "start": 216.268,
+   "end": 216.442
+  },
+  {
+   "word": "wenige",
+   "start": 216.489,
+   "end": 216.86
+  },
+  {
+   "word": "davon.",
+   "start": 216.907,
+   "end": 217.777
+  },
+  {
+   "word": "Moderne",
+   "start": 217.835,
+   "end": 218.311
+  },
+  {
+   "word": "Roboter",
+   "start": 218.369,
+   "end": 218.845
+  },
+  {
+   "word": "lernen",
+   "start": 218.95,
+   "end": 219.298
+  },
+  {
+   "word": "aus",
+   "start": 219.402,
+   "end": 219.6
+  },
+  {
+   "word": "Daten.",
+   "start": 219.704,
+   "end": 220.343
+  },
+  {
+   "word": "Für",
+   "start": 220.633,
+   "end": 220.784
+  },
+  {
+   "word": "das",
+   "start": 220.819,
+   "end": 220.981
+  },
+  {
+   "word": "Sehen",
+   "start": 221.016,
+   "end": 221.33
+  },
+  {
+   "word": "gibt",
+   "start": 221.388,
+   "end": 221.608
+  },
+  {
+   "word": "es",
+   "start": 221.655,
+   "end": 221.736
+  },
+  {
+   "word": "davon",
+   "start": 221.782,
+   "end": 222.049
+  },
+  {
+   "word": "gigantische",
+   "start": 222.107,
+   "end": 222.804
+  },
+  {
+   "word": "Mengen.",
+   "start": 222.862,
+   "end": 223.408
+  },
+  {
+   "word": "Für",
+   "start": 223.698,
+   "end": 223.849
+  },
+  {
+   "word": "das",
+   "start": 223.884,
+   "end": 224.035
+  },
+  {
+   "word": "Tasten",
+   "start": 224.093,
+   "end": 224.557
+  },
+  {
+   "word": "nicht.",
+   "start": 224.743,
+   "end": 225.265
+  },
+  {
+   "word": "Tastdatensätze",
+   "start": 225.811,
+   "end": 226.81
+  },
+  {
+   "word": "sind",
+   "start": 226.891,
+   "end": 227.065
+  },
+  {
+   "word": "im",
+   "start": 227.123,
+   "end": 227.181
+  },
+  {
+   "word": "Vergleich",
+   "start": 227.239,
+   "end": 227.68
+  },
+  {
+   "word": "noch",
+   "start": 227.82,
+   "end": 228.075
+  },
+  {
+   "word": "winzig.",
+   "start": 228.156,
+   "end": 228.876
+  },
+  {
+   "word": "Es",
+   "start": 229.166,
+   "end": 229.317
+  },
+  {
+   "word": "geht",
+   "start": 229.375,
+   "end": 229.538
+  },
+  {
+   "word": "aber",
+   "start": 229.596,
+   "end": 229.77
+  },
+  {
+   "word": "voran.",
+   "start": 229.816,
+   "end": 230.385
+  },
+  {
+   "word": "Ein",
+   "start": 230.606,
+   "end": 230.803
+  },
+  {
+   "word": "Team",
+   "start": 230.861,
+   "end": 231.07
+  },
+  {
+   "word": "der",
+   "start": 231.152,
+   "end": 231.291
+  },
+  {
+   "word": "Zhejiang-Universität",
+   "start": 231.349,
+   "end": 232.592
+  },
+  {
+   "word": "hat",
+   "start": 232.673,
+   "end": 232.847
+  },
+  {
+   "word": "2026",
+   "start": 232.905,
+   "end": 234.136
+  },
+  {
+   "word": "einem",
+   "start": 234.24,
+   "end": 234.473
+  },
+  {
+   "word": "Roboter",
+   "start": 234.542,
+   "end": 235.03
+  },
+  {
+   "word": "Sehen,",
+   "start": 235.32,
+   "end": 235.866
+  },
+  {
+   "word": "Tasten",
+   "start": 236.005,
+   "end": 236.539
+  },
+  {
+   "word": "und",
+   "start": 236.644,
+   "end": 236.841
+  },
+  {
+   "word": "Lernen",
+   "start": 236.945,
+   "end": 237.317
+  },
+  {
+   "word": "kombiniert",
+   "start": 237.387,
+   "end": 237.921
+  },
+  {
+   "word": "beigebracht.",
+   "start": 237.979,
+   "end": 238.768
+  },
+  {
+   "word": "Ergebnis:",
+   "start": 239.059,
+   "end": 239.744
+  },
+  {
+   "word": "fünfundachtzig",
+   "start": 239.929,
+   "end": 240.754
+  },
+  {
+   "word": "Prozent",
+   "start": 240.8,
+   "end": 241.218
+  },
+  {
+   "word": "Erfolg",
+   "start": 241.288,
+   "end": 241.764
+  },
+  {
+   "word": "bei",
+   "start": 241.868,
+   "end": 242.089
+  },
+  {
+   "word": "fünf",
+   "start": 242.147,
+   "end": 242.437
+  },
+  {
+   "word": "schwierigen",
+   "start": 242.495,
+   "end": 243.029
+  },
+  {
+   "word": "Aufgaben",
+   "start": 243.099,
+   "end": 243.586
+  },
+  {
+   "word": "mit",
+   "start": 243.807,
+   "end": 243.981
+  },
+  {
+   "word": "fünfundzwanzig",
+   "start": 244.016,
+   "end": 244.759
+  },
+  {
+   "word": "verschiedenen",
+   "start": 244.805,
+   "end": 245.374
+  },
+  {
+   "word": "Gegenständen.",
+   "start": 245.432,
+   "end": 246.326
+  },
+  {
+   "word": "Klingt",
+   "start": 246.675,
+   "end": 246.953
+  },
+  {
+   "word": "gut.",
+   "start": 246.988,
+   "end": 247.453
+  },
+  {
+   "word": "Aber",
+   "start": 247.708,
+   "end": 247.929
+  },
+  {
+   "word": "überleg",
+   "start": 247.975,
+   "end": 248.347
+  },
+  {
+   "word": "mal,",
+   "start": 248.405,
+   "end": 248.579
+  },
+  {
+   "word": "was",
+   "start": 248.614,
+   "end": 248.788
+  },
+  {
+   "word": "fünfzehn",
+   "start": 248.846,
+   "end": 249.299
+  },
+  {
+   "word": "Prozent",
+   "start": 249.357,
+   "end": 249.787
+  },
+  {
+   "word": "Fehler",
+   "start": 249.845,
+   "end": 250.147
+  },
+  {
+   "word": "bei",
+   "start": 250.216,
+   "end": 250.355
+  },
+  {
+   "word": "einer",
+   "start": 250.414,
+   "end": 250.657
+  },
+  {
+   "word": "Tasse",
+   "start": 250.715,
+   "end": 251.029
+  },
+  {
+   "word": "heißen,",
+   "start": 251.087,
+   "end": 251.551
+  },
+  {
+   "word": "die",
+   "start": 251.575,
+   "end": 251.691
+  },
+  {
+   "word": "dir",
+   "start": 251.749,
+   "end": 251.865
+  },
+  {
+   "word": "jemand",
+   "start": 251.923,
+   "end": 252.19
+  },
+  {
+   "word": "reicht.",
+   "start": 252.26,
+   "end": 252.991
+  },
+  {
+   "word": "Deshalb",
+   "start": 253.048,
+   "end": 253.512
+  },
+  {
+   "word": "arbeiten",
+   "start": 253.617,
+   "end": 254.093
+  },
+  {
+   "word": "die",
+   "start": 254.151,
+   "end": 254.267
+  },
+  {
+   "word": "ersten",
+   "start": 254.348,
+   "end": 254.755
+  },
+  {
+   "word": "humanoiden",
+   "start": 254.789,
+   "end": 255.463
+  },
+  {
+   "word": "Roboter",
+   "start": 255.521,
+   "end": 255.974
+  },
+  {
+   "word": "nicht",
+   "start": 256.229,
+   "end": 256.554
+  },
+  {
+   "word": "in",
+   "start": 256.635,
+   "end": 256.728
+  },
+  {
+   "word": "Küchen,",
+   "start": 256.81,
+   "end": 257.228
+  },
+  {
+   "word": "sondern",
+   "start": 257.332,
+   "end": 257.727
+  },
+  {
+   "word": "in",
+   "start": 257.796,
+   "end": 257.866
+  },
+  {
+   "word": "Fabriken.",
+   "start": 257.924,
+   "end": 258.574
+  },
+  {
+   "word": "Dort",
+   "start": 258.865,
+   "end": 259.155
+  },
+  {
+   "word": "sind",
+   "start": 259.201,
+   "end": 259.364
+  },
+  {
+   "word": "Teile,",
+   "start": 259.445,
+   "end": 259.968
+  },
+  {
+   "word": "Abläufe",
+   "start": 260.026,
+   "end": 260.734
+  },
+  {
+   "word": "und",
+   "start": 260.85,
+   "end": 261.012
+  },
+  {
+   "word": "Griffe",
+   "start": 261.094,
+   "end": 261.512
+  },
+  {
+   "word": "immer",
+   "start": 261.616,
+   "end": 261.895
+  },
+  {
+   "word": "gleich.",
+   "start": 261.941,
+   "end": 262.487
+  },
+  {
+   "word": "Bei",
+   "start": 262.835,
+   "end": 263.033
+  },
+  {
+   "word": "BMW",
+   "start": 263.091,
+   "end": 263.381
+  },
+  {
+   "word": "in",
+   "start": 263.543,
+   "end": 263.601
+  },
+  {
+   "word": "den",
+   "start": 263.66,
+   "end": 263.787
+  },
+  {
+   "word": "USA",
+   "start": 263.868,
+   "end": 264.368
+  },
+  {
+   "word": "hat",
+   "start": 264.484,
+   "end": 264.646
+  },
+  {
+   "word": "ein",
+   "start": 264.704,
+   "end": 264.821
+  },
+  {
+   "word": "Roboter",
+   "start": 264.89,
+   "end": 265.297
+  },
+  {
+   "word": "von",
+   "start": 265.355,
+   "end": 265.54
+  },
+  {
+   "word": "Figure",
+   "start": 265.598,
+   "end": 266.132
+  },
+  {
+   "word": "elf",
+   "start": 266.214,
+   "end": 266.469
+  },
+  {
+   "word": "Monate",
+   "start": 266.539,
+   "end": 266.968
+  },
+  {
+   "word": "lang",
+   "start": 267.026,
+   "end": 267.224
+  },
+  {
+   "word": "am",
+   "start": 267.293,
+   "end": 267.433
+  },
+  {
+   "word": "Band",
+   "start": 267.502,
+   "end": 267.746
+  },
+  {
+   "word": "mitgearbeitet.",
+   "start": 267.827,
+   "end": 268.826
+  },
+  {
+   "word": "Mercedes-Benz",
+   "start": 269.116,
+   "end": 269.871
+  },
+  {
+   "word": "testet",
+   "start": 269.929,
+   "end": 270.324
+  },
+  {
+   "word": "den",
+   "start": 270.347,
+   "end": 270.463
+  },
+  {
+   "word": "Roboter",
+   "start": 270.544,
+   "end": 270.997
+  },
+  {
+   "word": "Apollo",
+   "start": 271.101,
+   "end": 271.601
+  },
+  {
+   "word": "von",
+   "start": 271.682,
+   "end": 271.891
+  },
+  {
+   "word": "Apptronik.",
+   "start": 271.995,
+   "end": 272.843
+  },
+  {
+   "word": "Für",
+   "start": 273.389,
+   "end": 273.563
+  },
+  {
+   "word": "Pflege",
+   "start": 273.598,
+   "end": 273.957
+  },
+  {
+   "word": "und",
+   "start": 274.015,
+   "end": 274.143
+  },
+  {
+   "word": "Haushalt,",
+   "start": 274.213,
+   "end": 274.77
+  },
+  {
+   "word": "wo",
+   "start": 274.956,
+   "end": 275.084
+  },
+  {
+   "word": "jede",
+   "start": 275.153,
+   "end": 275.42
+  },
+  {
+   "word": "Tasse",
+   "start": 275.478,
+   "end": 275.78
+  },
+  {
+   "word": "anders",
+   "start": 275.838,
+   "end": 276.175
+  },
+  {
+   "word": "ist",
+   "start": 276.256,
+   "end": 276.465
+  },
+  {
+   "word": "und",
+   "start": 276.755,
+   "end": 276.976
+  },
+  {
+   "word": "jeder",
+   "start": 277.081,
+   "end": 277.313
+  },
+  {
+   "word": "Mensch",
+   "start": 277.371,
+   "end": 277.603
+  },
+  {
+   "word": "anders",
+   "start": 277.673,
+   "end": 277.94
+  },
+  {
+   "word": "reagiert,",
+   "start": 277.998,
+   "end": 278.567
+  },
+  {
+   "word": "reicht",
+   "start": 278.752,
+   "end": 279.031
+  },
+  {
+   "word": "das",
+   "start": 279.054,
+   "end": 279.182
+  },
+  {
+   "word": "noch",
+   "start": 279.24,
+   "end": 279.379
+  },
+  {
+   "word": "nicht.",
+   "start": 279.426,
+   "end": 279.809
+  },
+  {
+   "word": "Und",
+   "start": 280.68,
+   "end": 280.854
+  },
+  {
+   "word": "genau",
+   "start": 280.912,
+   "end": 281.225
+  },
+  {
+   "word": "hier",
+   "start": 281.283,
+   "end": 281.504
+  },
+  {
+   "word": "stellen",
+   "start": 281.562,
+   "end": 281.876
+  },
+  {
+   "word": "Forschende",
+   "start": 281.945,
+   "end": 282.468
+  },
+  {
+   "word": "aus",
+   "start": 282.526,
+   "end": 282.677
+  },
+  {
+   "word": "Bremen",
+   "start": 282.747,
+   "end": 283.13
+  },
+  {
+   "word": "und",
+   "start": 283.211,
+   "end": 283.315
+  },
+  {
+   "word": "Hannover",
+   "start": 283.374,
+   "end": 283.884
+  },
+  {
+   "word": "eine",
+   "start": 283.966,
+   "end": 284.128
+  },
+  {
+   "word": "überraschende",
+   "start": 284.175,
+   "end": 284.755
+  },
+  {
+   "word": "Gegenfrage:",
+   "start": 284.813,
+   "end": 285.661
+  },
+  {
+   "word": "Brauchen",
+   "start": 285.916,
+   "end": 286.334
+  },
+  {
+   "word": "Roboter",
+   "start": 286.404,
+   "end": 286.88
+  },
+  {
+   "word": "überhaupt",
+   "start": 286.984,
+   "end": 287.425
+  },
+  {
+   "word": "Hände",
+   "start": 287.46,
+   "end": 287.692
+  },
+  {
+   "word": "wie",
+   "start": 287.75,
+   "end": 287.867
+  },
+  {
+   "word": "wir?",
+   "start": 287.925,
+   "end": 288.412
+  },
+  {
+   "word": "Vielleicht",
+   "start": 288.958,
+   "end": 289.376
+  },
+  {
+   "word": "sind",
+   "start": 289.422,
+   "end": 289.585
+  },
+  {
+   "word": "drei",
+   "start": 289.608,
+   "end": 289.84
+  },
+  {
+   "word": "Finger,",
+   "start": 289.898,
+   "end": 290.432
+  },
+  {
+   "word": "ein",
+   "start": 290.537,
+   "end": 290.746
+  },
+  {
+   "word": "Sauggreifer",
+   "start": 290.804,
+   "end": 291.651
+  },
+  {
+   "word": "oder",
+   "start": 291.721,
+   "end": 291.942
+  },
+  {
+   "word": "ein",
+   "start": 291.988,
+   "end": 292.093
+  },
+  {
+   "word": "ganz",
+   "start": 292.151,
+   "end": 292.453
+  },
+  {
+   "word": "neues",
+   "start": 292.511,
+   "end": 292.778
+  },
+  {
+   "word": "Werkzeug",
+   "start": 292.836,
+   "end": 293.37
+  },
+  {
+   "word": "für",
+   "start": 293.474,
+   "end": 293.695
+  },
+  {
+   "word": "viele",
+   "start": 293.753,
+   "end": 294.043
+  },
+  {
+   "word": "Aufgaben",
+   "start": 294.101,
+   "end": 294.635
+  },
+  {
+   "word": "die",
+   "start": 294.74,
+   "end": 294.867
+  },
+  {
+   "word": "bessere",
+   "start": 294.914,
+   "end": 295.274
+  },
+  {
+   "word": "Wahl.",
+   "start": 295.332,
+   "end": 296.377
+  },
+  {
+   "word": "Meine",
+   "start": 296.438,
+   "end": 296.717
+  },
+  {
+   "word": "Einschätzung:",
+   "start": 296.775,
+   "end": 297.448
+  },
+  {
+   "word": "Die",
+   "start": 297.518,
+   "end": 297.657
+  },
+  {
+   "word": "Roboterhand",
+   "start": 297.715,
+   "end": 298.4
+  },
+  {
+   "word": "ist",
+   "start": 298.47,
+   "end": 298.597
+  },
+  {
+   "word": "der",
+   "start": 298.656,
+   "end": 298.783
+  },
+  {
+   "word": "Flaschenhals",
+   "start": 298.841,
+   "end": 299.503
+  },
+  {
+   "word": "des",
+   "start": 299.561,
+   "end": 299.712
+  },
+  {
+   "word": "ganzen",
+   "start": 299.77,
+   "end": 300.142
+  },
+  {
+   "word": "Humanoiden-Booms.",
+   "start": 300.2,
+   "end": 301.477
+  },
+  {
+   "word": "Saltos",
+   "start": 301.767,
+   "end": 302.429
+  },
+  {
+   "word": "sind",
+   "start": 302.568,
+   "end": 302.905
+  },
+  {
+   "word": "Show.",
+   "start": 303.253,
+   "end": 303.996
+  },
+  {
+   "word": "Ob",
+   "start": 304.542,
+   "end": 304.716
+  },
+  {
+   "word": "ein",
+   "start": 304.774,
+   "end": 304.913
+  },
+  {
+   "word": "Roboter",
+   "start": 304.971,
+   "end": 305.401
+  },
+  {
+   "word": "wirklich",
+   "start": 305.459,
+   "end": 305.9
+  },
+  {
+   "word": "in",
+   "start": 305.97,
+   "end": 306.016
+  },
+  {
+   "word": "unser",
+   "start": 306.097,
+   "end": 306.306
+  },
+  {
+   "word": "Leben",
+   "start": 306.353,
+   "end": 306.632
+  },
+  {
+   "word": "kommt,",
+   "start": 306.69,
+   "end": 306.98
+  },
+  {
+   "word": "entscheidet",
+   "start": 307.003,
+   "end": 307.526
+  },
+  {
+   "word": "sich",
+   "start": 307.572,
+   "end": 307.723
+  },
+  {
+   "word": "an",
+   "start": 307.769,
+   "end": 307.839
+  },
+  {
+   "word": "der",
+   "start": 307.874,
+   "end": 307.967
+  },
+  {
+   "word": "Tasse",
+   "start": 308.013,
+   "end": 308.315
+  },
+  {
+   "word": "Kaffee.",
+   "start": 308.373,
+   "end": 308.988
+  },
+  {
+   "word": "Und",
+   "start": 309.209,
+   "end": 309.36
+  },
+  {
+   "word": "ich",
+   "start": 309.418,
+   "end": 309.499
+  },
+  {
+   "word": "glaube,",
+   "start": 309.546,
+   "end": 309.894
+  },
+  {
+   "word": "die",
+   "start": 309.917,
+   "end": 310.033
+  },
+  {
+   "word": "Lösung",
+   "start": 310.091,
+   "end": 310.544
+  },
+  {
+   "word": "kommt",
+   "start": 310.649,
+   "end": 310.916
+  },
+  {
+   "word": "weniger",
+   "start": 310.974,
+   "end": 311.38
+  },
+  {
+   "word": "aus",
+   "start": 311.415,
+   "end": 311.589
+  },
+  {
+   "word": "besseren",
+   "start": 311.647,
+   "end": 312.03
+  },
+  {
+   "word": "Motoren,",
+   "start": 312.077,
+   "end": 312.692
+  },
+  {
+   "word": "sondern",
+   "start": 312.831,
+   "end": 313.203
+  },
+  {
+   "word": "aus",
+   "start": 313.261,
+   "end": 313.412
+  },
+  {
+   "word": "besserem",
+   "start": 313.481,
+   "end": 313.865
+  },
+  {
+   "word": "Gefühl:",
+   "start": 313.923,
+   "end": 314.515
+  },
+  {
+   "word": "mehr",
+   "start": 314.77,
+   "end": 315.025
+  },
+  {
+   "word": "Tastsensoren",
+   "start": 315.095,
+   "end": 315.966
+  },
+  {
+   "word": "und",
+   "start": 316.07,
+   "end": 316.314
+  },
+  {
+   "word": "viel",
+   "start": 316.477,
+   "end": 316.825
+  },
+  {
+   "word": "mehr",
+   "start": 316.895,
+   "end": 317.092
+  },
+  {
+   "word": "Tastdaten.",
+   "start": 317.15,
+   "end": 317.974
+  },
+  {
+   "word": "Was",
+   "start": 318.323,
+   "end": 318.474
+  },
+  {
+   "word": "meinst",
+   "start": 318.532,
+   "end": 318.764
+  },
+  {
+   "word": "du:",
+   "start": 318.787,
+   "end": 319.089
+  },
+  {
+   "word": "Würdest",
+   "start": 319.31,
+   "end": 319.658
+  },
+  {
+   "word": "du",
+   "start": 319.681,
+   "end": 319.774
+  },
+  {
+   "word": "dir",
+   "start": 319.832,
+   "end": 320.006
+  },
+  {
+   "word": "von",
+   "start": 320.064,
+   "end": 320.192
+  },
+  {
+   "word": "einem",
+   "start": 320.25,
+   "end": 320.471
+  },
+  {
+   "word": "Roboter",
+   "start": 320.552,
+   "end": 321.005
+  },
+  {
+   "word": "einen",
+   "start": 321.074,
+   "end": 321.33
+  },
+  {
+   "word": "heißen",
+   "start": 321.388,
+   "end": 321.701
+  },
+  {
+   "word": "Kaffee",
+   "start": 321.759,
+   "end": 322.073
+  },
+  {
+   "word": "reichen",
+   "start": 322.131,
+   "end": 322.456
+  },
+  {
+   "word": "lassen?",
+   "start": 322.514,
+   "end": 322.99
+  },
+  {
+   "word": "Schreib's",
+   "start": 323.385,
+   "end": 323.745
+  },
+  {
+   "word": "in",
+   "start": 323.814,
+   "end": 323.907
+  },
+  {
+   "word": "die",
+   "start": 323.954,
+   "end": 324.035
+  },
+  {
+   "word": "Kommentare.",
+   "start": 324.081,
+   "end": 325.045
+  }
+ ]
+}
