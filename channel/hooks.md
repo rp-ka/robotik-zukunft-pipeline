@@ -19,6 +19,10 @@ Die ersten 15 Sekunden entscheiden. Jeder Hook verspricht etwas, das das Video w
 | Mythos-Check | Eine verbreitete Behauptung, die gleich geprüft wird | „Humanoide Roboter nehmen uns bald die Jobs weg. Stimmt das, oder ist das Marketing?" |
 | Vorher/Nachher | Damals erträumt, heute gebaut | „1988 hat ein Roboterforscher etwas vorhergesagt, das bis heute stimmt." |
 
+## Ausreißer-Vergleich
+
+Alle 10 Videos die 2 besten und die 2 schwächsten (Wiedergabedauer, Aufrufe in den ersten 7 Tagen) nebeneinanderlegen: Hook-Typ, Zeitpunkt der Auflösung, Wendung. Was die Besten gemeinsam haben, kommt als Regel in die Bibel.
+
 ## Protokoll
 
 | Video | Hook-Typ | Struktur | Ø Wiedergabe nach 30 s |

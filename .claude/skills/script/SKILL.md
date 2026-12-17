@@ -23,9 +23,11 @@ Status `recherchiert`, `sources.md` vorhanden.
    - `[TEXT: …]` Texteinblendung, höchstens 4 Wörter
 5. Jede Tatsachenbehauptung mit `[Q#]` belegen.
 6. **Faktencheck** als zweiter Durchgang: jeden `[Q#]`-Satz gegen `sources.md` prüfen. Nicht belegbare Sätze streichen oder umformulieren. Ergebnis als Tabelle am Ende.
-7. **Varianzcheck:** Einstieg, Schluss und Struktur mit den letzten 10 Skripten vergleichen, Ergebnis notieren.
-8. Am Ende: Titelvorschläge (3), Thumbnail-Text (3 Varianten, je höchstens 3 Wörter), Kapitelmarken.
-9. Status auf `skript-entwurf` setzen. Nie selbst auf `skript-freigegeben`.
+7. **Spannungsbogen-Check** nach `channel/bible.md`: Welche Frage hält bis zum Ende? An welcher Sekunde wird sie aufgelöst (Ziel: nach 70 % der Länge)? Kommt danach noch mehr als 60 Sekunden? Ergebnis in zwei Sätzen unter „Spannungsbogen" ins Skript, bei Verstoß die Gliederung umbauen.
+8. **Varianzcheck:** Einstieg, Schluss und Struktur mit den letzten 10 Skripten vergleichen, Ergebnis notieren.
+9. Am Ende: Titelvorschläge (3), Thumbnail-Text (3 Varianten, je höchstens 3 Wörter), Kapitelmarken.
+10. **Short-Passagen:** 2 bis 3 Stellen markieren, die als Short taugen, weil sie für sich Situation → Wendung → Aha haben. Keine Passage, die mit der Botschaft beginnt. Als Abschnitt „Shorts" mit Zeitbereich im Skript.
+11. Status auf `skript-entwurf` setzen. Nie selbst auf `skript-freigegeben`.
 
 ## Stilregeln
 

@@ -54,6 +54,14 @@ Pflicht: Bildwechsel alle 4 bis 10 Sekunden, Schnitt im Sprechrhythmus. Hook in 
 4. **Mythos-Check:** verbreitete Behauptung prüfen, Urteil am Ende.
 5. **Geschichte:** eine Szene oder Figur trägt durch das Video (für Szenarien).
 
+## Spannungsbogen (gilt für jedes Video und jeden Short)
+
+Gleicher Stil, gleiche Figur, gleiche Stimme: Ob ein Video läuft, entscheidet die Geschichte. Jedes Video braucht einen Grund, bis zum Ende dranzubleiben.
+
+- **Long-Form:** Der Hook stellt eine Frage oder ein Rätsel, das erst im letzten Drittel ganz aufgelöst wird. Die Kernantwort steht nicht vor 70 % der Länge. Zwischendurch gibt es Teilantworten, die neue Fragen aufmachen. Nach der Auflösung kommen höchstens 60 Sekunden bis zum Ende.
+- **Shorts:** Situation → Wendung → Aha. In Sekunde 1 eine Situation, die man sofort erkennt („Das kenn ich"), dann eine Wendung, mit der man nicht rechnet, und das Aha (die Erkenntnis, die Zahl, die Pointe) erst ganz am Schluss. Schwache Shorts verraten die Botschaft zu früh, danach passiert nichts mehr.
+- Gut laufende und schwach laufende Videos desselben Kanals werden verglichen (eigene und Referenzkanäle). Der Unterschied liegt meist im Aufbau, nicht im Look.
+
 ## Visueller Stil: „Tusche & Neon"
 
 - Schwarze Tuschezeichnung mit Schraffur auf warmem Off-White-Papier.

@@ -54,6 +54,10 @@ Für Szenenbilder, in die Funke später per Render gesetzt wird, im Szenen-Teil 
 - Drei Varianten pro Video für YouTube „Test & Compare".
 - Beispiel: `docs/style-samples/A_thumbnail.png`.
 
+## Erst billig testen, dann final
+
+Neue Prompts, neue Modelle und neue Bildideen werden zuerst mit wenigen Bildern im günstigsten Modus getestet (Stichprobe mit `--only`, kleinste Auflösung). Erst wenn die Stichprobe passt, läuft der ganze Satz. Bei Videomodellen gilt das genauso: Entwurf in 480p (etwa ein Viertel der Kosten), erst die freigegebene Fassung in 1080p oder hochskaliert.
+
 ## Qualitätsprüfung pro Bild
 
 Ein Bild wird neu erzeugt, wenn: Farbe außer Neon-Cyan auftaucht, Text oder Buchstaben im Bild sind, Hände von Menschen fehlerhaft sind, das Neon auf menschlichen Dingen liegt oder der Stil sichtbar von den Beispielen abweicht. Höchstens 2 Neuversuche pro Bild, danach Szene vereinfachen.

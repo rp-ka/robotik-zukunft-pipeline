@@ -21,6 +21,8 @@ Status `freigegeben` (Freigabe 3 gilt für alle Kanäle). Im Videoordner `shorts
 
 ## Regeln
 
+- Shorts nur aus Passagen schneiden, die im Skript unter „Shorts" stehen (Situation → Wendung → Aha). Das Aha steht in den letzten Sekunden, nicht am Anfang.
+
 - Nie ein Video mit dem Wasserzeichen einer anderen Plattform hochladen (Instagram drosselt das).
 - Ein Clip pro Plattform nur einmal. `distribute/distribute.json` zeigt, was schon draußen ist.
 - Kommentare und DMs beantwortet die Pipeline nicht.
