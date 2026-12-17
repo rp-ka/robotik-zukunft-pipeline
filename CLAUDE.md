@@ -27,8 +27,9 @@ Jeder Videoordner `videos/NNN-slug/` enthält eine Datei `status` mit genau eine
 | `gerendert` | `render.mp4`, Thumbnails und `metadata.json` fertig | Claude (Skills `render`, `thumbnail`, folgen) |
 | `hochgeladen` | privat auf YouTube mit `publishAt` | Claude (Skill `publish`) |
 | `freigegeben` | Freigabe 3: Video angesehen, bleibt geplant | Mensch |
+| `verteilt` | Shorts auf YouTube, Instagram und TikTok verteilt oder als Paket bereit | Claude (Skill `distribute`) |
 
-Claude setzt niemals einen der drei Freigabe-Status selbst.
+Claude setzt niemals einen der drei Freigabe-Status selbst. Freigabe 3 gilt für alle Kanäle: Kein Clip geht irgendwo raus, bevor das Langvideo freigegeben ist.
 
 ## Feste Regeln
 

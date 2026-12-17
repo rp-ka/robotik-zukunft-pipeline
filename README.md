@@ -29,6 +29,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Render | `render` | folgt (Remotion) |
 | Thumbnail + Metadaten | `thumbnail` | folgt |
 | Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |
+| Verteilung Shorts | `distribute` | Skript fertig (`scripts/distribute.py`): YouTube und Instagram per API, TikTok als Paket |
 
 Pilotvideo: `videos/001-roboterhaende/`, Status `skript-entwurf`.
 

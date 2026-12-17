@@ -1,0 +1,26 @@
+---
+name: distribute
+description: Verteilt die Shorts eines freigegebenen Videos auf YouTube Shorts, Instagram Reels und TikTok, jeweils mit eigener Beschreibung und KI-Hinweis. Nutzen, wenn ein Video den Status freigegeben hat.
+---
+
+# Verteilung
+
+## Voraussetzung
+
+Status `freigegeben` (Freigabe 3 gilt für alle Kanäle). Im Videoordner `shorts/shorts.json` und die Clips (9:16, ohne fremdes Wasserzeichen, Untertitel eingebrannt, Funke am Ende).
+
+## Schritte
+
+1. Probelauf: `python scripts/distribute.py videos/NNN-slug --dry-run`. Warnungen ernst nehmen: Länge (YouTube und Instagram höchstens 3 Minuten, TikTok-Prämien erst ab über 1 Minute) und Format 9:16.
+2. Beschreibungen prüfen: Hook-Satz zuerst, höchstens 3 Hashtags auf YouTube (`#Shorts` immer dabei), 5 auf Instagram und TikTok, KI-Hinweis am Ende.
+3. Verteilen: `python scripts/distribute.py videos/NNN-slug`.
+   - YouTube: privat mit `publish_at` aus `shorts.json`.
+   - Instagram: geht sofort live (die API kennt keine Planung). Deshalb erst am geplanten Tag aufrufen, mit `--platform instagram`. Ohne `INSTAGRAM_PUBLIC_BASE_URL` entsteht nur das Paket zum Hochladen von Hand.
+   - TikTok: Paket in `distribute/tiktok/`, Hochladen in der App oder in TikTok Studio. Bei realistischen KI-Inhalten das KI-Label setzen.
+4. Dem Menschen sagen, welche Pakete von Hand hochzuladen sind, mit Pfad.
+
+## Regeln
+
+- Nie ein Video mit dem Wasserzeichen einer anderen Plattform hochladen (Instagram drosselt das).
+- Ein Clip pro Plattform nur einmal. `distribute/distribute.json` zeigt, was schon draußen ist.
+- Kommentare und DMs beantwortet die Pipeline nicht.
