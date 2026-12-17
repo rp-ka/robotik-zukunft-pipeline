@@ -24,7 +24,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Recherche | `research` | fertig |
 | Skript | `script` | fertig |
 | Stimme + Zeitstempel | `voice` | Skript fertig (`scripts/voiceover.py`), braucht ElevenLabs Starter |
-| Storyboard | `storyboard` | folgt |
+| Storyboard | `storyboard` | fertig (`scripts/storyboard.py`) |
 | Bilder | `visuals` | folgt (braucht fal.ai-Key) |
 | Render | `render` | folgt (Remotion) |
 | Thumbnail + Metadaten | `thumbnail` | folgt |
