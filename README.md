@@ -26,7 +26,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Stimme + Zeitstempel | `voice` | Skript fertig (`scripts/voiceover.py`), braucht ElevenLabs Starter |
 | Storyboard | `storyboard` | fertig (`scripts/storyboard.py`) |
 | Bilder | `visuals` | Skript fertig (`scripts/visuals.py`, Higgsfield) |
-| Render | `render` | folgt (Remotion) |
+| Render | `render` | Skript fertig (`scripts/render.py`, ffmpeg) |
 | Thumbnail + Metadaten | `thumbnail` | folgt |
 | Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |
 | Verteilung Shorts | `distribute` | Skript fertig (`scripts/distribute.py`): YouTube und Instagram per API, TikTok als Paket |

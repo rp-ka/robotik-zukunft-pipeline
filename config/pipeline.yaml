@@ -44,7 +44,7 @@ models:
     images_per_minute: 10
     max_retries_per_image: 2
   transcription: whisper-local
-  render: remotion       # Alternative: ffmpeg
+  render: ffmpeg         # scripts/render.py; Remotion erst, wenn Animationen nötig sind
 
 upload:
   privacy_on_upload: private

@@ -10,3 +10,4 @@ videos/*/*.wav
 videos/*/*.mp4
 videos/*/thumb_*.png
 .DS_Store
+videos/*/render/
