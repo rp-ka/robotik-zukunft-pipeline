@@ -25,7 +25,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Skript | `script` | fertig |
 | Stimme + Zeitstempel | `voice` | Skript fertig (`scripts/voiceover.py`), braucht ElevenLabs Starter |
 | Storyboard | `storyboard` | fertig (`scripts/storyboard.py`) |
-| Bilder | `visuals` | folgt (braucht fal.ai-Key) |
+| Bilder | `visuals` | Skript fertig (`scripts/visuals.py`, Higgsfield) |
 | Render | `render` | folgt (Remotion) |
 | Thumbnail + Metadaten | `thumbnail` | folgt |
 | Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |

@@ -23,7 +23,7 @@ Jeder Videoordner `videos/NNN-slug/` enthält eine Datei `status` mit genau eine
 | `skript-freigegeben` | Freigabe 2: Skript gelesen und korrigiert | Mensch |
 | `vertont` | `voice.mp3` und `timestamps.json` vorhanden | Claude (Skill `voice`) |
 | `storyboard` | `storyboard.json` fertig | Claude (Skill `storyboard`) |
-| `bebildert` | `assets/` vollständig | Claude (Skill `visuals`, folgt) |
+| `bebildert` | `assets/` vollständig | Claude (Skill `visuals`) |
 | `gerendert` | `render.mp4`, Thumbnails und `metadata.json` fertig | Claude (Skills `render`, `thumbnail`, folgen) |
 | `hochgeladen` | privat auf YouTube mit `publishAt` | Claude (Skill `publish`) |
 | `freigegeben` | Freigabe 3: Video angesehen, bleibt geplant | Mensch |

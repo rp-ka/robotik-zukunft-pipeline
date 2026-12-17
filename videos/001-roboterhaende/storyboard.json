@@ -2,7 +2,7 @@
  "duration": 325.12,
  "voice": "voice.mp3",
  "max_shot": 10.0,
- "estimated_image_cost_usd": 0.547,
+ "estimated_image_cost_usd": 0.298,
  "shots": [
   {
    "id": "001",

@@ -27,9 +27,11 @@ models:
     voice_id: NlRO8ABjJNJNYaRaLiPJ
     voice_id_env: ELEVENLABS_VOICE_ID   # optional, sonst --voice-id
   images:
-    provider: fal.ai
-    scene: flux-2-flash
-    mascot: flux-2-edit          # nur für FUNKE-SZENE, immer mit Referenzbildern
+    provider: higgsfield         # seit 17.12.2026 (Keys und Guthaben vorhanden); fal.ai als Ersatz
+    scene: higgsfield-ai/soul/v2/standard   # ca. 0,0032 $/Bild, wird auf 1920×1080 gebracht
+    mascot: alibaba/qwen-image-3/edit       # nur für FUNKE-SZENE, immer mit Referenzbildern, ca. 0,04 $/Bild
+    fallback_scene: fal.ai/flux-2-flash
+    fallback_mascot: fal.ai/flux-2-edit
     mascot_refs:                 # siehe channel/mascot.md
       master: channel/mascot/master.png
       views: channel/mascot/            # view_front/34/side/back.png

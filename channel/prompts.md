@@ -1,13 +1,14 @@
 # Bildstil und Prompt-Vorlagen
 
-Alle Bilder werden mit FLUX über fal.ai erzeugt. Prompts auf Englisch. Text im Bild wird nie vom Modell erzeugt, sondern im Render gesetzt.
+Alle Bilder werden über die Higgsfield-API erzeugt (`scripts/visuals.py`), fal.ai mit FLUX bleibt Ersatz. Prompts auf Englisch. Text im Bild wird nie vom Modell erzeugt, sondern im Render gesetzt.
 
 ## Modelle
 
-| Zweck | Modell (fal.ai) | Auflösung | Preis (Stand 15.12.2026) |
+| Zweck | Modell | Auflösung | Preis (Stand 17.12.2026) |
 | --- | --- | --- | --- |
-| Szenenbilder | FLUX 2 Flash | 1920×1080 | 0,005 $/Megapixel |
-| Maskottchen-Szenen | FLUX 2 Edit mit Referenzbildern aus `channel/mascot/` | 1920×1080 | 0,012 $/Megapixel |
+| Szenenbilder | Higgsfield Soul 2 (`higgsfield-ai/soul/v2/standard`), 16:9 | wird auf 1920×1080 gebracht | ca. 0,0032 $/Bild |
+| Maskottchen-Szenen | Qwen Image 3 Edit über Higgsfield, mit Referenzbildern aus `channel/mascot/` | 16:9, 2K | ca. 0,04 $/Bild |
+| Ersatz | FLUX 2 Flash / FLUX 2 Edit über fal.ai | 1920×1080 | 0,005 / 0,012 $/Megapixel |
 | Thumbnails | FLUX 2 | 1280×720 | 0,012 $/Megapixel |
 
 ## Stil-Präfix (immer voranstellen)
