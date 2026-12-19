@@ -1,14 +1,41 @@
 {
   "title": "Warum Roboter keine Tasse halten können",
   "description": "Roboter schlagen Saltos, aber eine Tasse Kaffee reichen? Da wird es schwierig. Warum ausgerechnet die Hand das größte Problem humanoider Roboter ist: Antrieb, Tastsinn und Lernen, erklärt in Tusche und Neon.",
-  "tags": ["Robotik", "Roboterhand", "humanoide Roboter", "Moravec-Paradox", "Optimus", "Zukunft", "Technik erklärt"],
+  "tags": [
+    "Robotik",
+    "Roboterhand",
+    "humanoide Roboter",
+    "Moravec-Paradox",
+    "Optimus",
+    "Zukunft",
+    "Technik erklärt"
+  ],
   "publish_at": null,
   "contains_synthetic_media": false,
   "video": "render/video.mp4",
   "captions": "render/captions.srt",
   "thumbnails": [
-    {"id": "a", "text": "Saltos ja. Tasse?", "keyword": "Tasse?", "image": "assets/002.png", "focus": 0.55},
-    {"id": "b", "text": "Das Hand-Problem", "keyword": "Hand-Problem", "image": "assets/016.png", "focus": 0.5},
-    {"id": "c", "text": "Zu schwer?!", "keyword": "schwer?!", "image": "assets/019.png", "focus": 0.5}
-  ]
+    {
+      "id": "c",
+      "text": "Zu schwer?!",
+      "keyword": "schwer?!",
+      "image": "assets/019.png",
+      "focus": 0.5
+    },
+    {
+      "id": "a",
+      "text": "Saltos ja. Tasse?",
+      "keyword": "Tasse?",
+      "image": "assets/003.png",
+      "focus": 0.55
+    },
+    {
+      "id": "b",
+      "text": "Das Hand-Problem",
+      "keyword": "Hand-Problem",
+      "image": "assets/016.png",
+      "focus": 0.5
+    }
+  ],
+  "thumbnail": "thumbnails/thumb_c.png"
 }
