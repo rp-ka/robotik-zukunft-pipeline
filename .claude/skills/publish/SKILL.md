@@ -17,7 +17,7 @@ Status `gerendert`. Im Videoordner: `render.mp4`, `metadata.json`, Thumbnail. Ei
 2. `contains_synthetic_media` auf `true` setzen, sobald realistisch wirkende Personen, Orte oder Ereignisse vorkommen. Im Tusche-&-Neon-Stil ist es normalerweise `false`.
 3. Probelauf: `python scripts/publish.py videos/NNN-slug --dry-run`. Die fertige Beschreibung ansehen: KI-Hinweis, Kapitel (ab 0:00, mindestens 3) und Quellen werden automatisch ergänzt, wenn sie fehlen.
 4. Upload: `python scripts/publish.py videos/NNN-slug`. Das Video geht **immer privat** hoch, mit `publishAt`. Das Skript prüft vorher, dass der angemeldete Kanal die `channel_id` aus der Konfiguration hat. Es schreibt `youtube.json` und setzt den Status `hochgeladen`.
-5. Dem Menschen den Studio-Link aus `youtube.json` schicken. Freigabe 3 (Status `freigegeben`) setzt nur der Mensch.
+5. Dem Menschen den Studio-Link aus `youtube.json` schicken, zusammen mit `next_video` aus `metadata.json`: Endscreen in YouTube Studio auf dieses Video setzen und das Video in die passende Playlist legen (die YouTube Data API legt keine Endscreens an). Ziel: Zuschauer schauen weiter (`channel/growth.md`, Regel 6). Freigabe 3 (Status `freigegeben`) setzt nur der Mensch.
 
 ## Regeln
 

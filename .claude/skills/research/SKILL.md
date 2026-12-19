@@ -7,7 +7,7 @@ description: Recherchiert Quellen und Kernfakten für ein freigegebenes Video un
 
 ## Voraussetzung
 
-`videos/NNN-slug/status` ist `thema-freigegeben`, und `brief.md` enthält Thema, Blickwinkel und Format. Sonst abbrechen und melden.
+`videos/NNN-slug/status` ist `thema-freigegeben`, und `brief.md` enthält Thema, Blickwinkel, Format und den Abschnitt „Verpackung“ (Vorlage: `docs/brief-vorlage.md`). Sonst abbrechen und melden.
 
 ## Schritte
 
@@ -19,7 +19,7 @@ description: Recherchiert Quellen und Kernfakten für ein freigegebenes Video un
 6. **Referenzanalyse (Muster übernehmen, nie Inhalte):** 3 erfolgreiche Videos zum selben oder einem ähnlichen Thema suchen (gern englischsprachig).
    - Bevorzugt Kanäle, die jung sind (unter 6 Monaten) und trotzdem viele Aufrufe haben: Dort liegt der Erfolg am Inhalt, nicht an jahrelanger Reichweite.
    - Wenn möglich einen Ausreißer (weit über dem Kanalschnitt) mit einem schwachen Video **desselben** Kanals vergleichen: Was ist im Aufbau anders (Hook, Zeitpunkt der Auflösung, Wendung)?
-   - Pro Video nur Muster notieren, nach `docs/referenzanalyse.md`: Hook-Typ, erster Satz sinngemäß, Spannungsbogen (wann kommt die Auflösung?), Bildwechsel-Takt, Schluss. Keine Texte, Bilder oder Formulierungen übernehmen.
+   - Pro Video nur Muster notieren, nach `docs/referenzanalyse.md`: Titel- und Thumbnail-Muster, Hook-Typ, erster Satz sinngemäß, Spannungsbogen (wann kommt die Auflösung?), Zahl der Etappen mit eigener Teilantwort (Quests), Bildwechsel-Takt, Schluss und wohin er weiterleitet. Keine Texte, Bilder oder Formulierungen übernehmen.
    - Ergebnis als Abschnitt „Referenzen" in `sources.md`.
 7. Abschnitt „Was bedeutet das für uns?": 2 bis 4 Fakten mit Bezug zu Deutschland, Österreich oder der Schweiz.
 8. Status auf `recherchiert` setzen.

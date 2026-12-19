@@ -8,6 +8,7 @@ Dieses Repo produziert deutschsprachige YouTube-Videos zum Thema Robotik und Zuk
 - `channel/prompts.md`: Bildstil, Prompt-Vorlagen, Maskottchen, Thumbnail-Regeln.
 - `channel/mascot.md`: Maskottchen Funke: Design-Lock, Referenzbogen, Posen-Bibliothek, Prüfliste. Funke nie nur aus Text erzeugen.
 - `channel/hooks.md`: Hook-Bibliothek und Varianzregeln.
+- `channel/growth.md`: Wachstumsregeln (Fremden-Test, Verpackung zuerst, Quest-Karte, Brücke statt Abschied, Messen gegen den Median).
 - `config/pipeline.yaml`: Budget, Modelle, Taktung.
 
 ## Ablauf pro Video
@@ -17,7 +18,7 @@ Jeder Videoordner `videos/NNN-slug/` enthält eine Datei `status` mit genau eine
 | Status | Bedeutung | Wer setzt ihn |
 | --- | --- | --- |
 | `idee` | Thema im Backlog | Claude |
-| `thema-freigegeben` | Freigabe 1: Thema und Blickwinkel bestätigt | Mensch |
+| `thema-freigegeben` | Freigabe 1: Thema, Blickwinkel und Verpackung (Titel-Idee, Thumbnail-Idee, Versprechen) bestätigt | Mensch |
 | `recherchiert` | `sources.md` fertig | Claude (Skill `research`) |
 | `skript-entwurf` | `script.md` fertig, Faktencheck und Varianzcheck bestanden | Claude (Skill `script`) |
 | `skript-freigegeben` | Freigabe 2: Skript gelesen und korrigiert | Mensch |

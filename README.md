@@ -11,6 +11,7 @@ CLAUDE.md                 Regeln für Claude Code (zuerst lesen)
 channel/bible.md          Kanal-Bibel: Zielgruppe, Ton, Formate, Leitplanken, Kanalname
 channel/prompts.md        Bildstil, FLUX-Prompt-Vorlagen, Maskottchen, Thumbnails
 channel/hooks.md          Hook-Bibliothek und Protokoll
+channel/growth.md         Wachstumsregeln: Fremden-Test, Verpackung, Quests, Messen
 config/pipeline.yaml      Budget, Modelle, Taktung
 .claude/skills/           ein Skill pro Produktionsstufe
 videos/NNN-slug/          ein Ordner pro Video (brief, sources, script, status, …)
