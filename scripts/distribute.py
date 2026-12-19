@@ -171,21 +171,8 @@ def upload_instagram(short, media, caption):
         "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
     cid = container["id"]
     size = media.stat().st_size
-    # Meta nennt zwei Formen der Upload-Adresse; die ohne Version zuerst, dann die zurückgegebene
-    candidates = [f"https://rupload.facebook.com/ig-api-upload/{cid}"]
-    if container.get("uri") and container["uri"] not in candidates:
-        candidates.append(container["uri"])
-    last_error = None
-    for upload_uri in candidates:
-        try:
-            _rupload(upload_uri, token, media, size)
-            last_error = None
-            break
-        except RuntimeError as e:
-            last_error = e
-            print(f"  {e}")
-    if last_error:
-        raise last_error
+    upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}"
+    _rupload(upload_uri, token, media, size)
     for _ in range(20):                    # Verarbeitung dauert meist unter 2 Minuten
         status = http_json("GET", f"{api}/{cid}", token, {"fields": "status_code,status"})
         if status.get("status_code") == "FINISHED":
