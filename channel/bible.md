@@ -66,7 +66,8 @@ Gleicher Stil, gleiche Figur, gleiche Stimme: Ob ein Video läuft, entscheidet d
 
 - Schwarze Tuschezeichnung mit Schraffur auf warmem Off-White-Papier.
 - **Farbregel:** Genau eine Farbe, Neon-Cyan `#00E5FF`. Sie gehört der Maschine: Roboter, Sensoren, Datenströme, KI. Menschen und Alltagsgegenstände bleiben Tusche.
-- Bewegung entsteht im Render: Linien zeichnen sich auf, Neon „schaltet sich ein", langsame Zooms. Keine KI-Videoclips.
+- Bewegung entsteht im Render: Linien zeichnen sich auf, Neon „schaltet sich ein" und glüht, Kamerafahrten und Ruck-Zooms, Funke springt ins Bild und wippt, Zahlen zählen hoch. Keine KI-Videoclips.
+- Tempo ab Video 002: neues Bild alle 3 bis 5 Sekunden, im Hook alle 2 bis 3.
 - Texteinblendungen: schwarze Schrift auf Papier, das Schlüsselwort in Neon mit schwarzer Kontur.
 - Details und Prompt-Vorlagen: `channel/prompts.md`. Beispiele: `docs/style-samples/`.
 

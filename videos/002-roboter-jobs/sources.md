@@ -80,6 +80,13 @@ Alle Quellen wurden am 19.12.2026 geöffnet.
 - Am stärksten schrumpfend: Kassiererinnen und Kassierer, Verwaltungsassistenz, Grafikdesign.
 - Einordnung: Umfrage unter Arbeitgebern (Erwartungen, keine Messung).
 
+## Q12 Destatis: Erwerbstätigenzahl 2025
+- [Pressemitteilung Nr. 001](https://www.destatis.de/DE/Presse/Pressemitteilungen/2026/01/PD26_001_13321.html), Statistisches Bundesamt, 02.01.2026 (erste Schätzung).
+- 2025 im Jahresdurchschnitt rund 46,0 Mio. Erwerbstätige, 5.000 weniger als 2024.
+- 2024 war der höchste Stand seit der Wiedervereinigung.
+- Dienstleistungen +164.000 auf 34,9 Mio.; Industrie ohne Bau −143.000 auf 7,9 Mio.
+- Einordnung: Primärquelle (amtliche Statistik).
+
 ## Widersprüche
 - USA gegen Deutschland: In den USA kosteten Roboter messbar Jobs und Löhne (Q4), in Deutschland blieb die Gesamtbeschäftigung gleich (Q2). Mögliche Gründe laut Q2: Betriebsräte, Gewerkschaften, Umschulung im Betrieb.
 - 47 % (Q5) gegen 9 % (Q6): Unterschied liegt in der Methode (ganze Berufe gegen einzelne Tätigkeiten).

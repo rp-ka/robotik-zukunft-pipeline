@@ -11,7 +11,7 @@ Status `vertont`, `timestamps.json` vorhanden. Pflichtlektüre: `channel/prompts
 
 ## Schritte
 
-1. Entwurf bauen: `python scripts/storyboard.py videos/NNN-slug`. Das Skript legt jedes `[BILD]`, `[NEON]`, `[FUNKE]`, `[FUNKE-SZENE]` und `[TEXT]` auf die Wort-Zeitstempel, teilt Einstellungen über 10 Sekunden und schreibt `storyboard.json` und `storyboard.md`. Warnungen der Ausgabe notieren.
+1. Entwurf bauen: `python scripts/storyboard.py videos/NNN-slug --max-shot 5` (ab Video 002; 001 lief mit 10). Das Skript legt jedes `[BILD]`, `[NEON]`, `[FUNKE]`, `[FUNKE-SZENE]`, `[TEXT]`, `[ZAHL]` und `[KAMERA]` auf die Wort-Zeitstempel, teilt Einstellungen über 5 Sekunden und schreibt `storyboard.json` und `storyboard.md`. Warnungen der Ausgabe notieren.
 2. Für **jede** Einstellung in `storyboard.json` das Feld `prompt` füllen:
    - Aufbau: Stil-Präfix + `Scene: … Composition: …` + Ausschlussliste, wörtlich aus `channel/prompts.md`.
    - Einstellungen mit `description` setzen genau diese Bildidee um, `neon` sagt, was leuchtet.

@@ -62,7 +62,7 @@ def load_env():
 def clean_line(line):
     """Entfernt Quellenverweise [Q1] und Inline-Regieanweisungen [TEXT: ...]."""
     line = re.sub(r"\s*\[Q\d+\]", "", line)
-    line = re.sub(r"\[(BILD|NEON|FUNKE|FUNKE-SZENE|TEXT|SFX|MUSIK)[^\]]*\]", "", line)
+    line = re.sub(r"\[(BILD|NEON|FUNKE|FUNKE-SZENE|TEXT|ZAHL|KAMERA|SFX|MUSIK)[^\]]*\]", "", line)
     line = line.replace("[PAUSE]", PAUSE_TAG)
     line = re.sub(r"\*\*|__|\*|_", "", line)          # Markdown-Betonung
     return re.sub(r"\s{2,}", " ", line).strip()

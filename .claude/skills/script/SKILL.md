@@ -21,6 +21,8 @@ Status `recherchiert`, `sources.md` vorhanden.
    - `[FUNKE-SZENE: …]` nur wenn Funke mit der Szene interagiert; Bild entsteht mit Referenzbildern
    - `[PAUSE]` kurze Sprechpause
    - `[TEXT: …]` Texteinblendung, höchstens 4 Wörter
+   - `[ZAHL: …]` große Zahl, die hochzählt (z. B. `[ZAHL: 4,3 Millionen]`), für jede Kernzahl
+   - `[KAMERA: …]` rein, raus, nach links, nach rechts, Ruck oder Wackeln; Ruck für Pointen, sparsam
 5. Jede Tatsachenbehauptung mit `[Q#]` belegen.
 6. **Faktencheck** als zweiter Durchgang: jeden `[Q#]`-Satz gegen `sources.md` prüfen. Nicht belegbare Sätze streichen oder umformulieren. Ergebnis als Tabelle am Ende.
 7. **Spannungsbogen-Check** nach `channel/bible.md`: Welche Frage hält bis zum Ende? An welcher Sekunde wird sie aufgelöst (Ziel: nach 70 % der Länge)? Kommt danach noch mehr als 60 Sekunden? Ergebnis in zwei Sätzen unter „Spannungsbogen" ins Skript, bei Verstoß die Gliederung umbauen.

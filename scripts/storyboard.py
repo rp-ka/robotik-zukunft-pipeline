@@ -8,6 +8,8 @@ Regieanweisung auf die Zeitachse der Sprachspur:
   [FUNKE: …]        Funke als Pose aus der Bibliothek, über die Einstellung gelegt
   [FUNKE-SZENE: …]  eigene Einstellung, Bild mit Funke-Referenzbildern
   [TEXT: …]         Texteinblendung ab dem nächsten Wort
+  [ZAHL: …]         große Zahl, die im Render hochzählt (ab dem nächsten Wort)
+  [KAMERA: …]       Kamerabewegung der aktuellen Einstellung: rein, raus, links, rechts, Ruck, Wackeln
   [PAUSE]           nur Sprachspur, hier ignoriert
 
 Einstellungen länger als --max-shot Sekunden werden geteilt (Satzanfang,
@@ -34,7 +36,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from voiceover import SPOKEN_END, clean_line  # gleiche Textbereinigung wie bei der Vertonung
 
-TAG = re.compile(r"\[(BILD|NEON|FUNKE-SZENE|FUNKE|TEXT|PAUSE)(?::\s*([^\]]*))?\]")
+TAG = re.compile(r"\[(BILD|NEON|FUNKE-SZENE|FUNKE|TEXT|ZAHL|KAMERA|PAUSE)(?::\s*([^\]]*))?\]")
 POSES = sorted(p.stem for p in (ROOT / "channel" / "mascot" / "poses").glob("*.png"))
 POSE_HINTS = {  # deutsches Stichwort im Skript → Datei in channel/mascot/poses/
     "wink": "waving", "zeigt nach links": "point_left", "zeigt nach rechts": "point_right",
@@ -44,6 +46,15 @@ POSE_HINTS = {  # deutsches Stichwort im Skript → Datei in channel/mascot/pose
 }
 SCENE_USD = 0.004    # Higgsfield Soul 2 (Schätzung, visuals.py fragt den echten Preis ab)
 MASCOT_USD = 0.075   # Qwen Image 3 Edit über Higgsfield, mit Referenzbildern
+
+
+CAMERA_HINTS = {"ruck": "punch", "wackel": "shake", "rein": "zoom_in", "raus": "zoom_out",
+                "links": "pan_left", "rechts": "pan_right"}
+
+
+def camera_move(text):
+    low = text.lower()
+    return next((move for hint, move in CAMERA_HINTS.items() if hint in low), None)
 
 
 def guess_pose(text):
@@ -90,7 +101,8 @@ def build(events, words, duration, max_shot):
 
     def new_shot(kind, desc, parent=None):
         shots.append({"kind": kind, "description": desc, "neon": None, "funke": None,
-                      "chapter": chapter, "start_word": idx, "texts": [], "parent": parent})
+                      "chapter": chapter, "start_word": idx, "texts": [], "numbers": [],
+                      "camera": None, "parent": parent})
 
     def tail_start():
         """Beginn des letzten Satzes vor idx: dort startet ein TEXT vom Kapitelende."""
@@ -112,8 +124,8 @@ def build(events, words, duration, max_shot):
         real_idx = idx
         if n_ev in tail and kind != "PAUSE":
             idx = tail_start()
-            if kind == "TEXT":
-                shots[-1]["texts"].append({"text": ev[1], "at_word": idx})
+            if kind in ("TEXT", "ZAHL"):
+                shots[-1]["texts" if kind == "TEXT" else "numbers"].append({"text": ev[1], "at_word": idx})
                 idx = real_idx
                 continue
         if kind == "chapter":
@@ -127,6 +139,10 @@ def build(events, words, duration, max_shot):
             shots[-1]["funke"] = {"action": ev[1], "pose": guess_pose(ev[1]), "at_word": idx}
         elif kind == "TEXT":
             pending_text.append({"text": ev[1], "at_word": idx})
+        elif kind == "ZAHL":
+            pending_text.append({"text": ev[1], "at_word": idx, "number": True})
+        elif kind == "KAMERA" and shots:
+            shots[-1]["camera"] = camera_move(ev[1])
         elif kind == "words":
             if not shots:
                 new_shot("scene", "")
@@ -137,13 +153,15 @@ def build(events, words, duration, max_shot):
             n, text = ev[1], ev[2]
             for m in re.finditer(r"(?:^|(?<=[.!?:]\s))\S", text):
                 sentence_starts.append(idx + len(text[:m.start()].split()))
-            shots[-1]["texts"] += pending_text
+            for p in pending_text:
+                shots[-1]["numbers" if p.pop("number", False) else "texts"].append(p)
             pending_text = []
             idx += n
             continue
         idx = real_idx
     if shots and pending_text:
-        shots[-1]["texts"] += [{"text": p["text"], "at_word": tail_start()} for p in pending_text]
+        for p in pending_text:
+            shots[-1]["numbers" if p.get("number") else "texts"].append({"text": p["text"], "at_word": tail_start()})
 
     # Einstellungen ohne eigenes Wort (zwei BILD direkt hintereinander) fallen weg
     dropped = []
@@ -154,6 +172,8 @@ def build(events, words, duration, max_shot):
             dropped.append(gone["description"])
             target = shots[i] if i < len(shots) else shots[i - 1]
             target["texts"] = gone["texts"] + target["texts"]
+            target["numbers"] = gone["numbers"] + target["numbers"]
+            target["camera"] = target["camera"] or gone["camera"]
             target["funke"] = target["funke"] or gone["funke"]
 
     for i, s in enumerate(shots):
@@ -183,7 +203,7 @@ def build(events, words, duration, max_shot):
             if cut is None:
                 break
             child = {"kind": "scene", "description": "", "neon": None, "funke": None,
-                     "chapter": cur["chapter"], "start_word": cut, "texts": [],
+                     "chapter": cur["chapter"], "start_word": cut, "texts": [], "numbers": [], "camera": None,
                      "start": round(t(cut), 3), "end": cur["end"], "parent": s}
             cur["end"] = child["start"]
             pieces.append(child)
@@ -196,7 +216,8 @@ def build(events, words, duration, max_shot):
         entry = {
             "id": sid, "start": s["start"], "end": s["end"], "chapter": s["chapter"],
             "kind": s["kind"], "description": s["description"], "neon": s["neon"],
-            "prompt": None, "image": f"assets/{sid}.png", "funke": None, "texts": [],
+            "prompt": None, "image": f"assets/{sid}.png", "funke": None, "texts": [], "numbers": [],
+            "camera": s["camera"],
             "spoken": " ".join(w["word"] for w in words if s["start"] <= w["start"] < s["end"]),
         }
         if s["parent"] is not None:
@@ -211,9 +232,10 @@ def build(events, words, duration, max_shot):
         if s["funke"]:
             start = round(max(s["start"], t(s["funke"]["at_word"])), 3)
             owner(start)["funke"] = {"action": s["funke"]["action"], "pose": s["funke"]["pose"], "start": start}
-        for x in s["texts"]:
-            start = round(t(x["at_word"]), 3)
-            owner(start)["texts"].append({"text": x["text"], "start": start})
+        for key in ("texts", "numbers"):
+            for x in s[key]:
+                start = round(t(x["at_word"]), 3)
+                owner(start)[key].append({"text": x["text"], "start": start})
     return out, dropped
 
 
@@ -227,7 +249,7 @@ def write_md(path, shots, duration):
             scene = s["prompt"].split("Scene: ", 1)[-1].split(" Avoid:", 1)[0]
             desc += f"<br>`{scene[:110]}{'…' if len(scene) > 110 else ''}`"
         funke = f"{s['funke']['pose'] or '?'}: {s['funke']['action']}" if s["funke"] else ""
-        texts = " · ".join(x["text"] for x in s["texts"])
+        texts = " · ".join([x["text"] for x in s["texts"]] + [f"**{x['text']}**" for x in s.get("numbers", [])])
         lines.append(f"| {s['id']} | {m}:{sec:02d} | {s['end'] - s['start']:.1f} s | {s['kind']} | {desc} | {funke} | {texts} |")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
