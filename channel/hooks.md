@@ -28,3 +28,4 @@ Alle 10 Videos die 2 besten und die 2 schwächsten (Wiedergabedauer, Aufrufe in 
 | Video | Hook-Typ | Struktur | Ø Wiedergabe nach 30 s |
 | --- | --- | --- | --- |
 | 001-roboterhaende | Paradox | Rätsel → Auflösung | offen |
+| 002-roboter-jobs | Mythos-Check | Mythos-Check | offen |
