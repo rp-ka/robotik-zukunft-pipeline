@@ -1,6 +1,6 @@
 # Bildstil und Prompt-Vorlagen (Kanal 2)
 
-Stand: 19.12.2026, Entwurf. Der endgültige Stil wird aus `style-samples/` gewählt; bis dahin gilt Variante A (Empfehlung).
+Stand: 19.12.2026. Gewählt ist **Stil B „Comic Pop"** (Referenz: `style-samples/B_comic_pop.png`).
 
 ## Grundprinzip: Bühne und Figuren getrennt
 
@@ -8,10 +8,10 @@ Stand: 19.12.2026, Entwurf. Der endgültige Stil wird aus `style-samples/` gewä
 - **Figuren** kommen als freigestellte Posen aus `cast/` und werden im Render vor den Hintergrund gesetzt. Sie werden nie pro Video neu erzeugt. So bleiben Gesichter über alle Videos gleich, und ein Short kostet fast nur die Hintergründe.
 - **Text** (Untertitel, Hook, Chatnachrichten, Mitmach-Frage) setzt der Render, nie das Bildmodell.
 
-## Stil-Präfix für Hintergründe (Variante A, Entwurf)
+## Stil-Präfix für Hintergründe (Stil B)
 
 ```text
-Flat vector cartoon background illustration, bold clean dark outlines, simple shapes, soft muted pastel palette (cream, sage green, dusty blue, light peach), no characters, no people, empty stage for characters in the lower half, vertical 9:16 composition, cosy everyday German interior, no text, no letters, no logos.
+Pop art comic book background illustration, thick bold black outlines, flat saturated primary colors (sunny yellow, sky blue, grass green, white), Ben-Day halftone dot shading on walls and large surfaces, simple graphic shapes, no characters, no people, empty stage for characters in the lower half, vertical 9:16 composition, everyday German interior, no text, no letters, no speech bubbles, no logos.
 ```
 
 ## Szenen-Teil
@@ -20,11 +20,12 @@ Flat vector cartoon background illustration, bold clean dark outlines, simple sh
 
 - Ein Ort pro Bild. Wiederverwendbare Orte zuerst aus der Bibliothek `cast/backgrounds/` nehmen (Küche, Büro, Aufzug, Wohnzimmer mit Weihnachtsbaum, Zugabteil, Kantine), nur Neues erzeugen.
 - Keine Marken, keine echten Orte, keine lesbaren Schilder.
+- Rasterpunkte nur auf Wänden und großen Flächen, nie auf dem Boden, damit die Figuren davor ruhig stehen.
 
 ## Ausschlussliste
 
 ```text
-Avoid: people, faces, hands, text, letters, watermark, logo, photorealism, 3D render, harsh shadows, neon colors, red objects.
+Avoid: people, faces, hands, text, letters, speech bubbles, watermark, logo, photorealism, 3D render, gradients, soft pastel colors, red or orange-red objects.
 ```
 
 Rot ist für den Fettnapf-Moment reserviert und kommt nur aus dem Render.
@@ -33,15 +34,15 @@ Rot ist für den Fettnapf-Moment reserviert und kommt nur aus dem Render.
 
 | Rolle | Farbe |
 | --- | --- |
-| Papier / Grund | `#F6EFE3` |
-| Kontur | `#1E1E24` |
-| Pastell 1–3 | `#B8CDB9` Salbei, `#A9C1D9` Taubenblau, `#F4C9A8` Pfirsich |
-| **Fettnapf-Rot** | `#E8412C`: Wangen beim Fettnapf, roter Bildrand, Schlüsselwort im Untertitel, Napf |
-| Twist-Moment | Bild für 0,5 Sek. invertiert oder in Taubenblau getaucht |
+| Kontur und Rahmen | `#000000`, 12 px bei 1080×1920, Comic-Rahmen 16 px |
+| Grundfarben | `#FFE45C` Gelb, `#5FB3F0` Himmelblau (Raster `#3D8FD6`), `#2FA36B` Grün, `#FFFFFF` Weiß |
+| Haut, Kleidung | `#FFD7B0`, `#FF9F6B`, `#5EC4A8`, `#7E9CC4` |
+| **Fettnapf-Rot** | `#E8412C`: Wangen, Schreck-Zacken, Bildrand, Schlüsselwort im Untertitel, Napf. Sonst nirgends. |
+| Twist-Moment | Bild für 0,5 Sek. in Schwarz-Weiß mit groben Rasterpunkten, dann zurück |
 
 ## Untertitel
 
-- Wortgenau aus `timestamps.json`, 2 bis 4 Wörter gleichzeitig, fette runde Schrift, weiß mit dunkler Kontur.
+- Wortgenau aus `timestamps.json`, 2 bis 4 Wörter gleichzeitig, Comic-Schrift (Bangers, OFL-Lizenz), Großbuchstaben, weiß mit dicker schwarzer Kontur.
 - Position im oberen Drittel (unten liegen die Bedienelemente von TikTok und Reels). Sicherer Bereich: 120 px links und rechts, 300 px unten frei.
 - Ein Schlüsselwort pro Satz in Fettnapf-Rot.
 

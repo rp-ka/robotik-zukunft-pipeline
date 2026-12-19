@@ -69,7 +69,7 @@ Reddit und andere Communitys liefern Ideen, nie Text. Hintergrund: Die Verfasser
 
 ## Look in einem Absatz
 
-Kräftiger, flacher Cartoon, dicke Konturen, große Gesichter. Ruhige Pastelltöne, dazu genau eine Signalfarbe: **Fettnapf-Rot** `#E8412C` für den peinlichen Moment (Wangen, Bildrand, Schlüsselwort in den Untertiteln). Wiederkehrende Figuren aus `cast.md`, Maskottchen **Napf**. Details: `prompts.md`, Auswahl: `style-samples/`.
+**Stil B „Comic Pop"**, gewählt am 19.12.2026: Pop-Art-Cartoon mit dicken schwarzen Konturen, Rasterpunkten im Hintergrund, kräftigen Grundfarben (Gelb, Himmelblau, Grün) und Comic-Schrift für Untertitel und Einblendungen. **Fettnapf-Rot** `#E8412C` bleibt die Signalfarbe für den peinlichen Moment (Wangen, Schreck-Zacken, Bildrand, Schlüsselwort) und kommt sonst nirgends vor, damit es in der bunten Fläche nicht untergeht. Ein schwarzer Comic-Rahmen umschließt jedes Bild. Wiederkehrende Figuren aus `cast.md`, Maskottchen **Napf**. Details: `prompts.md`, Referenz: `style-samples/B_comic_pop.png`.
 
 ## Standardtext für jede Beschreibung
 

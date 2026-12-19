@@ -4,7 +4,7 @@
 - **Länge:** rund 40 Sekunden · **Figuren:** nur Profilbilder (Tim, Jonas, Frau Berger als Kreis-Avatare), Napf im Abspann
 - **Status:** Entwurf, wartet auf Freigabe 2 (RP)
 
-Darstellung: Messenger-Oberfläche im eigenen Design (kein echtes App-Design, kein Logo), Pastellfarben. Nachrichten erscheinen nacheinander mit Tipp-Animation („…") und Nachrichtenton. Lesezeit pro Nachricht: 1,2 Sek. + 0,06 Sek. pro Zeichen. Leise Hintergrundmusik, Soundeffekte an den Pointen.
+Darstellung: Messenger-Oberfläche im eigenen Design (kein echtes App-Design, kein Logo) im Comic-Pop-Stil: gelber Rasterhintergrund, Sprechblasen mit schwarzer Kontur, Comic-Schrift. Nachrichten erscheinen nacheinander mit Tipp-Animation („…") und Nachrichtenton. Lesezeit pro Nachricht: 1,2 Sek. + 0,06 Sek. pro Zeichen. Leise Hintergrundmusik, Soundeffekte an den Pointen.
 
 ---
 
