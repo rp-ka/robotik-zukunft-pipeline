@@ -60,8 +60,15 @@ def _req(method, url, params=None, headers=None):
 
 # ---------------------------------------------------------------- Instagram
 
+IG_HOSTS = ("graph.instagram.com", "graph.facebook.com")
+
+
 def instagram_token():
-    """(token, ig_user_id) oder None. Verlängert das Token, wenn es älter als 7 Tage ist."""
+    """(token, ig_user_id, host) oder None.
+
+    host ist graph.instagram.com (Instagram-Login-Token, 60 Tage, wird ab 7 Tagen Alter
+    verlängert) oder graph.facebook.com (Unified Login / Systemnutzer-Token, läuft nicht ab).
+    """
     if IG_FILE.exists():
         data = json.loads(IG_FILE.read_text(encoding="utf-8"))
     elif os.environ.get("INSTAGRAM_ACCESS_TOKEN"):
@@ -69,7 +76,10 @@ def instagram_token():
                 "user_id": os.environ.get("INSTAGRAM_USER_ID"), "refreshed_at": 0}
     else:
         return None
-    if time.time() - data.get("refreshed_at", 0) > 7 * 86400:
+    if not (data.get("user_id") and data.get("host")):
+        data.update(_ig_lookup(data["access_token"], data.get("user_id")))
+        _save(IG_FILE, data)
+    if data["host"] == "graph.instagram.com" and time.time() - data.get("refreshed_at", 0) > 7 * 86400:
         try:
             r = _req("GET", "https://graph.instagram.com/refresh_access_token",
                      {"grant_type": "ig_refresh_token", "access_token": data["access_token"]})
@@ -78,21 +88,39 @@ def instagram_token():
             _save(IG_FILE, data)
         except RuntimeError as e:
             print(f"  Hinweis: Instagram-Token nicht verlängert ({e})")
-    if not data.get("user_id"):
+    return data["access_token"], data["user_id"], data["host"]
+
+
+def _ig_lookup(token, user_id=None):
+    """Findet heraus, für welchen Host das Token gilt, und die Instagram-Konto-ID."""
+    try:
         me = _req("GET", "https://graph.instagram.com/me",
-                  {"fields": "user_id,username", "access_token": data["access_token"]})
-        data["user_id"] = me["user_id"]
-        _save(IG_FILE, data)
-    return data["access_token"], data["user_id"]
+                  {"fields": "user_id,username", "access_token": token})
+        return {"host": "graph.instagram.com", "user_id": user_id or me["user_id"],
+                "username": me.get("username")}
+    except RuntimeError:
+        pass
+    if user_id:
+        me = _req("GET", f"https://graph.facebook.com/{user_id}",
+                  {"fields": "id,username", "access_token": token})
+        return {"host": "graph.facebook.com", "user_id": me["id"], "username": me.get("username")}
+    pages = _req("GET", "https://graph.facebook.com/me/accounts",
+                 {"fields": "instagram_business_account{id,username}", "access_token": token})
+    for page in pages.get("data", []):
+        ig = page.get("instagram_business_account")
+        if ig:
+            return {"host": "graph.facebook.com", "user_id": ig["id"], "username": ig.get("username")}
+    raise SystemExit("Instagram-Konto-ID nicht gefunden. Bitte INSTAGRAM_USER_ID in der .env setzen "
+                     "(steht im Meta-App-Dashboard beim Token) und erneut starten.")
 
 
 def setup_instagram():
     token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
-    me = _req("GET", "https://graph.instagram.com/me",
-              {"fields": "user_id,username,account_type", "access_token": token})
-    _save(IG_FILE, {"access_token": token, "user_id": me["user_id"], "refreshed_at": 0})
-    print(f"Instagram verbunden: @{me.get('username')} ({me.get('account_type')})")
-    instagram_token()  # gleich in ein 60-Tage-Token tauschen bzw. verlängern
+    data = {"access_token": token, "refreshed_at": 0}
+    data.update(_ig_lookup(token, os.environ.get("INSTAGRAM_USER_ID")))
+    _save(IG_FILE, data)
+    print(f"Instagram verbunden: @{data.get('username')} über {data['host']}")
+    instagram_token()
 
 
 # ---------------------------------------------------------------- TikTok

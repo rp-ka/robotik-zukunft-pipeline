@@ -63,7 +63,6 @@ LIMITS = {  # Sekunden; Stand Dezember 2026, siehe Plan-Dokument „Weitere Kan�
 CAPTION_MAX = {"youtube": 5000, "instagram": 2200, "tiktok": 4000}
 HASHTAG_MAX = {"youtube": 3, "instagram": 5, "tiktok": 5}
 AI_NOTE_SHORT = "Mit KI-Unterstützung produziert (Stimme, Illustrationen). Recherche und Abnahme durch einen Menschen."
-IG_GRAPH = "https://graph.instagram.com/{version}"
 
 
 # ---------------------------------------------------------------- Hilfen
@@ -153,9 +152,9 @@ def upload_instagram(short, media, caption):
     auth = instagram_token()
     if not auth:
         return None  # → Paket zum Hochladen von Hand
-    token, ig_id = auth
+    token, ig_id, host = auth
     version = os.environ.get("INSTAGRAM_GRAPH_VERSION", "v27.0")
-    api = IG_GRAPH.format(version=version)
+    api = f"https://{host}/{version}"
     container = http_json("POST", f"{api}/{ig_id}/media", token, {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
     cid = container["id"]
