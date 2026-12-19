@@ -1,0 +1,38 @@
+[
+  {
+    "id": "s1",
+    "file": "s1.mp4",
+    "start": 19.618,
+    "end": 59.899,
+    "headline": "Das Moravec-Paradox",
+    "title": "Warum Roboter beim Schach gewinnen, aber keine Figur aufheben",
+    "caption": "Schach? Leicht. Die Figur aufheben? Schwer. Genau dieses Rätsel hat einen Namen.",
+    "hashtags": ["Robotik", "Roboter", "KI", "Technik", "Wissen"],
+    "publish_at": null,
+    "contains_synthetic_media": false
+  },
+  {
+    "id": "s2",
+    "file": "s2.mp4",
+    "start": 175.099,
+    "end": 217.835,
+    "headline": "Warum Roboter Eier zerdrücken",
+    "title": "Warum Roboter Eier zerdrücken",
+    "caption": "Deine Fingerspitzen spüren 13 Nanometer. Ein Roboter sieht nur Pixel und weiß nicht, wann das Ei bricht.",
+    "hashtags": ["Robotik", "Roboter", "Tastsinn", "Technik", "Wissen"],
+    "publish_at": null,
+    "contains_synthetic_media": false
+  },
+  {
+    "id": "s3",
+    "file": "s3.mp4",
+    "start": 217.835,
+    "end": 253.048,
+    "headline": "85 % klingt gut. Oder?",
+    "title": "85 % Erfolg: Würdest du dir so einen Kaffee reichen lassen?",
+    "caption": "Ein Roboter schafft 85 % der Greifaufgaben. Klingt gut, bis du an die Tasse Kaffee denkst.",
+    "hashtags": ["Robotik", "Roboter", "KI", "Zukunft", "Wissen"],
+    "publish_at": null,
+    "contains_synthetic_media": false
+  }
+]
