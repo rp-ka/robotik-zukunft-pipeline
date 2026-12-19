@@ -114,10 +114,42 @@ def _ig_lookup(token, user_id=None):
                      "(steht im Meta-App-Dashboard beim Token) und erneut starten.")
 
 
+def _ask_gui():
+    """Kleines Fenster mit verdeckter Eingabe; Einfügen mit Strg+V oder Rechtsklick."""
+    import tkinter as tk
+    result = {}
+    root = tk.Tk()
+    root.title("Instagram verbinden")
+    root.attributes("-topmost", True)
+    tk.Label(root, text="Instagram-Token (Strg+V oder Rechtsklick > Einfügen):").pack(padx=12, pady=(12, 2), anchor="w")
+    tok = tk.Entry(root, show="•", width=60)
+    tok.pack(padx=12)
+    tk.Label(root, text="Instagram-Konto-ID:").pack(padx=12, pady=(10, 2), anchor="w")
+    uid = tk.Entry(root, width=60)
+    uid.insert(0, os.environ.get("INSTAGRAM_USER_ID", "17841412848217860"))
+    uid.pack(padx=12)
+    menu = tk.Menu(root, tearoff=0)
+    menu.add_command(label="Einfügen", command=lambda: tok.event_generate("<<Paste>>"))
+    tok.bind("<Button-3>", lambda e: menu.tk_popup(e.x_root, e.y_root))
+
+    def ok():
+        result.update(token=tok.get().strip(), user_id=uid.get().strip())
+        root.destroy()
+    tk.Button(root, text="Speichern", command=ok).pack(pady=12)
+    tok.focus_set()
+    root.mainloop()
+    return result.get("token", ""), result.get("user_id", "")
+
+
 def setup_instagram():
-    token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
-    user_id = os.environ.get("INSTAGRAM_USER_ID") or input(
-        "Instagram-Konto-ID (Zahl neben dem Konto im Meta-Dashboard, leer lassen = automatisch suchen): ").strip()
+    if "--console" in sys.argv:
+        token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
+        user_id = os.environ.get("INSTAGRAM_USER_ID") or input(
+            "Instagram-Konto-ID (Zahl neben dem Konto im Meta-Dashboard, leer = automatisch suchen): ").strip()
+    else:
+        token, user_id = _ask_gui()
+    if not token:
+        raise SystemExit("Kein Token eingegeben, abgebrochen.")
     data = {"access_token": token, "refreshed_at": 0}
     data.update(_ig_lookup(token, user_id or None))
     _save(IG_FILE, data)
