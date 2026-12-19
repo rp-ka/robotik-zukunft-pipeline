@@ -22,14 +22,16 @@ caption.txt und einem Eintrag in distribute.json (Status, IDs, Links).
 Plattformen:
   youtube    Upload als Short über die YouTube Data API (privat + publishAt,
              wie scripts/publish.py).
-  instagram  Reel über die Instagram API mit Instagram-Login. Instagram holt
-             das Video selbst ab, deshalb braucht es eine öffentliche Adresse:
-             INSTAGRAM_PUBLIC_BASE_URL + Dateiname muss erreichbar sein.
-             Ohne die Adresse bleibt es beim fertigen Paket zum Hochladen von Hand.
+  instagram  Reel über die Instagram API mit Instagram-Login. Die Datei wird
+             direkt hochgeladen (resumable upload), eine öffentliche Adresse ist
+             nicht nötig. Token: secrets/instagram_token.json (scripts/social_auth.py
+             instagram) oder INSTAGRAM_ACCESS_TOKEN; es wird automatisch verlängert.
              Hinweis: Die API kennt keine Planung, das Reel geht beim Aufruf live.
-  tiktok     Paket zum Hochladen von Hand (App oder TikTok Studio). Öffentliche
-             Posts per API gehen erst nach der App-Prüfung durch TikTok;
-             bis dahin wären API-Posts nur privat sichtbar.
+  tiktok     Upload über die Content Posting API. Vor der App-Prüfung durch TikTok
+             landet das Video als Entwurf im TikTok-Postfach (Benachrichtigung in
+             der App, dort mit einem Tipp veröffentlichen). Nach der Prüfung mit
+             TIKTOK_DIRECT_POST=1 direkt öffentlich. Token: secrets/tiktok_token.json
+             (scripts/social_auth.py tiktok). Ohne Token bleibt es beim Paket.
 
 Aufrufe:
   python scripts/distribute.py videos/001-roboterhaende --dry-run
@@ -122,7 +124,7 @@ def http_json(method, url, token, params=None):
         with urllib.request.urlopen(req, timeout=120) as r:
             return json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Instagram HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
 
 
 # ---------------------------------------------------------------- Plattformen
@@ -147,28 +149,99 @@ def upload_youtube(video, short, media, caption):
 
 
 def upload_instagram(short, media, caption):
-    token = os.environ.get("INSTAGRAM_ACCESS_TOKEN")
-    ig_id = os.environ.get("INSTAGRAM_USER_ID")
-    base = os.environ.get("INSTAGRAM_PUBLIC_BASE_URL", "").rstrip("/")
-    version = os.environ.get("INSTAGRAM_GRAPH_VERSION", "v27.0")
-    if not (token and ig_id and base):
+    from social_auth import instagram_token
+    auth = instagram_token()
+    if not auth:
         return None  # → Paket zum Hochladen von Hand
+    token, ig_id = auth
+    version = os.environ.get("INSTAGRAM_GRAPH_VERSION", "v27.0")
     api = IG_GRAPH.format(version=version)
-    video_url = f"{base}/{urllib.parse.quote(media.name)}"
     container = http_json("POST", f"{api}/{ig_id}/media", token, {
-        "media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"})
+        "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
     cid = container["id"]
-    for _ in range(10):                    # Doku: einmal pro Minute, höchstens 5 Minuten
-        status = http_json("GET", f"{api}/{cid}", token, {"fields": "status_code"}).get("status_code")
-        if status == "FINISHED":
+    upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}"
+    size = media.stat().st_size
+    req = urllib.request.Request(upload_uri, data=media.read_bytes(), method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
+        "User-Agent": "robotik-zukunft-pipeline/0.1"})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Instagram-Upload HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+    for _ in range(20):                    # Verarbeitung dauert meist unter 2 Minuten
+        status = http_json("GET", f"{api}/{cid}", token, {"fields": "status_code,status"})
+        if status.get("status_code") == "FINISHED":
             break
-        if status in ("ERROR", "EXPIRED"):
+        if status.get("status_code") in ("ERROR", "EXPIRED"):
             raise RuntimeError(f"Instagram-Container {cid}: {status}")
-        time.sleep(30)
+        time.sleep(15)
     else:
         raise RuntimeError(f"Instagram-Container {cid} nach 5 Minuten nicht fertig.")
     published = http_json("POST", f"{api}/{ig_id}/media_publish", token, {"creation_id": cid})
-    return {"id": published["id"], "container": cid}
+    link = http_json("GET", f"{api}/{published['id']}", token, {"fields": "permalink"}).get("permalink")
+    return {"id": published["id"], "container": cid, "url": link}
+
+
+TT_API = "https://open.tiktokapis.com/v2"
+TT_CHUNK = 10_000_000
+
+
+def tt_json(url, token, body):
+    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
+        "Authorization": f"Bearer {token}", "Content-Type": "application/json; charset=UTF-8"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            data = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"TikTok HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+    if data.get("error", {}).get("code", "ok") != "ok":
+        raise RuntimeError(f"TikTok: {data['error']}")
+    return data.get("data", {})
+
+
+def upload_tiktok(short, media, caption):
+    from social_auth import tiktok_token
+    token = tiktok_token()
+    if not token:
+        return None  # → Paket zum Hochladen von Hand
+    size = media.stat().st_size
+    # Dateien bis 64 MB in einem Stück, sonst 10-MB-Teile (letzter Teil nimmt den Rest auf)
+    chunk = size if size <= 64_000_000 else TT_CHUNK
+    count = max(1, size // chunk)
+    source = {"source": "FILE_UPLOAD", "video_size": size, "chunk_size": chunk, "total_chunk_count": count}
+    direct = os.environ.get("TIKTOK_DIRECT_POST") == "1"
+    if direct:
+        info = tt_json(f"{TT_API}/post/publish/creator_info/query/", token, {})
+        privacy = "PUBLIC_TO_EVERYONE" if "PUBLIC_TO_EVERYONE" in info.get("privacy_level_options", []) \
+            else info.get("privacy_level_options", ["SELF_ONLY"])[0]
+        body = {"post_info": {"title": caption[:2200], "privacy_level": privacy,
+                              "is_aigc": bool(short.get("contains_synthetic_media"))},
+                "source_info": source}
+        init = tt_json(f"{TT_API}/post/publish/video/init/", token, body)
+    else:
+        init = tt_json(f"{TT_API}/post/publish/inbox/video/init/", token, {"source_info": source})
+    data = media.read_bytes()
+    for i in range(count):
+        start = i * chunk
+        end = size if i == count - 1 else start + chunk
+        req = urllib.request.Request(init["upload_url"], data=data[start:end], method="PUT", headers={
+            "Content-Type": "video/mp4", "Content-Range": f"bytes {start}-{end - 1}/{size}"})
+        try:
+            urllib.request.urlopen(req, timeout=600).close()
+        except urllib.error.HTTPError as e:
+            if e.code not in (200, 201, 206):
+                raise RuntimeError(f"TikTok-Upload HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+    status = {}
+    for _ in range(20):
+        status = tt_json(f"{TT_API}/post/publish/status/fetch/", token, {"publish_id": init["publish_id"]})
+        if status.get("status") in ("PUBLISH_COMPLETE", "SEND_TO_USER_INBOX", "FAILED"):
+            break
+        time.sleep(10)
+    if status.get("status") == "FAILED":
+        raise RuntimeError(f"TikTok: {status.get('fail_reason')}")
+    return {"publish_id": init["publish_id"], "tiktok_status": status.get("status"),
+            "mode": "direkt" if direct else "entwurf"}
 
 
 # ---------------------------------------------------------------- Hauptprogramm
@@ -210,7 +283,7 @@ def main():
             print(f"\n[{platform}] {short['id']}: {short['title']}")
             for w in warnings:
                 print(f"  Warnung: {w}")
-            if entry.get("status") == "veröffentlicht":
+            if entry.get("status") in ("veröffentlicht", "Entwurf in TikTok"):
                 print("  schon veröffentlicht, übersprungen")
                 continue
             if args.dry_run:
@@ -239,10 +312,18 @@ def main():
                     print(f"  Instagram: veröffentlicht (Media-ID {result['id']})")
                 else:
                     entry["status"] = "von Hand hochladen"
-                    print(f"  Instagram: Paket in {out}, von Hand hochladen (öffentliche Adresse fehlt)")
+                    print(f"  Instagram: Paket in {out}, von Hand hochladen (kein Token, siehe social_auth.py)")
             else:
-                entry["status"] = "von Hand hochladen"
-                print(f"  TikTok: Paket in {out}, in der App hochladen, KI-Label bei realistischen Inhalten setzen")
+                result = upload_tiktok(short, media, caption)
+                if result and result["mode"] == "direkt":
+                    entry.update(result, status="veröffentlicht")
+                    print(f"  TikTok: veröffentlicht ({result['tiktok_status']})")
+                elif result:
+                    entry.update(result, status="Entwurf in TikTok")
+                    print("  TikTok: als Entwurf im TikTok-Postfach, in der App mit einem Tipp veröffentlichen")
+                else:
+                    entry["status"] = "von Hand hochladen"
+                    print(f"  TikTok: Paket in {out}, in der App hochladen (kein Token, siehe social_auth.py)")
             log[key] = entry
 
     if not args.dry_run:

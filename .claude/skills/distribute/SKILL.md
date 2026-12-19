@@ -15,8 +15,8 @@ Status `freigegeben` (Freigabe 3 gilt für alle Kanäle). Im Videoordner `shorts
 2. Beschreibungen prüfen: Hook-Satz zuerst, höchstens 3 Hashtags auf YouTube (`#Shorts` immer dabei), 5 auf Instagram und TikTok, KI-Hinweis am Ende.
 3. Verteilen: `python scripts/distribute.py videos/NNN-slug`.
    - YouTube: privat mit `publish_at` aus `shorts.json`.
-   - Instagram: geht sofort live (die API kennt keine Planung). Deshalb erst am geplanten Tag aufrufen, mit `--platform instagram`. Ohne `INSTAGRAM_PUBLIC_BASE_URL` entsteht nur das Paket zum Hochladen von Hand.
-   - TikTok: Paket in `distribute/tiktok/`, Hochladen in der App oder in TikTok Studio. Bei realistischen KI-Inhalten das KI-Label setzen.
+   - Instagram: geht sofort live (die API kennt keine Planung). Deshalb erst am geplanten Tag aufrufen, mit `--platform instagram`. Die Datei wird direkt hochgeladen. Ohne Token (`python scripts/social_auth.py status`) entsteht nur das Paket zum Hochladen von Hand.
+   - TikTok: Vor der App-Prüfung landet jedes Video als Entwurf im TikTok-Postfach; RP veröffentlicht es in der App mit einem Tipp. Nach der Prüfung `TIKTOK_DIRECT_POST=1`, dann geht es direkt öffentlich. Bei realistischen KI-Inhalten `contains_synthetic_media: true` setzen (wird als KI-Label übergeben).
 4. Dem Menschen sagen, welche Pakete von Hand hochzuladen sind, mit Pfad.
 
 ## Regeln

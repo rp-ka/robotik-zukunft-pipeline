@@ -1,0 +1,178 @@
+"""Anmeldung und Token-Pflege für Instagram und TikTok.
+
+Tokens liegen in secrets/ (gitignored) und werden nie ausgegeben.
+
+  python scripts/social_auth.py instagram   Token aus dem Meta-App-Dashboard einfügen
+                                            (verdeckte Eingabe), Konto-ID wird abgefragt
+  python scripts/social_auth.py tiktok      Anmeldung im Browser (Login Kit, PKCE),
+                                            braucht TIKTOK_CLIENT_KEY und TIKTOK_CLIENT_SECRET
+  python scripts/social_auth.py status      zeigt, welche Kanäle verbunden sind
+
+Instagram-Tokens gelten 60 Tage und werden ab 7 Tagen Alter bei jedem Lauf verlängert.
+TikTok-Zugriffstokens gelten 24 Stunden und werden über das Refresh-Token (365 Tage) erneuert.
+"""
+import base64
+import getpass
+import hashlib
+import http.server
+import json
+import os
+import pathlib
+import secrets as pysecrets
+import sys
+import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import webbrowser
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+SECRETS = ROOT / "secrets"
+IG_FILE = SECRETS / "instagram_token.json"
+TT_FILE = SECRETS / "tiktok_token.json"
+TT_REDIRECT = os.environ.get("TIKTOK_REDIRECT_URI", "http://localhost:8765/callback/")
+TT_SCOPES = "user.info.basic,video.upload,video.publish"
+
+
+def _env():
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from publish import load_env
+    load_env()
+
+
+def _save(path, data):
+    SECRETS.mkdir(exist_ok=True)
+    path.write_text(json.dumps(data, indent=2), encoding="utf-8")
+
+
+def _req(method, url, params=None, headers=None):
+    data = urllib.parse.urlencode(params or {}).encode() if method == "POST" else None
+    if method == "GET" and params:
+        url = f"{url}?{urllib.parse.urlencode(params)}"
+    req = urllib.request.Request(url, data=data, method=method, headers=headers or {})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            return json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:300]}") from None
+
+
+# ---------------------------------------------------------------- Instagram
+
+def instagram_token():
+    """(token, ig_user_id) oder None. Verlängert das Token, wenn es älter als 7 Tage ist."""
+    if IG_FILE.exists():
+        data = json.loads(IG_FILE.read_text(encoding="utf-8"))
+    elif os.environ.get("INSTAGRAM_ACCESS_TOKEN"):
+        data = {"access_token": os.environ["INSTAGRAM_ACCESS_TOKEN"],
+                "user_id": os.environ.get("INSTAGRAM_USER_ID"), "refreshed_at": 0}
+    else:
+        return None
+    if time.time() - data.get("refreshed_at", 0) > 7 * 86400:
+        try:
+            r = _req("GET", "https://graph.instagram.com/refresh_access_token",
+                     {"grant_type": "ig_refresh_token", "access_token": data["access_token"]})
+            data.update(access_token=r["access_token"], refreshed_at=time.time(),
+                        expires_at=time.time() + r.get("expires_in", 0))
+            _save(IG_FILE, data)
+        except RuntimeError as e:
+            print(f"  Hinweis: Instagram-Token nicht verlängert ({e})")
+    if not data.get("user_id"):
+        me = _req("GET", "https://graph.instagram.com/me",
+                  {"fields": "user_id,username", "access_token": data["access_token"]})
+        data["user_id"] = me["user_id"]
+        _save(IG_FILE, data)
+    return data["access_token"], data["user_id"]
+
+
+def setup_instagram():
+    token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
+    me = _req("GET", "https://graph.instagram.com/me",
+              {"fields": "user_id,username,account_type", "access_token": token})
+    _save(IG_FILE, {"access_token": token, "user_id": me["user_id"], "refreshed_at": 0})
+    print(f"Instagram verbunden: @{me.get('username')} ({me.get('account_type')})")
+    instagram_token()  # gleich in ein 60-Tage-Token tauschen bzw. verlängern
+
+
+# ---------------------------------------------------------------- TikTok
+
+def _tt_post(params):
+    return _req("POST", "https://open.tiktokapis.com/v2/oauth/token/", params,
+                {"Content-Type": "application/x-www-form-urlencoded"})
+
+
+def tiktok_token():
+    if not TT_FILE.exists():
+        return None
+    data = json.loads(TT_FILE.read_text(encoding="utf-8"))
+    if time.time() > data.get("expires_at", 0) - 300:
+        r = _tt_post({"client_key": os.environ["TIKTOK_CLIENT_KEY"],
+                      "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
+                      "grant_type": "refresh_token", "refresh_token": data["refresh_token"]})
+        if "access_token" not in r:
+            raise RuntimeError(f"TikTok-Token nicht erneuert: {r.get('error_description') or r}")
+        data.update(access_token=r["access_token"], refresh_token=r["refresh_token"],
+                    expires_at=time.time() + r["expires_in"])
+        _save(TT_FILE, data)
+    return data["access_token"]
+
+
+def setup_tiktok():
+    key, secret = os.environ.get("TIKTOK_CLIENT_KEY"), os.environ.get("TIKTOK_CLIENT_SECRET")
+    if not (key and secret):
+        raise SystemExit("TIKTOK_CLIENT_KEY und TIKTOK_CLIENT_SECRET fehlen in der .env.")
+    verifier = pysecrets.token_urlsafe(64)[:64]
+    challenge = hashlib.sha256(verifier.encode()).hexdigest()   # TikTok Desktop: SHA256 hex
+    state = pysecrets.token_urlsafe(16)
+    url = "https://www.tiktok.com/v2/auth/authorize/?" + urllib.parse.urlencode({
+        "client_key": key, "scope": TT_SCOPES, "response_type": "code", "redirect_uri": TT_REDIRECT,
+        "state": state, "code_challenge": challenge, "code_challenge_method": "S256"})
+    result = {}
+    parsed = urllib.parse.urlparse(TT_REDIRECT)
+
+    class Handler(http.server.BaseHTTPRequestHandler):
+        def do_GET(self):
+            q = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
+            result.update({k: v[0] for k, v in q.items()})
+            self.send_response(200)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.end_headers()
+            self.wfile.write("TikTok verbunden. Das Fenster kann zu.".encode())
+
+        def log_message(self, *a):
+            pass
+
+    server = http.server.HTTPServer((parsed.hostname, parsed.port or 80), Handler)
+    threading.Thread(target=server.handle_request, daemon=True).start()
+    print("Im Browser bei TikTok anmelden und zustimmen. Falls kein Fenster aufgeht:\n" + url)
+    webbrowser.open(url)
+    for _ in range(600):
+        if result:
+            break
+        time.sleep(0.5)
+    server.server_close()
+    if result.get("state") != state or "code" not in result:
+        raise SystemExit(f"TikTok-Anmeldung abgebrochen: {result.get('error_description') or result.get('error') or 'Zeitüberschreitung'}")
+    r = _tt_post({"client_key": key, "client_secret": secret, "code": result["code"],
+                  "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT, "code_verifier": verifier})
+    if "access_token" not in r:
+        raise SystemExit(f"TikTok-Token nicht erhalten: {r.get('error_description') or r}")
+    _save(TT_FILE, {"access_token": r["access_token"], "refresh_token": r["refresh_token"],
+                    "expires_at": time.time() + r["expires_in"], "open_id": r.get("open_id"),
+                    "scope": r.get("scope")})
+    print(f"TikTok verbunden (Rechte: {r.get('scope')}).")
+
+
+def status():
+    ig = IG_FILE.exists() or bool(os.environ.get("INSTAGRAM_ACCESS_TOKEN"))
+    print(f"Instagram: {'verbunden' if ig else 'nicht verbunden'}")
+    print(f"TikTok:    {'verbunden' if TT_FILE.exists() else 'nicht verbunden'}"
+          + (" (Direktpost an)" if os.environ.get("TIKTOK_DIRECT_POST") == "1" else " (Entwürfe ins Postfach)"))
+
+
+if __name__ == "__main__":
+    _env()
+    cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
+    {"instagram": setup_instagram, "tiktok": setup_tiktok, "status": status}.get(
+        cmd, lambda: sys.exit(__doc__))()
