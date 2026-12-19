@@ -44,3 +44,7 @@ Claude setzt niemals einen der drei Freigabe-Status selbst. Freigabe 3 gilt für
 ## Sprache
 
 Alle Kanalinhalte auf Deutsch, Du-Form, Sätze zum Sprechen geschrieben (kurz, aktiv, Zahlen ausgeschrieben, wo sie gesprochen besser klingen). Bild-Prompts auf Englisch.
+
+## Kanal 2: Fettnapf (Arbeitstitel)
+
+Alles unter `channels/fettnapf/` gilt für Kanal 2 und ersetzt dort `channel/` (Bibel, Hooks, Prompts, Budget). Vor jeder Aufgabe für Kanal 2 zuerst `channels/fettnapf/README.md` und `channels/fettnapf/bible.md` lesen. Die Quellenregeln dort sind verbindlich: Reddit liefert Ideen, nie Text.

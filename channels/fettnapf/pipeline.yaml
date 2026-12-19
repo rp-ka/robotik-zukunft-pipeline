@@ -1,0 +1,47 @@
+# Kanal 2 "Fettnapf" (Arbeitstitel). Preise Stand 19.12.2026.
+
+channel:
+  language: de
+  name: null              # Vorschläge in bible.md, Handles noch nicht geprüft
+  format: shorts_9x16     # 1080x1920
+  cadence:
+    # Start: Kanal 1 und Kanal 2 teilen sich ElevenLabs Starter (75.000 Zeichen/Monat).
+    shorts_with_voice_per_week: 3     # 2 "Fettnapf mit Twist", 1 "Wer ist hier das Problem?"
+    chat_shorts_per_week: 1           # "Chatverlauf", ohne Stimme
+    part2_shorts: true                # Auflösung zu "Wer ist hier das Problem?", 2 Tage später
+    ranking_longform_every_weeks: 2   # 16:9, aus vorhandenen Shorts zusammengeschnitten
+    target_shorts_per_month: 30       # Ziel nach Upgrade auf ElevenLabs Creator
+  short_seconds: [50, 75]
+  words_per_short: [140, 170]
+
+budget:
+  # Gemeinsames Monatsbudget mit Kanal 1 bleibt 50 EUR (config/pipeline.yaml).
+  monthly_eur_share: 5    # Kanal 2 darf höchstens 5 EUR davon verbrauchen
+  tts_chars_per_month: 17000   # Anteil am Starter-Plan; Rest gehört Kanal 1
+  usd_per_eur: 1.08
+  vat: 0.19
+
+models:
+  llm: claude-code-pro
+  tts:
+    provider: elevenlabs
+    plan: starter               # geteilt mit Kanal 1
+    model: eleven_multilingual_v2
+    voices:                     # Auswahl aus je 3 Hörproben steht noch aus
+      female: null
+      male: null
+    style: lebendig, erzählend, Comedy-Timing, Pausen vor dem Twist
+  images:
+    provider: higgsfield
+    background: higgsfield-ai/soul/v2/standard   # 0,004 $/Bild, Hochformat 9:16
+    backgrounds_per_short: 6
+    max_retries_per_image: 2
+    characters: cast/            # freigestellte Posen, im Render eingesetzt, nie pro Video neu erzeugt
+  render: ffmpeg
+
+upload:
+  platforms: [youtube_shorts, tiktok, instagram_reels]
+  privacy_on_upload: private
+  publish_hour_local: 18
+  timezone: Europe/Berlin
+  contains_synthetic_media: true   # KI-Stimme; Geschichten sind nacherzählt und verändert
