@@ -160,9 +160,10 @@ def upload_instagram(short, media, caption):
     cid = container["id"]
     upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}"
     size = media.stat().st_size
+    print(f"  Upload an {urllib.parse.urlparse(upload_uri).netloc}{urllib.parse.urlparse(upload_uri).path}")
     req = urllib.request.Request(upload_uri, data=media.read_bytes(), method="POST", headers={
         "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
-        "User-Agent": "robotik-zukunft-pipeline/0.1"})
+        "Content-Type": "application/octet-stream", "User-Agent": "robotik-zukunft-pipeline/0.1"})
     try:
         with urllib.request.urlopen(req, timeout=600) as r:
             json.loads(r.read().decode() or "{}")
