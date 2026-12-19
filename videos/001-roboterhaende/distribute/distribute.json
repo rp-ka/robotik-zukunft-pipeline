@@ -1,0 +1,68 @@
+{
+  "s1:youtube": {
+    "title": "Warum Roboter beim Schach gewinnen, aber keine Figur aufheben",
+    "file": "distribute\\youtube\\s1.mp4",
+    "prepared_at": "2026-12-19T10:17:59.806575+00:00",
+    "id": "DgF1NCH4ddE",
+    "url": "https://youtube.com/shorts/DgF1NCH4ddE",
+    "publish_at": null,
+    "status": "veröffentlicht",
+    "published_at": "2026-12-19T10:18:33.215692+00:00"
+  },
+  "s1:instagram": {
+    "title": "Warum Roboter beim Schach gewinnen, aber keine Figur aufheben",
+    "file": "distribute\\instagram\\s1.mp4",
+    "prepared_at": "2026-12-19T10:18:06.836857+00:00",
+    "status": "von Hand hochladen"
+  },
+  "s1:tiktok": {
+    "title": "Warum Roboter beim Schach gewinnen, aber keine Figur aufheben",
+    "file": "distribute\\tiktok\\s1.mp4",
+    "prepared_at": "2026-12-19T10:18:06.845491+00:00",
+    "status": "von Hand hochladen"
+  },
+  "s2:youtube": {
+    "title": "Warum Roboter Eier zerdrücken",
+    "file": "distribute\\youtube\\s2.mp4",
+    "prepared_at": "2026-12-19T10:18:06.897262+00:00",
+    "id": "ebs_7iVL6jI",
+    "url": "https://youtube.com/shorts/ebs_7iVL6jI",
+    "publish_at": null,
+    "status": "veröffentlicht",
+    "published_at": "2026-12-19T10:18:34.747320+00:00"
+  },
+  "s2:instagram": {
+    "title": "Warum Roboter Eier zerdrücken",
+    "file": "distribute\\instagram\\s2.mp4",
+    "prepared_at": "2026-12-19T10:18:13.284949+00:00",
+    "status": "von Hand hochladen"
+  },
+  "s2:tiktok": {
+    "title": "Warum Roboter Eier zerdrücken",
+    "file": "distribute\\tiktok\\s2.mp4",
+    "prepared_at": "2026-12-19T10:18:13.293155+00:00",
+    "status": "von Hand hochladen"
+  },
+  "s3:youtube": {
+    "title": "85 % Erfolg: Würdest du dir so einen Kaffee reichen lassen?",
+    "file": "distribute\\youtube\\s3.mp4",
+    "prepared_at": "2026-12-19T10:18:13.343631+00:00",
+    "id": "RhYjiGzGqwA",
+    "url": "https://youtube.com/shorts/RhYjiGzGqwA",
+    "publish_at": null,
+    "status": "veröffentlicht",
+    "published_at": "2026-12-19T10:18:36.314007+00:00"
+  },
+  "s3:instagram": {
+    "title": "85 % Erfolg: Würdest du dir so einen Kaffee reichen lassen?",
+    "file": "distribute\\instagram\\s3.mp4",
+    "prepared_at": "2026-12-19T10:18:19.635495+00:00",
+    "status": "von Hand hochladen"
+  },
+  "s3:tiktok": {
+    "title": "85 % Erfolg: Würdest du dir so einen Kaffee reichen lassen?",
+    "file": "distribute\\tiktok\\s3.mp4",
+    "prepared_at": "2026-12-19T10:18:19.643949+00:00",
+    "status": "von Hand hochladen"
+  }
+}

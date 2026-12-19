@@ -1,0 +1,14 @@
+.env
+secrets/
+node_modules/
+__pycache__/
+.venv/
+# Große Mediendateien bleiben lokal
+videos/*/assets/
+videos/*/*.mp3
+videos/*/*.wav
+videos/*/*.mp4
+videos/*/thumb_*.png
+.DS_Store
+videos/*/render/
+videos/*/thumbnails/

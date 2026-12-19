@@ -1,0 +1,16 @@
+# Funke-Referenzbogen, siehe channel/mascot.md
+version: "1.0"            # Freigabe 2 am 15.12.2026
+master:
+  file: master.png
+  chosen: 2026-12-15       # Freigabe 1: R2-02 (aus Entwurf 04)
+  history:
+    - "Runde 1: 10 Entwürfe, Higgsfield Soul 2 (scripts/mascot_drafts.py), gewählt: 04"
+    - "Runde 2: 2 Varianten aus 04, Qwen Image 3 Edit (scripts/mascot_round2.py), gewählt: R2-02 (zwei Augen)"
+sheet:
+  script: scripts/mascot_sheet.py
+  model: higgsfield alibaba/qwen-image-3/edit   # Referenz: master.png
+  generated: 2026-12-15
+  cost_usd: 0.36             # inkl. neuer 3/4-Ansicht
+  views: [view_front.png, view_34.png, view_side.png, view_back.png]
+  expressions: [expr_happy.png, expr_amazed.png, expr_curious.png, expr_thinking.png, expr_worried.png]
+approved_by_human: true    # Freigabe 2 am 15.12.2026
