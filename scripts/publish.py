@@ -43,7 +43,7 @@ import sys
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SCOPES = [
     "https://www.googleapis.com/auth/youtube.upload",
-    "https://www.googleapis.com/auth/youtube.readonly",
+    "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 CATEGORY_SCIENCE_TECH = "28"
 AI_NOTE_START = "Dieses Video wurde mit KI-Unterstützung produziert"
@@ -179,12 +179,47 @@ def youtube_client():
     return build("youtube", "v3", credentials=creds)
 
 
+def check_channel(yt):
+    expected = config_value("channel_id")
+    mine = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
+    if not mine:
+        raise SystemExit("Das angemeldete Konto hat keinen YouTube-Kanal.")
+    if expected and mine[0]["id"] != expected:
+        raise SystemExit(f"Falscher Kanal angemeldet: {mine[0]['snippet']['title']} ({mine[0]['id']}), "
+                         f"erwartet {expected}. secrets/youtube_token.json löschen und neu anmelden.")
+    print(f"Angemeldet als Kanal {mine[0]['snippet']['title']} ({mine[0]['id']})")
+
+
+def schedule(video, publish_at):
+    """Planung nachträglich setzen: bleibt privat bis publish_at."""
+    info_path = video / "youtube.json"
+    if not info_path.exists():
+        raise SystemExit("youtube.json fehlt: Video ist noch nicht hochgeladen.")
+    info = json.loads(info_path.read_text(encoding="utf-8"))
+    load_env()
+    yt = youtube_client()
+    check_channel(yt)
+    current = yt.videos().list(part="status", id=info["video_id"]).execute()["items"][0]["status"]
+    current.update({"privacyStatus": "private", "publishAt": publish_at})
+    yt.videos().update(part="status", body={"id": info["video_id"], "status": current}).execute()
+    info["publish_at"] = publish_at
+    info_path.write_text(json.dumps(info, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Geplant für {publish_at}. Bis dahin privat, in YouTube Studio änderbar.")
+
+
 def main():
     ap = argparse.ArgumentParser(description="Upload auf YouTube (immer privat)")
     ap.add_argument("video", help="Videoordner, z. B. videos/001-roboterhaende")
     ap.add_argument("--dry-run", action="store_true", help="nur Metadaten prüfen und anzeigen")
     ap.add_argument("--test", action="store_true", help="privat ohne Planung, Status bleibt unverändert")
+    ap.add_argument("--auth-only", action="store_true", help="nur anmelden und den Kanal prüfen")
+    ap.add_argument("--schedule", metavar="ISO",
+                    help="Termin eines schon hochgeladenen Videos setzen, z. B. 2026-12-22T17:00:00+01:00")
     args = ap.parse_args()
+    if args.auth_only:
+        load_env()
+        check_channel(youtube_client())
+        return
 
     video = pathlib.Path(args.video)
     video = video if video.is_absolute() else (ROOT / video).resolve()
@@ -203,6 +238,8 @@ def main():
         print(f"Thumbnail: {thumb} ({'vorhanden' if thumb.exists() else 'FEHLT'})")
     if args.dry_run:
         return
+    if args.schedule:
+        return schedule(video, args.schedule)
 
     if not args.test and status != "gerendert":
         raise SystemExit(f"Status ist '{status}', erwartet 'gerendert'. Für einen Probelauf --test nutzen.")
@@ -215,13 +252,7 @@ def main():
     from googleapiclient.http import MediaFileUpload
 
     yt = youtube_client()
-    expected = config_value("channel_id")
-    mine = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
-    if not mine:
-        raise SystemExit("Das angemeldete Konto hat keinen YouTube-Kanal.")
-    if expected and mine[0]["id"] != expected:
-        raise SystemExit(f"Falscher Kanal angemeldet: {mine[0]['snippet']['title']} ({mine[0]['id']}), "
-                         f"erwartet {expected}. secrets/youtube_token.json löschen und neu anmelden.")
+    check_channel(yt)
 
     request = yt.videos().insert(
         part="snippet,status",
@@ -239,6 +270,14 @@ def main():
     if thumb and thumb.exists():
         yt.thumbnails().set(videoId=video_id, media_body=MediaFileUpload(str(thumb))).execute()
         print("Thumbnail gesetzt.")
+    captions = video / meta["captions"] if meta.get("captions") else None
+    if captions and captions.exists():
+        yt.captions().insert(
+            part="snippet",
+            body={"snippet": {"videoId": video_id, "language": "de", "name": "Deutsch", "isDraft": False}},
+            media_body=MediaFileUpload(str(captions), mimetype="application/octet-stream"),
+        ).execute()
+        print("Untertitel hochgeladen.")
 
     result = {
         "video_id": video_id,

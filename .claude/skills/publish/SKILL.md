@@ -11,6 +11,8 @@ Status `gerendert`. Im Videoordner: `render.mp4`, `metadata.json`, Thumbnail. Ei
 
 ## Schritte
 
+0. Erstes Mal: `python scripts/publish.py videos/NNN-slug --auth-only`. Der Browser öffnet sich, der Mensch wählt das Konto des Kanals Maschinenmorgen und bestätigt den Zugriff (App ist im Testmodus, Warnhinweis „nicht überprüft“ ist erwartbar). Das Skript prüft die Kanal-ID.
+
 1. `metadata.json` prüfen: Titel höchstens 100 Zeichen, kein Clickbait, das das Video nicht einlöst. `publish_at` mit Zeitzone, Standard 17:00 Europe/Berlin am nächsten freien Termin laut `config/pipeline.yaml`.
 2. `contains_synthetic_media` auf `true` setzen, sobald realistisch wirkende Personen, Orte oder Ereignisse vorkommen. Im Tusche-&-Neon-Stil ist es normalerweise `false`.
 3. Probelauf: `python scripts/publish.py videos/NNN-slug --dry-run`. Die fertige Beschreibung ansehen: KI-Hinweis, Kapitel (ab 0:00, mindestens 3) und Quellen werden automatisch ergänzt, wenn sie fehlen.
@@ -22,3 +24,6 @@ Status `gerendert`. Im Videoordner: `render.mp4`, `metadata.json`, Thumbnail. Ei
 - Nie `privacyStatus: public` direkt setzen. Veröffentlicht wird nur über die Planung.
 - Ein Upload pro Video. Gibt es `youtube.json` schon, nicht erneut hochladen.
 - Laut aktueller API-Doku (Dezember 2026) sind Uploads aus nicht geprüften API-Projekten nicht mehr auf „privat“ beschränkt. Beim ersten echten Upload trotzdem prüfen, ob die Planung greift.
+
+- Termin nachträglich setzen oder ändern: `python scripts/publish.py videos/NNN-slug --schedule 2026-12-22T17:00:00+01:00`.
+- Untertitel aus `captions` in `metadata.json` werden mit hochgeladen.
