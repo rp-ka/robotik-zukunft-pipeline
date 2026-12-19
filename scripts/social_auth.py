@@ -116,8 +116,10 @@ def _ig_lookup(token, user_id=None):
 
 def setup_instagram():
     token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
+    user_id = os.environ.get("INSTAGRAM_USER_ID") or input(
+        "Instagram-Konto-ID (Zahl neben dem Konto im Meta-Dashboard, leer lassen = automatisch suchen): ").strip()
     data = {"access_token": token, "refreshed_at": 0}
-    data.update(_ig_lookup(token, os.environ.get("INSTAGRAM_USER_ID")))
+    data.update(_ig_lookup(token, user_id or None))
     _save(IG_FILE, data)
     print(f"Instagram verbunden: @{data.get('username')} über {data['host']}")
     instagram_token()
