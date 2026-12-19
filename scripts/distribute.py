@@ -263,7 +263,7 @@ def main():
     status = (video / "status").read_text(encoding="utf-8").strip() if (video / "status").exists() else ""
     platforms = args.platform or list(PLATFORMS)
     uploading = not (args.dry_run or args.prepare_only)
-    if uploading and status != "freigegeben":
+    if uploading and status not in ("freigegeben", "verteilt"):
         raise SystemExit(f"Status ist '{status}'. Verteilt wird erst nach Freigabe 3 (Status 'freigegeben').")
 
     log_path = video / "distribute" / "distribute.json"
