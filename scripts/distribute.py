@@ -147,6 +147,18 @@ def upload_youtube(video, short, media, caption):
             "publish_at": body["status"].get("publishAt")}
 
 
+def _rupload(upload_uri, token, media, size):
+    print(f"  Upload an {urllib.parse.urlparse(upload_uri).netloc}{urllib.parse.urlparse(upload_uri).path}")
+    req = urllib.request.Request(upload_uri, data=media.read_bytes(), method="POST", headers={
+        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
+        "Content-Type": "application/octet-stream", "User-Agent": "robotik-zukunft-pipeline/0.1"})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            json.loads(r.read().decode() or "{}")
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Instagram-Upload HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+
+
 def upload_instagram(short, media, caption):
     from social_auth import instagram_token
     auth = instagram_token()
@@ -158,17 +170,22 @@ def upload_instagram(short, media, caption):
     container = http_json("POST", f"{api}/{ig_id}/media", token, {
         "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
     cid = container["id"]
-    upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}"
     size = media.stat().st_size
-    print(f"  Upload an {urllib.parse.urlparse(upload_uri).netloc}{urllib.parse.urlparse(upload_uri).path}")
-    req = urllib.request.Request(upload_uri, data=media.read_bytes(), method="POST", headers={
-        "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size),
-        "Content-Type": "application/octet-stream", "User-Agent": "robotik-zukunft-pipeline/0.1"})
-    try:
-        with urllib.request.urlopen(req, timeout=600) as r:
-            json.loads(r.read().decode() or "{}")
-    except urllib.error.HTTPError as e:
-        raise RuntimeError(f"Instagram-Upload HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+    # Meta nennt zwei Formen der Upload-Adresse; die ohne Version zuerst, dann die zurückgegebene
+    candidates = [f"https://rupload.facebook.com/ig-api-upload/{cid}"]
+    if container.get("uri") and container["uri"] not in candidates:
+        candidates.append(container["uri"])
+    last_error = None
+    for upload_uri in candidates:
+        try:
+            _rupload(upload_uri, token, media, size)
+            last_error = None
+            break
+        except RuntimeError as e:
+            last_error = e
+            print(f"  {e}")
+    if last_error:
+        raise last_error
     for _ in range(20):                    # Verarbeitung dauert meist unter 2 Minuten
         status = http_json("GET", f"{api}/{cid}", token, {"fields": "status_code,status"})
         if status.get("status_code") == "FINISHED":
