@@ -40,7 +40,7 @@ models:
   render: ffmpeg                  # Clips aneinander, Untertitel, Hook-Text
 
 upload:
-  channel_id: null       # YouTube-Kanal-ID (UC…), nach dem Anlegen eintragen; publish.py prüft sie
+  channel_id: UCN84TgNrmsTUCA-rVRZQ3NA   # @fettnapf, angelegt 20.12.2026; publish.py prüft sie
   platforms: [youtube_shorts, tiktok, instagram_reels]
   privacy_on_upload: private
   publish_hour_local: 18
