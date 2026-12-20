@@ -30,7 +30,7 @@ Englisch, eine Szene, eine Kamerabewegung. Aufbau:
 
 - Bewegung konkret beschreiben (was bewegt sich, wie schnell), nicht nur das Motiv.
 - Keine echten Personen, keine Marken, keine Firmenlogos, keine nachgestellten echten Ereignisse.
-- Optional `"first_frame": "assets/011.png"`: Clip startet aus einem Standbild (Bild→Video). Optional `"reference_images": [...]` (bis 20, im Prompt `@Image1`, `@Image2`).
+- Optional `"first_frame": "assets/011.png"`: Clip startet aus einem Standbild (Bild→Video). Optional `"reference_images": [...]` (bis 20, im Prompt `@Image1`, `@Image2`) und `"reference_audio": [...]` (bis 5 Stimmproben, im Prompt `@Audio1`; fal.ai nutzt je die ersten 30 Sekunden). Einzelclip: `--reference bild.png --audio stimme.wav`.
 - Optional `"clip_seconds"`, sonst die Länge der Einstellung, aufgerundet.
 
 ## Einzelner Testclip

@@ -13,12 +13,14 @@ Zwei Arten aufzurufen:
    Felder der Einstellung: "prompt" (englisch, Bewegung und Kamera beschreiben),
    optional "clip_seconds" (sonst Länge der Einstellung, aufgerundet, 4 bis 30),
    optional "first_frame" (Bild als erstes Einzelbild, z. B. "assets/011.png") oder
-   "reference_images" (Liste, im Prompt als @Image1, @Image2 ansprechen).
+   "reference_images" (Liste, im Prompt als @Image1, @Image2 ansprechen) und/oder
+   "reference_audio" (bis 5 Stimmproben, im Prompt als @Audio1, @Audio2, je höchstens 30 s genutzt).
 
 2. Einzelclip, z. B. als Test:
      python scripts/muse_video.py --prompt "..." --seconds 5 --out tests/muse_test.mp4
      python scripts/muse_video.py --prompt "..." --seconds 5 --aspect 9:16 --out short.mp4
      python scripts/muse_video.py --prompt "..." --image assets/011.png --out clip.mp4
+     python scripts/muse_video.py --prompt "... @Image1 ... @Audio1" --reference tim.png --audio tim.wav --out f.mp4
 
 Vor jedem kostenpflichtigen Aufruf: Kosten zum offiziellen Preis schätzen, gegen --budget
 (pro Lauf) und budget.stop_eur (Monat, über alle costs.csv) prüfen, dann nachfragen
@@ -164,7 +166,12 @@ def data_uri(path, max_side=1280):
     return f"data:{mime};base64,{base64.b64encode(raw).decode()}"
 
 
-def build_request(prompt, seconds, aspect="16:9", image=None, references=None):
+def audio_uri(path):
+    mime = mimetypes.guess_type(path.name)[0] or "audio/wav"
+    return f"data:{mime};base64,{base64.b64encode(path.read_bytes()).decode()}"
+
+
+def build_request(prompt, seconds, aspect="16:9", image=None, references=None, audios=None):
     """Endpunkt und Eingabe für Muse Video 2. image = Pfad zum ersten Einzelbild."""
     if not prompt or not prompt.strip():
         raise ValueError("Prompt fehlt")
@@ -173,15 +180,20 @@ def build_request(prompt, seconds, aspect="16:9", image=None, references=None):
     if not MIN_S <= seconds <= MAX_S:
         raise ValueError(f"Länge {seconds} s, erlaubt {MIN_S} bis {MAX_S}")
     body = {"prompt": prompt.strip(), "duration": int(seconds), "resolution": "720p", "aspect_ratio": aspect}
-    if image and references:
-        raise ValueError("Entweder erstes Einzelbild oder Referenzbilder, nicht beides")
+    if image and (references or audios):
+        raise ValueError("Entweder erstes Einzelbild oder Referenzen, nicht beides")
     if image:
         body["image_url"] = data_uri(pathlib.Path(image))
         return f"{MODEL}/{MODES['image']}", body
-    if references:
-        if len(references) > 20:
+    if references or audios:
+        if len(references or []) > 20:
             raise ValueError("Höchstens 20 Referenzbilder")
-        body["reference_image_urls"] = [data_uri(pathlib.Path(r)) for r in references]
+        if len(audios or []) > 5:
+            raise ValueError("Höchstens 5 Audio-Referenzen")
+        if references:
+            body["reference_image_urls"] = [data_uri(pathlib.Path(r)) for r in references]
+        if audios:
+            body["reference_audio_urls"] = [audio_uri(pathlib.Path(a)) for a in audios]
         return f"{MODEL}/{MODES['reference']}", body
     return f"{MODEL}/{MODES['text']}", body
 
@@ -269,7 +281,8 @@ def run_storyboard(args):
     seconds = sum(secs for _, _, secs in jobs)
     usd = seconds * usd_per_second()
     for s, clip, secs in jobs:
-        mode = "Bild→Video" if s.get("first_frame") else "Referenz" if s.get("reference_images") else "Text→Video"
+        mode = ("Bild→Video" if s.get("first_frame") else
+                "Referenz" if s.get("reference_images") or s.get("reference_audio") else "Text→Video")
         print(f"  {s['id']}  {secs:>2} s  {mode:<10} → {clip}")
     if args.dry_run:
         print(f"{len(jobs)} Clips, {seconds} s, {usd:.2f} $ zum offiziellen Preis.")
@@ -280,8 +293,11 @@ def run_storyboard(args):
     for s, clip, secs in jobs:
         try:
             image = video / s["first_frame"] if s.get("first_frame") else None
-            refs = [video / r if (video / r).exists() else ROOT / r for r in s.get("reference_images", [])]
-            endpoint, body = build_request(s["prompt"], secs, args.aspect, image, refs or None)
+            def where(r):
+                return video / r if (video / r).exists() else ROOT / r
+            refs = [where(r) for r in s.get("reference_images", [])]
+            auds = [where(a) for a in s.get("reference_audio", [])]
+            endpoint, body = build_request(s["prompt"], secs, args.aspect, image, refs or None, auds or None)
             url, rid = generate(key, endpoint, body)
             download(url, video / clip)
             log_cost(video / "costs.csv", f"{s['id']} {endpoint} {secs}s ({rid})", secs * usd_per_second())
@@ -302,7 +318,7 @@ def run_single(args):
         raise SystemExit(f"--seconds muss zwischen {MIN_S} und {MAX_S} liegen.")
     out = pathlib.Path(args.out)
     out = out if out.is_absolute() else (ROOT / out)
-    endpoint, body = build_request(args.prompt, secs, args.aspect, args.image, args.reference)
+    endpoint, body = build_request(args.prompt, secs, args.aspect, args.image, args.reference, args.audio)
     usd = secs * usd_per_second()
     print(f"{endpoint}: {secs} s, {args.aspect}, 720p → {out}")
     if args.dry_run:
@@ -328,6 +344,7 @@ def main(argv=None):
     ap.add_argument("--seconds", type=int, default=5, help="Einzelclip: Länge 4 bis 30 s (Standard 5)")
     ap.add_argument("--image", help="Einzelclip: Bild als erstes Einzelbild")
     ap.add_argument("--reference", nargs="+", help="Einzelclip: Referenzbilder (@Image1 …)")
+    ap.add_argument("--audio", nargs="+", help="Einzelclip: Stimmproben als Audio-Referenz (@Audio1 …), bis 5")
     ap.add_argument("--out", default="tests/muse_test.mp4", help="Einzelclip: Zieldatei")
     ap.add_argument("--costs", help="Einzelclip: costs.csv für den Eintrag (Standard docs/costs-tests.csv)")
     ap.add_argument("--aspect", default="16:9", choices=ASPECTS)
