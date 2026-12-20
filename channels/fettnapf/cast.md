@@ -18,7 +18,7 @@ Erzeugt mit `scripts/fettnapf_cast.py` (Muse Image 2, 0,01 $ pro Bild). Prompts 
 | Figur | Rolle | Markenzeichen | Charakter |
 | --- | --- | --- | --- |
 | **Tim Okafor**, 29 | Ich-Erzähler, der Fettnapf-Magnet | platinblonder Buzzcut, Zahnlücke, petrolfarbene Windjacke über weißem Shirt, silberner Ohrring | redet mit den Händen, überschätzt sich, sympathisch peinlich |
-| **Dr. Helga Berger**, 56 | Chefin, Lehrerin, Respektsperson | asymmetrischer Silber-Bob, knallrote Katzenaugen-Lesebrille an Perlenkette, schwarzer Rollkragen, Alpaka-Brosche | trocken, eine hochgezogene Augenbraue, gewinnt am Ende immer |
+| **Dr. Helga Berger**, 56 | Chefin, Lehrerin, Respektsperson | glatter kinnlanger Silber-Bob, knallrote Katzenaugen-Lesebrille an Perlenkette, schwarzer Rollkragen, Alpaka-Brosche | trocken, eine hochgezogene Augenbraue, gewinnt am Ende immer |
 
 ## Später (Entwürfe, noch nicht erzeugt)
 
