@@ -2,7 +2,7 @@
 
 channel:
   language: de
-  name: null              # Vorschläge in bible.md, Handles noch nicht geprüft
+  name: Fettnapf          # entschieden 20.12.2026, Handle @fettnapf
   format: shorts_9x16     # nur Shorts, kein Long-Form
   short_seconds: [30, 45]
   clips_per_short: [3, 4]

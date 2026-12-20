@@ -1,6 +1,6 @@
 # YouTube-Kanal für Fettnapf anlegen
 
-Stand 20.12.2026. Name noch nicht endgültig: Empfehlung **Fettnapf**. Das Handle **@fettnapf** war am 20.12.2026 auf YouTube frei (Profilseite liefert 404). Freie Handles auf TikTok und Instagram sind damit noch nicht geprüft.
+Stand 20.12.2026. Name entschieden: **Fettnapf**. Das Handle **@fettnapf** war am 20.12.2026 auf YouTube frei (Profilseite liefert 404). Freie Handles auf TikTok und Instagram sind damit noch nicht geprüft.
 
 ## Anlegen (macht der Mensch, mit dem eigenen Google-Konto)
 
