@@ -20,6 +20,20 @@ Erzeugt mit `scripts/fettnapf_cast.py` (Muse Image 2, 0,01 $ pro Bild). Prompts 
 | **Tim Okafor**, 29 | Ich-Erzähler, der Fettnapf-Magnet | platinblonder Buzzcut, Zahnlücke, petrolfarbene Windjacke über weißem Shirt, silberner Ohrring | redet mit den Händen, überschätzt sich, sympathisch peinlich |
 | **Dr. Helga Berger**, 56 | Chefin, Lehrerin, Respektsperson | glatter kinnlanger Silber-Bob, knallrote Katzenaugen-Lesebrille an Perlenkette, schwarzer Rollkragen, Alpaka-Brosche | trocken, eine hochgezogene Augenbraue, gewinnt am Ende immer |
 
+## Sprache und Marotten
+
+Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag und zwei, drei feste Marotten. Im Clip-Prompt steht bei jeder Dialogzeile, wie die Figur spricht (`speaks with a light Berlin accent` usw.). Dialekte sind Charme, nie die Pointe: Wir lachen über das, was eine Figur tut, nicht darüber, woher sie kommt.
+
+| Figur | Stimme und Einschlag | Marotten | Typische Sätze |
+| --- | --- | --- | --- |
+| **Tim Okafor** | schnell, laut, leichter Berliner Einschlag („wa?", „det") | beginnt jede schlechte Idee mit „Ganz ehrlich?"; streut Jugendwörter ein, die nicht mehr ganz frisch sind („safe", „lost"); lacht über seine eigenen Witze, bevor er sie fertig erzählt hat | „Ganz ehrlich? Det wird safe gut." · „Wa? Hab ich laut gesagt?" |
+| **Dr. Helga Berger** | ruhig, präzise, sehr deutliches Hochdeutsch mit schwäbischem Rest („gell?") | sagt tonlos „Interessant." kurz bevor sie zuschlägt; spricht alle mit Herr oder Frau und vollem Nachnamen an; korrigiert nebenbei Grammatik | „Interessant." · „Herr Okafor. Setzen Sie sich, gell." · „Wegen dem? Wegen des, Herr Okafor." |
+| Lena Brandt (später) | spricht zu schnell, wenn sie nervös ist, hanseatisch-neutral | „Okay. Okay, okay, okay." vor jeder Panik; entschuldigt sich bei Gegenständen | „Okay, okay, okay … Tschuldigung, Tür." |
+| Tante Gabi (später) | laut, rheinisch-kölscher Singsang | nennt alle „Schätzelein"; erzählt ungefragt von „früher"; lacht zu laut | „Schätzelein, dat war früher alles anders!" |
+| Jonas (später) | einsilbig, norddeutsch | antwortet mit „Krass." oder „Digga."; kaut beim Reden | „Krass." · „Digga. Nein." |
+| Mo Haddad (später) | weich, Wiener Schmäh | „Servus" und „ur" („ur nett"); macht Komplimente zur falschen Zeit | „Servus! Das ist ur lieb von dir." |
+| Sophie (später) | bayerischer Einschlag | „Vertrau mir." vor jedem schlechten Rat; „mei" | „Mei, vertrau mir. Das wird super." |
+
 ## Später (Entwürfe, noch nicht erzeugt)
 
 | Figur | Rolle | Markenzeichen |
