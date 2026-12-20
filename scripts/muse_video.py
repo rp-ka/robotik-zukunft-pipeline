@@ -319,6 +319,9 @@ def run_single(args):
 
 
 def main(argv=None):
+    for stream in (sys.stdout, sys.stderr):  # Windows-Konsole (cp1252) kann „→“ nicht ausgeben
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="Realistische Clips mit Muse Video 2 über fal.ai")
     ap.add_argument("video", nargs="?", help="Videoordner mit storyboard.json")
     ap.add_argument("--prompt", help="Einzelclip: englischer Prompt")
