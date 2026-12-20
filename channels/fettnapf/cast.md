@@ -22,7 +22,7 @@ Erzeugt mit `scripts/fettnapf_cast.py` (Muse Image 2, 0,01 $ pro Bild). Prompts 
 
 ## Sprache und Marotten
 
-Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag und zwei, drei feste Marotten. Im Clip-Prompt steht bei jeder Dialogzeile, wie die Figur spricht (`speaks with a light Berlin accent` usw.). Dialekte sind Charme, nie die Pointe: Wir lachen über das, was eine Figur tut, nicht darüber, woher sie kommt.
+Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag und zwei, drei feste Marotten. Im Clip-Prompt steht bei jeder Dialogzeile, wie die Figur spricht (`speaks with a clearly audible Berlin dialect` usw., nie „light" oder „slight"). Dialekte sind Charme, nie die Pointe: Wir lachen über das, was eine Figur tut, nicht darüber, woher sie kommt.
 
 | Figur | Stimme und Einschlag | Marotten | Typische Sätze |
 | --- | --- | --- | --- |
