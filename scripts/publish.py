@@ -31,6 +31,11 @@ Aufrufe:
   python scripts/publish.py videos/001-roboterhaende --dry-run
   python scripts/publish.py videos/001-roboterhaende
   python scripts/publish.py videos/001-roboterhaende --test   # privat, ohne Planung, Status bleibt
+
+Kanal 2 (Fettnapf): Videopfad unter channels/fettnapf/videos/ genügt, sonst --channel fettnapf.
+Eigenes Token secrets/youtube_token_fettnapf.json, channel_id aus channels/fettnapf/pipeline.yaml,
+Hinweistext aus channels/fettnapf/bible.md, Kategorie Comedy. Erstes Mal:
+  python scripts/publish.py channels/fettnapf/videos/F001-zug-telefonat --auth-only
 """
 import argparse
 import datetime
@@ -46,7 +51,28 @@ SCOPES = [
     "https://www.googleapis.com/auth/youtube.force-ssl",
 ]
 CATEGORY_SCIENCE_TECH = "28"
+CATEGORY_COMEDY = "23"
 AI_NOTE_START = "Dieses Video wurde mit KI-Unterstützung produziert"
+FETTNAPF_NOTE_START = "mit KI erstellt"  # steht in beiden Hinweistexten der Fettnapf-Bibel
+
+# Kanal 2 (Fettnapf): eigene Konfiguration, eigenes Token, eigener Hinweistext.
+# Erkannt am Videopfad unter channels/fettnapf/ oder über --channel fettnapf.
+CHANNEL = "maschinenmorgen"
+
+
+def is_fettnapf():
+    return CHANNEL == "fettnapf"
+
+
+def config_path():
+    if is_fettnapf():
+        return ROOT / "channels" / "fettnapf" / "pipeline.yaml"
+    return ROOT / "config" / "pipeline.yaml"
+
+
+def token_path():
+    name = "youtube_token_fettnapf.json" if is_fettnapf() else "youtube_token.json"
+    return ROOT / "secrets" / name
 
 
 def load_env():
@@ -64,14 +90,21 @@ def load_env():
 
 
 def config_value(key):
-    """Liest einen einfachen Wert aus config/pipeline.yaml (ohne PyYAML)."""
-    text = (ROOT / "config" / "pipeline.yaml").read_text(encoding="utf-8")
+    """Liest einen einfachen Wert aus der pipeline.yaml des Kanals (ohne PyYAML)."""
+    text = config_path().read_text(encoding="utf-8")
     m = re.search(rf"^\s*{key}:\s*\"?([^\"#\n]+?)\"?\s*(#.*)?$", text, re.M)
-    return m.group(1).strip() if m else None
+    value = m.group(1).strip() if m else None
+    return None if value in (None, "", "null", "~") else value
 
 
 def ai_note():
-    """Hinweistext aus channel/bible.md (Zitatblock nach „Hinweis in jeder Videobeschreibung“)."""
+    """Hinweistext aus der Kanal-Bibel (Zitatblock unter der jeweiligen Überschrift)."""
+    if is_fettnapf():
+        bible = (ROOT / "channels" / "fettnapf" / "bible.md").read_text(encoding="utf-8")
+        m = re.search(r"Standardtext für jede Beschreibung.*?\n\s*\n>\s*(.+)", bible)
+        if not m:
+            raise SystemExit("Hinweistext in channels/fettnapf/bible.md nicht gefunden.")
+        return m.group(1).strip()
     bible = (ROOT / "channel" / "bible.md").read_text(encoding="utf-8")
     m = re.search(r"Hinweis in jeder Videobeschreibung.*?\n\s*\n>\s*(.+)", bible)
     return m.group(1).strip() if m else AI_NOTE_START + "."
@@ -115,7 +148,7 @@ def build_body(video, meta, test):
         block = chapter_block(video)
         if block:
             desc = f"{desc}\n\n{block}".strip()
-    if AI_NOTE_START not in desc:
+    if (FETTNAPF_NOTE_START if is_fettnapf() else AI_NOTE_START) not in desc:
         desc = f"{desc}\n\n{ai_note()}".strip()
     if "Quellen:" not in desc:
         block = sources_block(video)
@@ -147,7 +180,7 @@ def build_body(video, meta, test):
             "title": meta["title"],
             "description": desc,
             "tags": meta.get("tags", []),
-            "categoryId": meta.get("category_id", CATEGORY_SCIENCE_TECH),
+            "categoryId": meta.get("category_id", CATEGORY_COMEDY if is_fettnapf() else CATEGORY_SCIENCE_TECH),
             "defaultLanguage": "de",
             "defaultAudioLanguage": "de",
         },
@@ -165,7 +198,7 @@ def youtube_client():
         raise SystemExit("Bitte zuerst installieren: pip install -r requirements.txt") from None
 
     secrets = pathlib.Path(os.environ.get("YOUTUBE_CLIENT_SECRETS", ROOT / "secrets" / "client_secret.json"))
-    token = ROOT / "secrets" / "youtube_token.json"
+    token = token_path()
     creds = Credentials.from_authorized_user_file(str(token), SCOPES) if token.exists() else None
     if creds and creds.expired and creds.refresh_token:
         creds.refresh(Request())
@@ -181,12 +214,18 @@ def youtube_client():
 
 def check_channel(yt):
     expected = config_value("channel_id")
+    if is_fettnapf() and not expected:
+        # Ohne feste ID könnte ein Upload im falschen Kanal landen: Kanal-ID nur anzeigen, nichts hochladen.
+        mine = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
+        found = f"{mine[0]['snippet']['title']} ({mine[0]['id']})" if mine else "kein Kanal"
+        raise SystemExit(f"channel_id fehlt in channels/fettnapf/pipeline.yaml. Angemeldet: {found}. "
+                         "ID prüfen und eintragen, dann erneut starten.")
     mine = yt.channels().list(part="id,snippet", mine=True).execute().get("items", [])
     if not mine:
         raise SystemExit("Das angemeldete Konto hat keinen YouTube-Kanal.")
     if expected and mine[0]["id"] != expected:
         raise SystemExit(f"Falscher Kanal angemeldet: {mine[0]['snippet']['title']} ({mine[0]['id']}), "
-                         f"erwartet {expected}. secrets/youtube_token.json löschen und neu anmelden.")
+                         f"erwartet {expected}. {token_path().relative_to(ROOT)} löschen und neu anmelden.")
     print(f"Angemeldet als Kanal {mine[0]['snippet']['title']} ({mine[0]['id']})")
 
 
@@ -213,9 +252,14 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="nur Metadaten prüfen und anzeigen")
     ap.add_argument("--test", action="store_true", help="privat ohne Planung, Status bleibt unverändert")
     ap.add_argument("--auth-only", action="store_true", help="nur anmelden und den Kanal prüfen")
+    ap.add_argument("--channel", choices=["maschinenmorgen", "fettnapf"],
+                    help="Kanal; Standard: aus dem Videopfad erkannt (channels/fettnapf/ = fettnapf)")
     ap.add_argument("--schedule", metavar="ISO",
                     help="Termin eines schon hochgeladenen Videos setzen, z. B. 2026-12-22T17:00:00+01:00")
     args = ap.parse_args()
+    global CHANNEL
+    CHANNEL = args.channel or ("fettnapf" if "channels/fettnapf/" in pathlib.Path(args.video).as_posix() + "/"
+                               or "channels\\fettnapf\\" in args.video else "maschinenmorgen")
     if args.auth_only:
         load_env()
         check_channel(youtube_client())

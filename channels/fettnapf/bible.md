@@ -74,6 +74,10 @@ Reddit und andere Communitys liefern Ideen, nie Text. Hintergrund: Die Verfasser
 
 > Nach Motiven aus Online-Communitys frei nacherzählt. Personen, Orte und Details sind verändert oder erfunden. Video, Stimmen und Figuren mit KI erstellt.
 
+Ist die Geschichte ganz erfunden (`idea.md`: „Frei erfunden“), steht stattdessen dieser Text in der Beschreibung von `metadata.json`:
+
+> Frei erfundene Geschichte. Video, Stimmen und Figuren mit KI erstellt.
+
 ## Kanalname: Vorschläge
 
 Verfügbarkeit (Handles auf TikTok, YouTube, Instagram, Marke) ist noch **nicht** geprüft.
