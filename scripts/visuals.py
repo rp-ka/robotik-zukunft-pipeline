@@ -5,6 +5,7 @@ in 1920×1080:
 
   scene         Higgsfield Soul 2, nur Text-Prompt
   mascot_scene  Qwen Image 3 Edit mit Funkes Referenzbildern (mascot_refs)
+  real_clip     kein Bild, sondern assets/NNN.mp4 über scripts/muse_video.py (Muse Video 2)
 
 Vor dem ersten Bild fragt das Skript den Preis bei Higgsfield ab (/estimate) und bricht ab,
 wenn die Summe über --budget liegt. Vorhandene Bilder werden übersprungen, ein Neustart
@@ -134,7 +135,8 @@ def main():
         raise SystemExit("Keine Higgsfield-Keys in .env (HF_API_KEY_ID und HF_API_KEY_SECRET).")
 
     data = json.loads((video / "storyboard.json").read_text(encoding="utf-8"))
-    shots = data["shots"]
+    clips = [s for s in data["shots"] if s.get("kind") == "real_clip"]
+    shots = [s for s in data["shots"] if s.get("kind") != "real_clip"]
     redo = ids(args.redo)
     only = ids(args.only) | redo if (args.only or redo) else None
     todo = [s for s in shots if (only is None or s["id"] in only)
@@ -186,6 +188,10 @@ def main():
     if small:
         print(f"Hochskaliert, im Video auf Schärfe prüfen: {', '.join(small)}")
     complete = all((video / s["image"]).exists() for s in shots)
+    no_clip = [s["id"] for s in clips if not (video / (s.get("clip") or f"assets/{s['id']}.mp4")).exists()]
+    if complete and no_clip:
+        print(f"Bilder da, es fehlen noch Clips: {', '.join(no_clip)} (python scripts/muse_video.py {args.video})")
+        complete = False
     if failed:
         print(f"Fehlgeschlagen: {', '.join(failed)}. Nochmal starten, vorhandene Bilder bleiben.")
     if complete and not failed:

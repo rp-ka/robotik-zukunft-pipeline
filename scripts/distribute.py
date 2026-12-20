@@ -126,6 +126,22 @@ def http_json(method, url, token, params=None):
         raise RuntimeError(f"HTTP {e.code}: {e.read().decode(errors='replace')[:500]}") from None
 
 
+def mark_real_clips(video, shorts):
+    """Shorts, die einen realistischen Clip (Muse Video 2) enthalten, immer als KI-Inhalt kennzeichnen."""
+    board = video / "storyboard.json"
+    if not board.exists():
+        return
+    real = [(s["start"], s["end"]) for s in json.loads(board.read_text(encoding="utf-8"))["shots"]
+            if s.get("kind") == "real_clip"]
+    for short in shorts:
+        a, b = short.get("start"), short.get("end")
+        if a is None or b is None:
+            continue
+        if any(a < e and s < b for s, e in real) and not short.get("contains_synthetic_media"):
+            short["contains_synthetic_media"] = True
+            print(f"{short['id']}: enthält einen realistischen Clip, wird als KI-Inhalt gekennzeichnet.")
+
+
 # ---------------------------------------------------------------- Plattformen
 
 def upload_youtube(video, short, media, caption):
@@ -134,7 +150,7 @@ def upload_youtube(video, short, media, caption):
 
     meta = {"title": short["title"][:100], "description": caption, "tags": short.get("hashtags", []),
             "publish_at": short.get("publish_at"),
-            "contains_synthetic_media": short.get("contains_synthetic_media", False)}
+            "contains_synthetic_media": short.get("contains_synthetic_media", False), "is_short": True}
     body = publish.build_body(video, meta, test=False)
     body["snippet"]["description"] = caption      # keine Kapitel/Quellenliste im Short
     yt = publish.youtube_client()
@@ -265,6 +281,7 @@ def main():
     if not shorts_file.exists():
         raise SystemExit(f"{shorts_file} fehlt.")
     shorts = json.loads(shorts_file.read_text(encoding="utf-8"))
+    mark_real_clips(video, shorts)
     status = (video / "status").read_text(encoding="utf-8").strip() if (video / "status").exists() else ""
     platforms = args.platform or list(PLATFORMS)
     uploading = not (args.dry_run or args.prepare_only)

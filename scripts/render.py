@@ -20,6 +20,10 @@ Aufruf:
   python scripts/render.py videos/002-roboter-jobs                       # 1080p, Status gerendert
   python scripts/render.py videos/002-roboter-jobs --still 12.5          # ein Einzelbild als PNG
 
+Einstellungen mit "kind": "real_clip" (Muse Video 2, scripts/muse_video.py) laufen als Videoclip
+aus "clip" (assets/NNN.mp4): auf die Bildgröße skaliert (720p → 1080p), ohne Ton, ohne Farbsperre
+und ohne Animationen; ist der Clip kürzer als die Einstellung, steht das letzte Bild.
+
 Je Einstellung optional in storyboard.json: "render": {"crop": [links, oben, rechts, unten]}
 (Anteile 0 bis 0.2), "color_lock": false, "animate": false (nur langsamer Zoom wie bei 001).
 """
@@ -358,8 +362,33 @@ def run(cmd):
         raise SystemExit("ffmpeg-Fehler:\n" + res.stderr[-2000:])
 
 
+def clip_path(video, shot):
+    path = video / (shot.get("clip") or f"assets/{shot['id']}.mp4")
+    if not path.exists():
+        raise SystemExit(f"Clip fehlt: {path} (python scripts/muse_video.py {video.name})")
+    return path
+
+
+def clip_filter(size):
+    w, h = size
+    return (f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},"
+            f"fps={FPS},setsar=1,tpad=stop_mode=clone:stop_duration=30")
+
+
+def render_clip(i, shot, frames, video, tmp, size, preview, offset):
+    """Realistischen Clip auf Bildgröße und Länge bringen, passend zu den anderen Teilen."""
+    out = tmp / f"seg_{i:03d}.mp4"
+    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{offset:.3f}", "-i", str(clip_path(video, shot)),
+         "-vf", clip_filter(size), "-frames:v", str(frames), "-an",
+         "-c:v", "libx264", "-preset", "ultrafast" if preview else "medium",
+         "-crf", "28" if preview else "19", "-pix_fmt", "yuv420p", str(out)])
+    return out
+
+
 def render_shot(i, shot, start, end, video, tmp, size, preview, chapter_start=False, offset=0.0):
     frames = max(1, round(end * FPS) - round(start * FPS))
+    if shot.get("kind") == "real_clip":
+        return render_clip(i, shot, frames, video, tmp, size, preview, offset)
     dur_full = shot["end"] - shot["start"]
     anim = ShotAnimator(i, shot, dur_full, video, size, chapter_start)
     out = tmp / f"seg_{i:03d}.mp4"
@@ -406,11 +435,16 @@ def still(video, data, at):
     ids = [x["id"] for x in data["shots"]]
     shot = next(x for x in data["shots"] if x["start"] <= at < x["end"])
     i = ids.index(shot["id"])
+    out = video / "render" / f"still_{at:.1f}.png"
+    out.parent.mkdir(exist_ok=True)
+    if shot.get("kind") == "real_clip":
+        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{at - shot['start']:.3f}", "-i", str(clip_path(video, shot)),
+             "-vf", clip_filter((1920, 1080)), "-frames:v", "1", str(out)])
+        print(f"Einzelbild: {out}")
+        return 0
     prev = data["shots"][i - 1] if i else None
     anim = ShotAnimator(i, shot, shot["end"] - shot["start"], video, (1920, 1080),
                         prev is None or prev.get("chapter") != shot.get("chapter"))
-    out = video / "render" / f"still_{at:.1f}.png"
-    out.parent.mkdir(exist_ok=True)
     Image.fromarray(anim.frame(at - shot["start"])).save(out)
     print(f"Einzelbild: {out}")
     return 0
@@ -446,6 +480,9 @@ def main():
     size = (960, 540) if args.preview else (1920, 1080)
     t_to = args.t_to if args.t_to is not None else data["duration"]
     shots = [s for s in data["shots"] if s["end"] > args.t_from and s["start"] < t_to]
+    for s in shots:
+        if s.get("kind") == "real_clip" and (s.get("texts") or s.get("numbers") or s.get("funke")):
+            print(f"Hinweis {s['id']}: Text, Zahl und Funke werden auf realistischen Clips nicht eingeblendet.")
     out_dir = video / "render"
     out_dir.mkdir(exist_ok=True)
     name = "preview.mp4" if args.preview else "video.mp4"
