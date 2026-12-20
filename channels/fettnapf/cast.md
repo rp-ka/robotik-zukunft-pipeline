@@ -34,6 +34,13 @@ Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag un
 | Mo Haddad (später) | weich, Wiener Schmäh | „Servus" und „ur" („ur nett"); macht Komplimente zur falschen Zeit | „Servus! Das ist ur lieb von dir." |
 | Sophie (später) | bayerischer Einschlag | „Vertrau mir." vor jedem schlechten Rat; „mei" | „Mei, vertrau mir. Das wird super." |
 
+**Dialekt hörbar machen (Erfahrung aus F001):** Der Hinweis „light Berlin accent" im Prompt reicht Muse nicht, in F001 war kein Dialekt zu hören. Deshalb werden Dialogzeilen lautsprachlich geschrieben, Muse spricht, was dasteht. Pro Satz ein bis zwei Dialektmerkmale, damit es verständlich bleibt:
+
+| Figur | Lautschrift-Regeln | Beispiel |
+| --- | --- | --- |
+| Tim (Berlinerisch) | „ick" statt „ich", „det/wat" statt „das/was", „jut" statt „gut", „wa?" am Satzende, „'ne/'n" | „Janz ehrlich? Die Agentur klingt wie 'ne Sekte, wa." |
+| Berger (Schwäbisch) | „isch" statt „ist", „des" statt „das", „net" statt „nicht", „-le" am Wortende, „gell?" | „Des isch interessant, gell." · „Setzet Se sich, Herr Okafor." |
+
 ## Später (Entwürfe, noch nicht erzeugt)
 
 | Figur | Rolle | Markenzeichen |
