@@ -27,19 +27,19 @@ Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag un
 | Figur | Stimme und Einschlag | Marotten | Typische Sätze |
 | --- | --- | --- | --- |
 | **Tim Okafor** | schnell, laut, leichter Berliner Einschlag („wa?", „det") | beginnt jede schlechte Idee mit „Ganz ehrlich?"; streut Jugendwörter ein, die nicht mehr ganz frisch sind („safe", „lost"); lacht über seine eigenen Witze, bevor er sie fertig erzählt hat | „Ganz ehrlich? Det wird safe gut." · „Wa? Hab ich laut gesagt?" |
-| **Dr. Helga Berger** | ruhig, präzise, sehr deutliches Hochdeutsch mit schwäbischem Rest („gell?") | sagt tonlos „Interessant." kurz bevor sie zuschlägt; spricht alle mit Herr oder Frau und vollem Nachnamen an; korrigiert nebenbei Grammatik | „Interessant." · „Herr Okafor. Setzen Sie sich, gell." · „Wegen dem? Wegen des, Herr Okafor." |
+| **Dr. Helga Berger** | ruhig, präzise, makelloses, fast überkorrektes Hochdeutsch, kein Dialekt (Schwäbisch kam in F001 nicht an); der Kontrast zu Tims Berlinerisch ist ihr Markenzeichen | sagt tonlos „Interessant." kurz bevor sie zuschlägt; spricht alle mit Herr oder Frau und vollem Nachnamen an; korrigiert nebenbei Grammatik | „Interessant." · „Herr Okafor. Setzen Sie sich." · „Wegen dem? Wegen des, Herr Okafor." |
 | Lena Brandt (später) | spricht zu schnell, wenn sie nervös ist, hanseatisch-neutral | „Okay. Okay, okay, okay." vor jeder Panik; entschuldigt sich bei Gegenständen | „Okay, okay, okay … Tschuldigung, Tür." |
 | Tante Gabi (später) | laut, rheinisch-kölscher Singsang | nennt alle „Schätzelein"; erzählt ungefragt von „früher"; lacht zu laut | „Schätzelein, dat war früher alles anders!" |
 | Jonas (später) | einsilbig, norddeutsch | antwortet mit „Krass." oder „Digga."; kaut beim Reden | „Krass." · „Digga. Nein." |
 | Mo Haddad (später) | weich, Wiener Schmäh | „Servus" und „ur" („ur nett"); macht Komplimente zur falschen Zeit | „Servus! Das ist ur lieb von dir." |
 | Sophie (später) | bayerischer Einschlag | „Vertrau mir." vor jedem schlechten Rat; „mei" | „Mei, vertrau mir. Das wird super." |
 
-**Dialekt hörbar machen (Erfahrung aus F001):** Der Hinweis „light Berlin accent" im Prompt reicht Muse nicht, in F001 war kein Dialekt zu hören. Deshalb werden Dialogzeilen lautsprachlich geschrieben, Muse spricht, was dasteht. Pro Satz ein bis zwei Dialektmerkmale, damit es verständlich bleibt:
+**Dialekt hörbar machen (Test F001, 20.12.2026):** Der Hinweis „light Berlin accent" im Prompt allein reicht Muse nicht. Mit Lautschrift im Text und „strong, clearly audible … dialect" im Prompt kommt Berlinerisch gut an, Schwäbisch gar nicht. Deshalb werden Dialogzeilen lautsprachlich geschrieben, und neue Figuren bekommen nur Dialekte, die vorher an einem Clip getestet sind. Pro Satz ein bis zwei Dialektmerkmale, damit es verständlich bleibt:
 
 | Figur | Lautschrift-Regeln | Beispiel |
 | --- | --- | --- |
 | Tim (Berlinerisch) | „ick" statt „ich", „det/wat" statt „das/was", „jut" statt „gut", „wa?" am Satzende, „'ne/'n" | „Janz ehrlich? Die Agentur klingt wie 'ne Sekte, wa." |
-| Berger (Schwäbisch) | „isch" statt „ist", „des" statt „das", „net" statt „nicht", „-le" am Wortende, „gell?" | „Des isch interessant, gell." · „Setzet Se sich, Herr Okafor." |
+| Berger | kein Dialekt: vollständige Sätze, Genitiv, keine Verkürzungen | „Das fällt Ihnen morgen gewiss ein." |
 
 ## Später (Entwürfe, noch nicht erzeugt)
 
