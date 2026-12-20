@@ -1,31 +1,35 @@
-# Figuren-Ensemble und Maskottchen (Entwurf)
+# Figuren-Ensemble (realistisch, für Muse Video 2)
 
-Stand: 19.12.2026. Noch nicht angelegt. Vorgehen wie bei Funke (`channel/mascot.md`): erst Entwürfe, dann Master pro Figur, dann Posen-Bibliothek. Keine Figur wird je nur aus Text erzeugt.
+Stand: 20.12.2026. Jede Figur hat ein **Markenzeichen**, das man in einer Sekunde wiedererkennt (Frisur, Farbe, Accessoire), und eine feste Rolle im Erzählen. Das Aussehen ist gesperrt: Es ändert sich nie zwischen Videos, auch wenn die Figur in einer Geschichte anders heißt oder einen anderen Job hat.
 
-## Figuren
+## Regeln für Konsistenz
 
-| Figur | Rolle in Geschichten | Merkmale (Entwurf) |
+1. **Referenzen statt Beschreibung:** Jede Figur hat `cast/<id>/master.png` (Ganzkörper, 9:16) und `cast/<id>/sheet.png` (drei Ansichten, vier Gesichtsausdrücke). Beide gehen als `@Image` in **jeden** Muse-Video-2-Clip, in dem die Figur vorkommt, auch wenn sie schon im vorigen Clip zu sehen war.
+2. **Gleiches Outfit immer:** Kostümwechsel nur als bewusste Pointe und dann als eigenes, freigegebenes Referenzbild.
+3. **Höchstens zwei Figuren pro Clip.** Mehr Figuren erhöhen die Gefahr, dass Gesichter verschwimmen.
+4. **Orte als Referenz:** Wiederkehrende Orte (Büro, Küche, Zugabteil, Wohnzimmer) bekommen ein Standbild unter `cast/orte/`, das ebenfalls als Referenz mitgeht.
+5. **Prüfen:** Driftet eine Figur (anderes Gesicht, andere Haarfarbe, Brille fehlt), wird der Clip neu erzeugt. Prüfliste: Markenzeichen sichtbar? Gesicht wie im Bogen? Outfit vollständig?
+6. **Keine echten Personen:** Die Figuren sind frei erfunden und dürfen keiner bekannten Person ähneln.
+
+Erzeugt mit `scripts/fettnapf_cast.py` (Muse Image 2, 0,01 $ pro Bild). Prompts in `cast/ensemble.json`.
+
+## Start-Duo (Video F001)
+
+| Figur | Rolle | Markenzeichen | Charakter |
+| --- | --- | --- | --- |
+| **Tim Okafor**, 29 | Ich-Erzähler, der Fettnapf-Magnet | platinblonder Buzzcut, Zahnlücke, petrolfarbene Windjacke über weißem Shirt, silberner Ohrring | redet mit den Händen, überschätzt sich, sympathisch peinlich |
+| **Dr. Helga Berger**, 56 | Chefin, Lehrerin, Respektsperson | asymmetrischer Silber-Bob, knallrote Katzenaugen-Lesebrille an Perlenkette, schwarzer Rollkragen, Alpaka-Brosche | trocken, eine hochgezogene Augenbraue, gewinnt am Ende immer |
+
+## Später (Entwürfe, noch nicht erzeugt)
+
+| Figur | Rolle | Markenzeichen |
 | --- | --- | --- |
-| Lena | Ich-Erzählerin | Mitte 20, dunkelbrauner Dutt, große runde Brille, Pfirsich-Pulli |
-| Tim | Ich-Erzähler | Ende 20, lockige rote Haare, Hoodie in Salbei |
-| Frau Berger | Chefin, Lehrerin, Respektsperson | 50, silberner Bob, Blazer in Taubenblau, hochgezogene Augenbraue |
-| Gabi | Tante, Schwiegermutter, Nachbarin | 60, kurze lila Dauerwelle, Strickjacke, große Ohrringe |
-| Jonas | Mitbewohner, Cousin, Kollege | Anfang 20, Mütze, immer ein Snack in der Hand |
-| Mo | Date, Schwarm, Fremder | Ende 20, gepflegter Bart, Hemd, sehr freundliches Lächeln |
-| Sophie | beste Freundin, Schwester | Mitte 20, blonder Pferdeschwanz, Jeansjacke |
+| Lena Brandt, 26 | Ich-Erzählerin | wilder Dutt mit Bleistift drin, runde Schildpattbrille, senfgelbe XXL-Strickjacke |
+| Tante Gabi, 63 | Tante, Schwiegermutter, Nachbarin | riesige lila Dauerwelle, Leoparden-Bluse, übergroße Ohrringe, immer ein Glas in der Hand |
+| Jonas, 22 | Mitbewohner, Cousin, Kollege | Vokuhila, Schnauzer, Beanie, isst immer gerade etwas |
+| Mo Haddad, 30 | Date, Schwarm, der Fremde | perfekt gestutzter Bart, cremefarbener Strickpulli, zu perfektes Lächeln |
+| Sophie, 27 | beste Freundin, Schwester, schlechte Ratgeberin | platinblonder Pixie, Jeansjacke voller Anstecker |
 
-Die Namen sind Rollen, keine echten Personen. In Skripten dürfen Figuren je nach Geschichte anders heißen; das Aussehen bleibt.
+## Running Gag: der rote Napf
 
-## Posen pro Figur (Mindestbestand)
-
-neutral, redet, lacht, erschrocken, peinlich berührt (rote Wangen, Hand vor Gesicht), ungläubig, zeigt, Handy in der Hand, hält Gegenstand. Je Pose Blick nach links und rechts (gespiegelt).
-
-## Maskottchen „Napf"
-
-Ein kleiner, runder Blechnapf in Fettnapf-Rot mit zwei großen Augen und Stummelbeinen. Hält sich beim Fettnapf die Augen zu, hüpft am Ende jedes Videos ins Bild, spricht nie.
-
-Posen: neutral, Augen zu, lacht, schockiert, winkt.
-
-## Kosten
-
-Einmalig etwa 3 bis 5 $ für Entwürfe und Posen (Qwen Image 3 Edit mit Referenzbild, 0,075 $ pro Bild, plus Freistellen). Danach keine Kosten pro Video.
+Statt eines Maskottchens steht in **jedem** Short irgendwo ein kleiner roter Emaille-Napf im Bild (auf dem Tisch, im Regal, am Boden). Er kommt als Referenzbild `cast/napf/napf.png` mit. Zuschauer suchen ihn („Wo ist der Napf?"), das bringt Kommentare und zweites Anschauen.

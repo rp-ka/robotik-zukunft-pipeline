@@ -1,47 +1,47 @@
-# Kanal 2 "Fettnapf" (Arbeitstitel). Preise Stand 19.12.2026.
+# Kanal 2 "Fettnapf" (Arbeitstitel). Preise Stand 20.12.2026.
 
 channel:
   language: de
   name: null              # Vorschläge in bible.md, Handles noch nicht geprüft
-  format: shorts_9x16     # 1080x1920
+  format: shorts_9x16     # nur Shorts, kein Long-Form
+  short_seconds: [30, 45]
+  clips_per_short: [3, 4]
+  clip_seconds: [8, 15]
   cadence:
-    # Start: Kanal 1 und Kanal 2 teilen sich ElevenLabs Starter (75.000 Zeichen/Monat).
-    shorts_with_voice_per_week: 3     # 2 "Fettnapf mit Twist", 1 "Wer ist hier das Problem?"
-    chat_shorts_per_week: 1           # "Chatverlauf", ohne Stimme
-    part2_shorts: true                # Auflösung zu "Wer ist hier das Problem?", 2 Tage später
-    ranking_longform_every_weeks: 2   # 16:9, aus vorhandenen Shorts zusammengeschnitten
-    target_shorts_per_month: 30       # Ziel nach Upgrade auf ElevenLabs Creator
-  short_seconds: [50, 75]
-  words_per_short: [140, 170]
+    shorts_per_month: 7          # Budgetentscheidung 20.12.2026: im 50-EUR-Rahmen bleiben
+    chat_shorts_per_month: 4     # "Chatverlauf", nur Render, kostet nichts
 
 budget:
-  # Gemeinsames Monatsbudget mit Kanal 1 bleibt 50 EUR (config/pipeline.yaml).
-  monthly_eur_share: 5    # Kanal 2 darf höchstens 5 EUR davon verbrauchen
-  tts_chars_per_month: 17000   # Anteil am Starter-Plan; Rest gehört Kanal 1
+  # Gemeinsames Monatsbudget mit Kanal 1: 50 EUR (config/pipeline.yaml).
+  monthly_eur_share: 35   # Kanal 2 darf höchstens 35 EUR davon verbrauchen
+  stop_eur_share: 32
   usd_per_eur: 1.08
   vat: 0.19
+  retry_factor: 1.3       # Annahme: 30 % der Clips werden neu erzeugt
 
 models:
   llm: claude-code-pro
+  video:
+    provider: fal.ai
+    model: meta/muse-video-2/reference-to-video
+    price_usd_per_second: 0.08    # bis 01.01.2027 laut fal.ai 50 % Rabatt
+    resolution: 720p              # wird auf 1080x1920 hochskaliert
+    aspect_ratio: "9:16"
+    max_reference_images: 20
+  character_images:
+    provider: fal.ai
+    model: meta/muse-image-2      # Bearbeitung: meta/muse-image-2/edit
+    price_usd_per_image: 0.01
+    refs: channels/fettnapf/cast/  # master.png + sheet.png pro Figur, immer mitschicken
   tts:
     provider: elevenlabs
-    plan: starter               # geteilt mit Kanal 1
+    plan: starter                 # geteilt mit Kanal 1, nur falls Muse-Dialog auf Deutsch nicht trägt
     model: eleven_multilingual_v2
-    voices:                     # Auswahl aus je 3 Hörproben steht noch aus
-      female: null
-      male: null
-    style: lebendig, erzählend, Comedy-Timing, Pausen vor dem Twist
-  images:
-    provider: higgsfield
-    background: higgsfield-ai/soul/v2/standard   # 0,004 $/Bild, Hochformat 9:16
-    backgrounds_per_short: 6
-    max_retries_per_image: 2
-    characters: cast/            # freigestellte Posen, im Render eingesetzt, nie pro Video neu erzeugt
-  render: ffmpeg
+  render: ffmpeg                  # Clips aneinander, Untertitel, Hook-Text
 
 upload:
   platforms: [youtube_shorts, tiktok, instagram_reels]
   privacy_on_upload: private
   publish_hour_local: 18
   timezone: Europe/Berlin
-  contains_synthetic_media: true   # KI-Stimme; Geschichten sind nacherzählt und verändert
+  contains_synthetic_media: true  # realistische KI-Personen: immer kennzeichnen

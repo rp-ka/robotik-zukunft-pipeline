@@ -27,13 +27,12 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 | Fettnapf mit Twist | 50–75 Sek. | Peinliche Situation, drei Eskalationsstufen, Mitmach-Moment, Twist, Nachklapp |
 | Wer ist hier das Problem? | 60–90 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung als „Teil 2" zwei Tage später |
 | Chatverlauf | 30–50 Sek. | Nur animierte Textnachrichten, keine Stimme, Twist in der letzten Nachricht |
-| Fremdschäm-Ranking | 8–12 Min., 16:9 | Beste Geschichten der letzten Wochen als Ranking, neu geschnitten |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.
 
 ## Aufbau eines Shorts
 
-Pflicht in dieser Reihenfolge, Wortlaut immer neu. Ziel 140 bis 170 Wörter für 55 bis 65 Sekunden (lebhaftes Erzähltempo, ca. 2,6 Wörter pro Sekunde).
+Pflicht in dieser Reihenfolge, Wortlaut immer neu. Ziel 30 bis 45 Sekunden, 80 bis 115 gesprochene Wörter (Muse-Kosten: 0,08 $ pro Sekunde). Gebaut aus 3 bis 4 Clips à 8 bis 15 Sekunden.
 
 1. **Hook (0–2 Sek.):** Der peinlichste Satz zuerst, als Ich-Aussage, mit konkreter Person, Zahl oder Ort. Gleichzeitig groß als Text im Bild.
 2. **Ausgangslage (2–10 Sek.):** Wer, wo, was will die Ich-Figur. Ein Detail, das später den Twist trägt (Setup).
@@ -69,11 +68,11 @@ Reddit und andere Communitys liefern Ideen, nie Text. Hintergrund: Die Verfasser
 
 ## Look in einem Absatz
 
-**Stil B „Comic Pop"**, gewählt am 19.12.2026: Pop-Art-Cartoon mit dicken schwarzen Konturen, Rasterpunkten im Hintergrund, kräftigen Grundfarben (Gelb, Himmelblau, Grün) und Comic-Schrift für Untertitel und Einblendungen. **Fettnapf-Rot** `#E8412C` bleibt die Signalfarbe für den peinlichen Moment (Wangen, Schreck-Zacken, Bildrand, Schlüsselwort) und kommt sonst nirgends vor, damit es in der bunten Fläche nicht untergeht. Ein schwarzer Comic-Rahmen umschließt jedes Bild. Wiederkehrende Figuren aus `cast.md`, Maskottchen **Napf**. Details: `prompts.md`, Referenz: `style-samples/B_comic_pop.png`.
+**Realistische Kurzfilme**, seit 20.12.2026 komplett mit Muse Video 2 erzeugt (Stil B „Comic Pop" ist damit abgelöst). Look einer modernen Sitcom: natürliches Licht, echte deutsche Alltagsorte, Handkamera-Gefühl. Immer dieselben Figuren aus `cast.md`, immer mit ihren Referenzbildern. Der rote Napf steht in jedem Short im Bild. Untertitel im Render, Schlüsselwort in **Fettnapf-Rot** `#E8412C`. Details: `prompts.md`.
 
 ## Standardtext für jede Beschreibung
 
-> Nach Motiven aus Online-Communitys frei nacherzählt. Personen, Orte und Details sind verändert oder erfunden. Stimme und Bilder mit KI erstellt.
+> Nach Motiven aus Online-Communitys frei nacherzählt. Personen, Orte und Details sind verändert oder erfunden. Video, Stimmen und Figuren mit KI erstellt.
 
 ## Kanalname: Vorschläge
 
