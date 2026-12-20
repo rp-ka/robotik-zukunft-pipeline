@@ -60,6 +60,9 @@ Gleicher Stil, gleiche Figur, gleiche Stimme: Ob ein Video läuft, entscheidet d
 
 - **Long-Form:** Der Hook stellt eine Frage oder ein Rätsel, das erst im letzten Drittel ganz aufgelöst wird. Die Kernantwort steht nicht vor 70 % der Länge. Zwischendurch gibt es Teilantworten, die neue Fragen aufmachen. Nach der Auflösung kommen höchstens 60 Sekunden bis zum Ende.
 - **Shorts:** Situation → Wendung → Aha. In Sekunde 1 eine Situation, die man sofort erkennt („Das kenn ich"), dann eine Wendung, mit der man nicht rechnet, und das Aha (die Erkenntnis, die Zahl, die Pointe) erst ganz am Schluss. Schwache Shorts verraten die Botschaft zu früh, danach passiert nichts mehr.
+- **Mehrere Quests:** Neben der großen Frage hat jedes Long-Form-Video 3 bis 5 Etappen mit eigener Frage und eigener Teilantwort, höchstens 90 Sekunden ohne Payoff (Quest-Karte im Skill `script`).
+- **Brücke statt Abschied:** Das Video endet mit einem Satz, der zu einem passenden eigenen Video führt. Kein „Tschüss, bis zum nächsten Mal“.
+- **Für Fremde erzählt:** Jedes Video funktioniert ohne Vorwissen über den Kanal. YouTube bewertet jedes Video einzeln, Abonnenten tragen es nicht. Details: `channel/growth.md`.
 - Gut laufende und schwach laufende Videos desselben Kanals werden verglichen (eigene und Referenzkanäle). Der Unterschied liegt meist im Aufbau, nicht im Look.
 
 ## Visueller Stil: „Tusche & Neon"

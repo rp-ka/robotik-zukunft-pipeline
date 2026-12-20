@@ -2,11 +2,13 @@
 
 Die ersten 15 Sekunden entscheiden. Jeder Hook verspricht etwas, das das Video wirklich einlöst.
 
+Der Hook ist das Tutorial des Videos (`channel/growth.md`, Regel 5): höchstens 20 Sekunden, keine Vorrede, keine Abo-Bitte. Spätestens sein letzter Satz sagt, was man am Ende weiß oder versteht, und greift das Versprechen aus der Verpackung im Brief auf.
+
 ## Varianzregeln
 
 - Nie denselben Hook-Typ in zwei aufeinanderfolgenden Videos.
 - Kein Einstiegssatz darf mit dem eines der letzten 10 Videos beginnen.
-- Hook-Typ und Ergebnis (Wiedergabedauer nach 30 Sekunden) nach jedem Video in der Tabelle unten nachtragen. Die Analytics-Stufe pflegt das später automatisch.
+- Hook-Typ und Ergebnis (Kennzahlen nach 7 Tagen, siehe `channel/growth.md`, Abschnitt „Messen“) nach jedem Video in der Tabelle unten nachtragen. Die Analytics-Stufe pflegt das später automatisch.
 
 ## Hook-Typen
 
@@ -25,7 +27,9 @@ Alle 10 Videos die 2 besten und die 2 schwächsten (Wiedergabedauer, Aufrufe in 
 
 ## Protokoll
 
-| Video | Hook-Typ | Struktur | Ø Wiedergabe nach 30 s |
-| --- | --- | --- | --- |
-| 001-roboterhaende | Paradox | Rätsel → Auflösung | offen |
-| 002-roboter-jobs | Mythos-Check | Mythos-Check | offen |
+Bewertung immer gegen den Median der letzten 10 Videos, nicht gegen das beste.
+
+| Video | Hook-Typ | Struktur | Aufrufe 7 Tage | CTR | Ø Dauer % | Anteil nach 30 s |
+| --- | --- | --- | --- | --- | --- | --- |
+| 001-roboterhaende | Paradox | Rätsel → Auflösung | offen | offen | offen | offen |
+| 002-roboter-jobs | Mythos-Check | Mythos-Check | offen | offen | offen | offen |
