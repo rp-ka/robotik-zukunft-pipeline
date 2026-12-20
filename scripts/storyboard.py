@@ -10,6 +10,8 @@ Regieanweisung auf die Zeitachse der Sprachspur:
   [TEXT: …]         Texteinblendung ab dem nächsten Wort
   [ZAHL: …]         große Zahl, die im Render hochzählt (ab dem nächsten Wort)
   [KAMERA: …]       Kamerabewegung der aktuellen Einstellung: rein, raus, links, rechts, Ruck, Wackeln
+  [REAL: …]         eigene Einstellung als realistischer Videoclip (Muse Video 2, scripts/muse_video.py),
+                    wird nicht geteilt; sparsam, 20 bis 30 s pro Video
   [PAUSE]           nur Sprachspur, hier ignoriert
 
 Einstellungen länger als --max-shot Sekunden werden geteilt (Satzanfang,
@@ -36,7 +38,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from voiceover import SPOKEN_END, clean_line  # gleiche Textbereinigung wie bei der Vertonung
 
-TAG = re.compile(r"\[(BILD|NEON|FUNKE-SZENE|FUNKE|TEXT|ZAHL|KAMERA|PAUSE)(?::\s*([^\]]*))?\]")
+TAG = re.compile(r"\[(BILD|NEON|FUNKE-SZENE|FUNKE|TEXT|ZAHL|KAMERA|REAL|PAUSE)(?::\s*([^\]]*))?\]")
 POSES = sorted(p.stem for p in (ROOT / "channel" / "mascot" / "poses").glob("*.png"))
 POSE_HINTS = {  # deutsches Stichwort im Skript → Datei in channel/mascot/poses/
     "wink": "waving", "zeigt nach links": "point_left", "zeigt nach rechts": "point_right",
@@ -46,6 +48,9 @@ POSE_HINTS = {  # deutsches Stichwort im Skript → Datei in channel/mascot/pose
 }
 SCENE_USD = 0.004    # Higgsfield Soul 2 (Schätzung, visuals.py fragt den echten Preis ab)
 MASCOT_USD = 0.075   # Qwen Image 3 Edit über Higgsfield, mit Referenzbildern
+CLIP_USD_PER_S = 0.08  # Muse Video 2 über fal.ai, offizieller Preis, Clips 4 bis 30 s
+CLIP_SECONDS = (4, 30)
+REAL_SECONDS_TARGET = 30  # höchstens so viele realistische Sekunden pro Langvideo
 
 
 CAMERA_HINTS = {"ruck": "punch", "wackel": "shake", "rein": "zoom_in", "raus": "zoom_out",
@@ -130,8 +135,8 @@ def build(events, words, duration, max_shot):
                 continue
         if kind == "chapter":
             chapter, chapter_open = ev[1], True
-        elif kind in ("BILD", "FUNKE-SZENE"):
-            new_shot("scene" if kind == "BILD" else "mascot_scene", ev[1])
+        elif kind in ("BILD", "FUNKE-SZENE", "REAL"):
+            new_shot({"BILD": "scene", "FUNKE-SZENE": "mascot_scene", "REAL": "real_clip"}[kind], ev[1])
             chapter_open = False
         elif kind == "NEON" and shots:
             shots[-1]["neon"] = ev[1]
@@ -197,7 +202,8 @@ def build(events, words, duration, max_shot):
     result = []
     for s in shots:
         pieces = [s]
-        while pieces[-1]["end"] - pieces[-1]["start"] > max_shot:
+        limit = CLIP_SECONDS[1] if s["kind"] == "real_clip" else max_shot
+        while pieces[-1]["end"] - pieces[-1]["start"] > limit:
             cur = pieces[-1]
             cut = cut_candidates(cur)
             if cut is None:
@@ -220,6 +226,9 @@ def build(events, words, duration, max_shot):
             "camera": s["camera"],
             "spoken": " ".join(w["word"] for w in words if s["start"] <= w["start"] < s["end"]),
         }
+        if s["kind"] == "real_clip":
+            entry["image"] = None
+            entry["clip"] = f"assets/{sid}.mp4"
         if s["parent"] is not None:
             entry["derived_from"] = ids.get(id(s["parent"]))
         out.append(entry)
@@ -287,18 +296,26 @@ def main():
     n_scene = sum(1 for s in shots if s["kind"] == "scene")
     n_mascot = sum(1 for s in shots if s["kind"] == "mascot_scene")
     open_prompts = sum(1 for s in shots if not s["description"])
+    real = [s for s in shots if s["kind"] == "real_clip"]
+    real_s = sum(min(CLIP_SECONDS[1], max(CLIP_SECONDS[0], round(s["end"] - s["start"] + 0.45))) for s in real)
     cost = n_scene * SCENE_USD + n_mascot * MASCOT_USD
+    clip_cost = real_s * CLIP_USD_PER_S
 
     target.write_text(json.dumps({
         "duration": ts["duration"], "voice": "voice.mp3", "max_shot": args.max_shot,
-        "estimated_image_cost_usd": round(cost, 3), "shots": shots}, ensure_ascii=False, indent=1),
+        "estimated_image_cost_usd": round(cost, 3),
+        "estimated_clip_cost_usd": round(clip_cost, 2), "shots": shots}, ensure_ascii=False, indent=1),
         encoding="utf-8")
     write_md(video / "storyboard.md", shots, ts["duration"])
     print(f"{len(shots)} Einstellungen, {min(lengths):.1f} bis {max(lengths):.1f} s, "
           f"{open_prompts} ohne Bildidee, Bildkosten ca. {cost:.2f} $")
+    if real:
+        print(f"{len(real)} realistische Clips, {real_s} s, Muse Video 2 ca. {clip_cost:.2f} $ (offizieller Preis)")
+        if real_s > REAL_SECONDS_TARGET:
+            print(f"Warnung: mehr als {REAL_SECONDS_TARGET} s realistisch, REAL-Stellen kürzen (Kosten).")
     for d in dropped:
         print(f"Ohne Sprechtext, entfernt (Bildidee ggf. in die nächste Einstellung): {d[:70]}")
-    too_long = [s["id"] for s in shots if s["end"] - s["start"] > args.max_shot]
+    too_long = [s["id"] for s in shots if s["end"] - s["start"] > args.max_shot and s["kind"] != "real_clip"]
     if too_long:
         print(f"Länger als {args.max_shot:.0f} s (nicht teilbar): {', '.join(too_long)}")
     no_pose = [s["id"] for s in shots if s["funke"] and not s["funke"]["pose"]]
@@ -310,6 +327,13 @@ def finish(video, status_file):
     data = json.loads((video / "storyboard.json").read_text(encoding="utf-8"))
     problems = []
     for s in data["shots"]:
+        if s["kind"] == "real_clip":
+            secs = s.get("clip_seconds") or (s["end"] - s["start"])
+            if not s.get("prompt"):
+                problems.append(f"{s['id']}: kein Prompt für den Clip")
+            if not CLIP_SECONDS[0] - 0.5 <= secs <= CLIP_SECONDS[1]:
+                problems.append(f"{s['id']}: Clip {secs:.1f} s, erlaubt {CLIP_SECONDS[0]} bis {CLIP_SECONDS[1]} s")
+            continue
         if not s.get("prompt"):
             problems.append(f"{s['id']}: kein Prompt")
         elif "no text" not in s["prompt"].lower():

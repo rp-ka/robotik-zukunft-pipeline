@@ -109,6 +109,15 @@ def sources_block(video):
     return "Quellen:\n" + "\n".join(lines) if lines else ""
 
 
+def has_real_clips(video):
+    """True, wenn das Storyboard realistische Clips (Muse Video 2) enthält."""
+    path = video / "storyboard.json"
+    if not path.exists():
+        return False
+    shots = json.loads(path.read_text(encoding="utf-8")).get("shots", [])
+    return any(s.get("kind") == "real_clip" for s in shots)
+
+
 def build_body(video, meta, test):
     desc = meta.get("description", "").strip()
     if "0:00" not in desc:
@@ -129,7 +138,9 @@ def build_body(video, meta, test):
     status = {
         "privacyStatus": "private",
         "selfDeclaredMadeForKids": bool(meta.get("made_for_kids", False)),
-        "containsSyntheticMedia": bool(meta.get("contains_synthetic_media", False)),
+        # Realistische Clips im Video: immer als KI-Inhalt kennzeichnen (CLAUDE.md, Regel 5)
+        "containsSyntheticMedia": bool(meta.get("contains_synthetic_media", False))
+        or (not meta.get("is_short") and has_real_clips(video)),  # Shorts prüft distribute.py je Clip
         "embeddable": True,
         "license": "youtube",
     }

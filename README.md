@@ -26,6 +26,7 @@ docs/style-samples/       Beispielbilder der Stiloptionen
 | Stimme + Zeitstempel | `voice` | Skript fertig (`scripts/voiceover.py`), braucht ElevenLabs Starter |
 | Storyboard | `storyboard` | fertig (`scripts/storyboard.py`) |
 | Bilder | `visuals` | Skript fertig (`scripts/visuals.py`, Higgsfield) |
+| Realistische Clips | `real-clips` | Skript fertig (`scripts/muse_video.py`, Muse Video 2 über fal.ai), braucht `FAL_KEY` |
 | Render | `render` | Skript fertig (`scripts/render.py`, ffmpeg) |
 | Thumbnail + Metadaten | `thumbnail` | Skript fertig (`scripts/thumbnail.py`) |
 | Upload | `publish` | Skript fertig (`scripts/publish.py`), braucht OAuth-Client |

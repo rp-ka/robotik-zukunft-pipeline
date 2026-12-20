@@ -21,9 +21,10 @@ Status `vertont`, `timestamps.json` vorhanden. Pflichtlektüre: `channel/prompts
    - Hat eine Einstellung `funke` mit `pose: null`, eine Pose aus `channel/mascot/poses/` wählen, die zur `action` passt. Im Prompt Platz freihalten: `empty paper area in the lower right third for a small character`.
    - Passt keine Pose, weil Funke mit etwas aus der Szene umgeht (Ei, Tasse, Roboterhand), die Einstellung auf `"kind": "mascot_scene"` setzen. Dann beschreibt der Prompt Funke mit dem Text aus `channel/prompts.md` (Maskottchen), und `visuals` erzeugt das Bild mit den Referenzbildern. Höchstens 4 Maskottchen-Szenen pro Video (Kosten und Wiedererkennung).
 4. Texteinblendungen (`texts`) nicht ins Bild schreiben, sie setzt der Render. Bei Einstellungen mit Text im Prompt Platz lassen (`empty paper on the left for text`).
-5. Abwechslung prüfen: Nicht zwei gleiche Bildausschnitte hintereinander, ungefähr jede dritte Einstellung eine Nahaufnahme.
-6. Prüfen und abschließen: `python scripts/storyboard.py videos/NNN-slug --finish`. Das prüft, dass jeder Prompt da ist und den Stil enthält, und setzt den Status `storyboard`.
-7. `storyboard.md` neu schreiben lassen ist nicht nötig, aber die Bildideen in einem Satz pro Kapitel im Chat zusammenfassen.
+5. Realistische Clips (`[REAL: …]` im Skript, `"kind": "real_clip"`): Prompt nach `.claude/skills/real-clips/SKILL.md` schreiben, kein Stil-Präfix. Zusammen höchstens 30 Sekunden pro Video, jeder Clip 4 bis 30 Sekunden. Statt eines Skript-Tags kann eine passende Einstellung auch hier auf `real_clip` gesetzt werden (dann `"image": null` und `"clip": "assets/NNN.mp4"`).
+6. Abwechslung prüfen: Nicht zwei gleiche Bildausschnitte hintereinander, ungefähr jede dritte Einstellung eine Nahaufnahme.
+7. Prüfen und abschließen: `python scripts/storyboard.py videos/NNN-slug --finish`. Das prüft, dass jeder Prompt da ist und den Stil enthält, und setzt den Status `storyboard`.
+8. `storyboard.md` neu schreiben lassen ist nicht nötig, aber die Bildideen in einem Satz pro Kapitel im Chat zusammenfassen.
 
 ## Regeln
 

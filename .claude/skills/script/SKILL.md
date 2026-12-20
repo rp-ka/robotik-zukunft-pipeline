@@ -19,6 +19,7 @@ Status `recherchiert`, `sources.md` vorhanden.
    - `[NEON: …]` was aufleuchtet
    - `[FUNKE: …]` Pose aus der Posen-Bibliothek in `channel/mascot.md` (z. B. `[FUNKE: zeigt nach rechts]`), wird im Render eingesetzt
    - `[FUNKE-SZENE: …]` nur wenn Funke mit der Szene interagiert; Bild entsteht mit Referenzbildern
+   - `[REAL: …]` realistischer Videoclip (Muse Video 2) für die eine Stelle, die echt wirken muss, z. B. ein Roboter in einer echten Küche. 1 bis 3 Stellen pro Video, zusammen 20 bis 30 Sekunden Sprechtext; am besten Stellen, die später als Short taugen. Keine echten Personen, Marken oder nachgestellten Ereignisse.
    - `[PAUSE]` kurze Sprechpause
    - `[TEXT: …]` Texteinblendung, höchstens 4 Wörter
    - `[ZAHL: …]` große Zahl, die hochzählt (z. B. `[ZAHL: 4,3 Millionen]`), für jede Kernzahl
