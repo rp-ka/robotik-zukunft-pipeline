@@ -1,0 +1,16 @@
+{
+  "version": "0.1",
+  "note": "Figuren für Muse Video 2. Prompts auf Englisch. Jede Figur: master.png (Ganzkörper, 9:16) und sheet.png (Ansichten + Gesichtsausdrücke). Beide gehen als Referenz in jeden Clip.",
+  "style": "Photorealistic character reference photo, cinematic but natural, soft even studio light, realistic skin texture and fabric detail, plain light warm-grey seamless background, full body visible from head to shoes, standing relaxed facing the camera, vertical 9:16 frame, no text, no logos, no watermark.",
+  "sheet_prompt": "Character reference sheet of the exact same person as in @Image1: identical face, hairstyle, glasses, jewellery, outfit, colours and body proportions. Plain light warm-grey background. Top half: three full-body views side by side (front, three-quarter, side profile). Bottom half: four head-and-shoulders close-ups in a 2x2 grid with these expressions: laughing, shocked, embarrassed with flushed cheeks, skeptical with one raised eyebrow. Photorealistic, consistent lighting, no text, no labels, no numbers.",
+  "characters": {
+    "tim": {
+      "name": "Tim Okafor",
+      "prompt": "A 29-year-old Black German man, tall and lanky, platinum-bleached very short buzzcut, a small gap between his front teeth visible in a cheeky confident grin, one small silver hoop earring in his left ear, oversized teal windbreaker jacket open over a plain white t-shirt, light-wash straight jeans, chunky white sneakers, talking with his hands."
+    },
+    "berger": {
+      "name": "Dr. Helga Berger",
+      "prompt": "A 56-year-old white German woman, sleek chin-length silver bob, bright red cat-eye reading glasses on a thin beaded chain, black fine-knit turtleneck, tailored charcoal trousers, black loafers, a tiny silver alpaca brooch on her collar, composed posture, one eyebrow slightly raised, stern but secretly amused expression."
+    }
+  }
+}
