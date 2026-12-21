@@ -1,0 +1,11 @@
+datum,posten,anzahl,kosten_usd_liste
+2026-12-21,muse-image-2 ort grossraumbuero (in cast/costs.csv),1,0.01
+2026-12-21,Schaetzung vorab 18 s = 1.44 (nicht addieren),0,0.00
+2026-12-21,muse-video,meta/muse-video-2/reference-to-video 10s (01a29a39-b99a-7471-8673-ea6344eb19f1),0.8000
+2026-12-21,muse-video,meta/muse-video-2/reference-to-video 8s (01a29a39-babe-77a2-b68c-a3ac91324545),0.6400
+2026-12-21,Schaetzung Nachdreh Clip A 8 s (vor Aufruf; nicht addieren),0,0.00
+2026-12-21,muse-video,meta/muse-video-2/reference-to-video 8s (01a29a3c-dc97-7753-8205-56f356af74e7),0.6400
+2026-12-21,muse-image-2 folie81 bild (2 Varianten),2,0.02
+2026-12-21,Schaetzung Clip B1 6 s + B2 4 s = 0.80 (vor Aufruf; nicht addieren),0,0.00
+2026-12-21,muse-video,meta/muse-video-2/reference-to-video 4s (01a29a48-9977-7d63-b509-3a93ec4d008b),0.3200
+2026-12-21,muse-video,meta/muse-video-2/reference-to-video 4s (01a29a49-d740-72c2-afd1-036e0337292d),0.3200
