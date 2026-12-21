@@ -29,7 +29,7 @@ Sprechweise (in jeden Prompt): Tim speaks with the voice from @Audio1, fast, wit
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, bright office daylight, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, cropped denim jacket covered in enamel pins over a snug white top). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top showing her shoulders and a hint of midriff, cropped denim jacket covered in enamel pins worn open). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
 Location: the small German office kitchenette from @Image5, coffee machine, mugs. The small red enamel bowl from @Image6 stands on the counter.
 Action: Sophie leans against the counter with a coffee mug and casually asks Tim. Tim, pouring coffee, freezes mid-pour, then tries to play it cool and fails, a huge grin spreading.
 Dialogue:
