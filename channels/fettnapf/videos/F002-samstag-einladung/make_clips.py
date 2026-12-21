@@ -16,7 +16,7 @@ voices += " @Audio1 is Tim's voice, @Audio2 is Sophie's voice, @Audio3 is Jonas'
 head = "Vertical 9:16 photorealistic sitcom scene, bright office daylight, handheld camera feel.\nTim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).\n"
 b1 = re.search(r"Clip 1b \(5 Sek\.\): (.*)", text).group(1).replace("@Image5", "@Image3")
 blocks["1b"] = head + b1.replace("Tim (strong", "Dialogue:\nTim (strong").replace("Close-up", "VOICES\nCamera: close-up")
-SECS = {"1b": 5, "2": 8, "3": 10, "4": 8, "4b": 3}
+SECS = {"1b": 5, "2": 8, "3": 10, "4": 8, "4b": 4}  # Muse-Minimum 4 s
 FIG = {c: [CAST / c / "master.png", CAST / c / "sheet.png"] for c in ("tim", "sophie", "jonas")}
 O = CAST / "orte"; NAPF = CAST / "napf" / "napf.png"
 AUDIO = [CAST / "tim/voice.wav", CAST / "sophie/voice_ref.mp3", CAST / "jonas/voice_ref.mp3"]
