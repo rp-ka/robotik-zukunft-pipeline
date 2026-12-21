@@ -19,6 +19,10 @@
     "jonas": {
       "name": "Jonas",
       "prompt": "A 22-year-old white German man, skinny, a brown mullet (short on top and sides, long in the back) under a dark green knitted beanie, a thin wispy moustache, an oversized grey hoodie with the hood down, baggy cargo trousers, worn black skate shoes, always chewing something, holding a half-eaten Christmas cookie."
+    },
+    "sophie": {
+      "name": "Sophie",
+      "prompt": "A 27-year-old white German woman, slim, a short platinum-blonde pixie cut, small nose ring, light freckles, a light-wash denim jacket covered in colourful enamel pins over a black t-shirt, high-waisted black jeans, white canvas sneakers, an overconfident 'trust me' smile."
     }
   }
 }
