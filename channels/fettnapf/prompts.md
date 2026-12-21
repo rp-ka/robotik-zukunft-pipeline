@@ -36,7 +36,10 @@ Sound: {Umgebungsgeräusch}. No music. No on-screen text, no subtitles, no logos
 
 ## Untertitel (Render)
 
-Wortgenau, 2 bis 4 Wörter gleichzeitig, fette Schrift, weiß mit dunkler Kontur, oberes Drittel. Sicherer Bereich: 120 px links und rechts, 300 px unten frei. Ein Schlüsselwort pro Satz in Fettnapf-Rot `#E8412C`.
+Wortgenau, 2 bis 4 Wörter gleichzeitig, fette Schrift, weiß mit dunkler Kontur, **unteres Drittel** (62 bis 80 % der Bildhöhe), damit keine Gesichter verdeckt werden. Unter 82 % bleibt frei für Titel und Buttons der Shorts-App, links und rechts je 120 px. Ein Schlüsselwort pro Satz in Fettnapf-Rot `#E8412C`. Untertitel in normal lesbarem Deutsch, nie in Lautschrift.
+
+- **Hook als Titelkarte vor dem Video:** 1,5 bis 2 s, Hook-Text auf dem weichgezeichneten, abgedunkelten ersten Bild von Clip 1. Danach startet der erste Clip ohne Hook-Overlay. (RP, 21.12.2026)
+- **Namensschilder:** Beim ersten Auftritt jeder Figur ca. 2 s ein kleines Schild mit Name und Rolle („Tante Gabi“, „Cousin Jonas“), seitlich neben der Figur, nie auf dem Gesicht, nicht im Untertitelbereich. (RP, 21.12.2026)
 
 ## Kosten pro Short
 

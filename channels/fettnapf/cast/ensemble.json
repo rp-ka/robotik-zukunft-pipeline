@@ -11,6 +11,18 @@
     "berger": {
       "name": "Dr. Helga Berger",
       "prompt": "A 56-year-old white German woman, sleek chin-length silver bob, bright red cat-eye reading glasses on a thin beaded chain, black fine-knit turtleneck, tailored charcoal trousers, black loafers, a tiny silver alpaca brooch on her collar, composed posture, one eyebrow slightly raised, stern but secretly amused expression."
+    },
+    "gabi": {
+      "name": "Tante Gabi",
+      "prompt": "A 63-year-old white German woman, short and curvy, a huge voluminous purple perm, bright coral lipstick, oversized gold hoop earrings, a loose leopard-print blouse over black slacks, gold bangles on both wrists, holding a glass of mulled wine, a loud warm laugh about to burst out."
+    },
+    "jonas": {
+      "name": "Jonas",
+      "prompt": "A 22-year-old white German man, skinny, a brown mullet (short on top and sides, long in the back) under a dark green knitted beanie, a thin wispy moustache, an oversized grey hoodie with the hood down, baggy cargo trousers, worn black skate shoes, always chewing something, holding a half-eaten Christmas cookie."
+    },
+    "sophie": {
+      "name": "Sophie",
+      "prompt": "A strikingly attractive 27-year-old white German woman, curvy hourglass figure with a full bust, long glossy honey-blonde hair in soft waves past her shoulders, bright blue eyes, flawless natural makeup with glossy pink lips, a fitted off-the-shoulder cream knit top showing her shoulders and collarbones and a hint of midriff, a cropped light-wash denim jacket covered in colourful enamel pins worn open and slipping off one shoulder, high-waisted black jeans, white sneakers, confident magnetic smile, glamorous but approachable, stylish everyday outfit, non-explicit."
     }
   }
 }
