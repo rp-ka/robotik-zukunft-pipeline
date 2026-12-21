@@ -13,8 +13,8 @@ Stand 21.12.2026. Ersetzt die Erzähl-Fassung in `script.md` für die Produktion
 
 | Clip | Figur | Gesprochen (Lautschrift im Prompt) | Untertitel |
 | --- | --- | --- | --- |
-| 1 | Sophie | Du, hast du Samstag Zeit? I bräucht di. Zieh wos Bequems o. | Du, hast du Samstag Zeit? Ich bräuchte dich. Zieh was Bequemes an. |
-| 1 | Tim | Janz ehrlich? … Safe. | Ganz ehrlich? … Safe. |
+| 1a | Sophie | Du, hast du Samstag Zeit? I bräucht di. Zieh wos Bequems an. | Du, hast du Samstag Zeit? Ich bräuchte dich. Zieh was Bequemes an. |
+| 1b | Tim | Janz ehrlich? … Safe. | Ganz ehrlich? … Safe. |
 | 2 | Tim | (vor dem Spiegel, Hemd, Tulpen) Bequem heißt: Sie will's entspannt. Hemd jeht imma, wa? | Bequem heißt: Sie will's entspannt. Hemd geht immer, wa? |
 | 3 | Sophie | (Jogginghose, Kartons hinter ihr) … Mei. San die Bleame für d' Umzugskistn? | … Mei. Sind die Blumen für die Umzugskisten? |
 | 3 | Jonas | (trägt Sofakissen, sagt nur das und schlägt dann beide Hände vors Gesicht) … Digga. Im Hemd. | … Digga. Im Hemd. |
@@ -25,7 +25,13 @@ Stand 21.12.2026. Ersetzt die Erzähl-Fassung in `script.md` für die Produktion
 
 Sprechweise (in jeden Prompt): Tim speaks with the voice from @Audio1, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, cheerful and quick, with a clearly audible Bavarian German accent. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out and mumbling, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
 
-## Clip 1 (10 Sek.): Büro-Kaffeeküche, Freitag
+## Clip 1 (5 + 5 Sek.): Büro-Kaffeeküche, Freitag
+
+**Änderung RP 21.12.2026:** Das „o“ am Satzende klang schlecht. Clip 1a ist der vorhandene 5-s-Sophie-Testclip; im Ton wird nur das letzte Wort durch „an“ ersetzt (ElevenLabs-Splice mit Sophies Stimme, Lautheit angeglichen, wie bei Bergers „Buchstaben“ in F001). Clip 1b ist neu: 5 s Tim allein mit seiner Reaktion. Der Prompt unten bleibt als Referenz für einen Neudreh, falls der Splice nicht sauber klingt.
+
+Clip 1b (5 Sek.): Tim at the coffee machine in the same kitchenette from @Image5, freezes mid-pour, then tries to play it cool and fails, a huge grin spreading. Tim (strong Berlin dialect, trying to sound cool): "Janz ehrlich? ... Safe." Close-up push-in on his grin. Office kitchen hum. No music, no on-screen text.
+
+Referenz (alter 10-s-Zweier):
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, bright office daylight, handheld camera feel.
@@ -33,7 +39,7 @@ Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, lon
 Location: the small German office kitchenette from @Image5, coffee machine, mugs. The small red enamel bowl from @Image6 stands on the counter.
 Action: Sophie leans against the counter with a coffee mug and casually asks Tim. Tim, pouring coffee, freezes mid-pour, then tries to play it cool and fails, a huge grin spreading.
 Dialogue:
-Sophie (cheerful, Bavarian accent): "Du, hast du Samstag Zeit? I bräucht di. Zieh wos Bequems o."
+Sophie (cheerful, Bavarian accent): "Du, hast du Samstag Zeit? I bräucht di. Zieh wos Bequems an."
 Tim (strong Berlin dialect, trying to sound cool): "Janz ehrlich? ... Safe."
 VOICES
 Camera: medium two-shot, quick push-in on Tim's grin.
