@@ -12,7 +12,7 @@ Stand 21.12.2026. Ersetzt die Comic-Pop-Chatfassung in `script.md`. Status bleib
 
 ## Ablauf
 
-**Titelkarte (1,5–2 s):** „81 Folien. Und auf der letzten stand sein Name.“, „sein Name“ in Napf-Rot.
+**Titelkarte (1,5–2 s), knallig (RP 21.12.2026):** Hintergrund scharf: Tims eingefrorenes Grinsen mit Handy (Standbild aus Clip A), kräftig gesättigt. Riesig und leicht schräg „ER LÄSTERT IM TEAMCHAT.“ in Weiß mit dicker schwarzer Kontur, darunter noch größer „DIE CHEFIN LIEST MIT.“ in Napf-Rot auf gelbem Warnstreifen, dazu ein roter „1 neue Nachricht“-Badge. Kurzer Zoom-Punch und Benachrichtigungston beim Einblenden.
 
 **Chat 1 (Render, ca. 12 s), Gruppe „Team Marketing (6)“**
 
@@ -27,10 +27,10 @@ Stand 21.12.2026. Ersetzt die Comic-Pop-Chatfassung in `script.md`. Status bleib
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
-| Jonas | (liest am Handy, hört auf zu kauen, dreht sich langsam um) … Tim. … Digga. … Det is der Teamchat. | … Tim. … Digga. … Das ist der Teamchat. |
+| Jonas | (liest am Handy, hört auf zu kauen, dreht sich langsam um) … Tim. … Digga. … DAS is der Teamchat. | … Tim. … Digga. … **DAS** ist der Teamchat. |
 | Tim | (Grinsen friert ein) … Wa? | … Wa? |
 
-Hinweis: Jonas spricht ohne Dialekt; „Det“ hier bewusst nicht. Gesprochen: „… Tim. … Digga. … Das is der Teamchat.“
+Hinweis: Jonas spricht ohne Dialekt. Das Wort **„DAS“** wird stark betont (lauter, langsamer, kurze Pause davor, RP 21.12.2026); im Untertitel steht „DAS“ groß in Napf-Rot.
 
 **Standbild 2 s:** „Was würdest du jetzt schreiben?“
 
@@ -63,7 +63,7 @@ Jonas is exactly the young man from @Image1 and @Image2 (brown mullet under a da
 Location: the German open-plan office from @Image5, two desks side by side. The small red enamel bowl from @Image6 stands on Jonas' desk as a pen holder.
 Action: Tim types on his phone with a smug grin. Next to him, Jonas reads his own phone, stops chewing, and very slowly turns his head toward Tim. Tim's grin freezes.
 Dialogue:
-Jonas (sleepy, drawn-out, chewing, no dialect): "... Tim. ... Digga. ... Das is der Teamchat."
+Jonas (sleepy, drawn-out, chewing, no dialect, then a short pause and a strong, loud, slow emphasis on the word "DAS"): "... Tim. ... Digga. ... DAS is der Teamchat."
 Tim (strong Berlin dialect, quiet): "... Wa?"
 VOICES
 Camera: medium two-shot, slow push-in on Tim's frozen grin. Phone screens are not visible to the camera.
