@@ -30,7 +30,7 @@ Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag un
 | **Dr. Helga Berger** | ruhig und präzise mit deutlichem Schwäbisch; Stimmreferenz ist die ElevenLabs-v3-Probe `cast/berger/el_v3_schwaebisch.mp3` (Melanie, Tag „[strong Swabian German accent]“), nicht der Ton aus Clip 1 | sagt tonlos „Interessant." kurz bevor sie zuschlägt; spricht alle mit Herr oder Frau und vollem Nachnamen an; korrigiert nebenbei Grammatik | „Interessant." · „Herr Okafor. Setzet Se sich, gell." · „Wegen dem? Wegen des, Herr Okafor." |
 | Lena Brandt (später) | spricht zu schnell, wenn sie nervös ist, hanseatisch-neutral | „Okay. Okay, okay, okay." vor jeder Panik; entschuldigt sich bei Gegenständen | „Okay, okay, okay … Tschuldigung, Tür." |
 | Tante Gabi (später) | laut, rheinisch-kölscher Singsang | nennt alle „Schätzelein"; erzählt ungefragt von „früher"; lacht zu laut | „Schätzelein, dat war früher alles anders!" |
-| Jonas (später) | einsilbig, norddeutsch | antwortet mit „Krass." oder „Digga."; kaut beim Reden | „Krass." · „Digga. Nein." |
+| Jonas (ab F005) | einsilbig, kein Dialekt (Entscheidung RP 21.12.2026) | antwortet mit „Krass." oder „Digga."; kaut beim Reden | „Krass." · „Digga. Nein." |
 | Mo Haddad (später) | weich, Wiener Schmäh | „Servus" und „ur" („ur nett"); macht Komplimente zur falschen Zeit | „Servus! Das ist ur lieb von dir." |
 | Sophie (später) | bayerischer Einschlag | „Vertrau mir." vor jedem schlechten Rat; „mei" | „Mei, vertrau mir. Das wird super." |
 
