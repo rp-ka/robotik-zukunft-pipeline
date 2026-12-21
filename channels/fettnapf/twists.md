@@ -40,6 +40,5 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | F001-zug-telefonat | Fettnapf mit Twist | Job | Geständnis | Rollentausch | offen | offen |
 | F002-samstag-einladung | Fettnapf mit Twist | Dates | Zitat | Falsche Annahme | offen | offen |
-| F003-jga-kasse | Wer ist hier das Problem? | Hochzeiten | Frage an dich | offen (Teil 2) | offen | offen |
 | F004-falscher-chat | Chatverlauf | Job | Zahl | Karma | offen | offen |
 | F005-wichtel-duschgel | Fettnapf mit Twist | Familie und Feiertage | Mitten in der Szene | Doppelter Boden | offen | offen |
