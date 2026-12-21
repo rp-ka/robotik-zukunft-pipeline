@@ -17,7 +17,7 @@ Stand 21.12.2026. Ersetzt die Erzähl-Fassung in `script.md` für die Produktion
 | 1 | Tim | Janz ehrlich? … Safe. | Ganz ehrlich? … Safe. |
 | 2 | Tim | (vor dem Spiegel, Hemd, Tulpen) Bequem heißt: Sie will's entspannt. Hemd jeht imma, wa? | Bequem heißt: Sie will's entspannt. Hemd geht immer, wa? |
 | 3 | Sophie | (Jogginghose, Kartons hinter ihr) … Mei. San die Bleame für d' Umzugskistn? | … Mei. Sind die Blumen für die Umzugskisten? |
-| 3 | Jonas | (trägt Sofakissen, kaut) … Digga. Im Hemd. | … Digga. Im Hemd. |
+| 3 | Jonas | (trägt Sofakissen, sagt nur das und schlägt dann beide Hände vors Gesicht) … Digga. Im Hemd. | … Digga. Im Hemd. |
 | 4 | Sophie | (abends, Tim verschwitzt mit Karton) Nächstn Samstag hob i übrigens frei. Ohne Kistn. | Nächsten Samstag hab ich übrigens frei. Ohne Kisten. |
 | 4 | Tim | … Safe. | … Safe. |
 
@@ -29,7 +29,7 @@ Sprechweise (in jeden Prompt): Tim speaks with the voice from @Audio1, fast, wit
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, bright office daylight, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (platinum-blonde pixie cut, denim jacket covered in enamel pins). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, cropped denim jacket covered in enamel pins over a snug white top). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
 Location: the small German office kitchenette from @Image5, coffee machine, mugs. The small red enamel bowl from @Image6 stands on the counter.
 Action: Sophie leans against the counter with a coffee mug and casually asks Tim. Tim, pouring coffee, freezes mid-pour, then tries to play it cool and fails, a huge grin spreading.
 Dialogue:
@@ -58,12 +58,12 @@ Sound: quiet apartment. No music. No on-screen text, no subtitles, no logos.
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, stairwell light, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (platinum-blonde pixie cut), today in grey jogging pants and an old oversized t-shirt, hair messy, holding packing tape. Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), carrying a sofa cushion, chewing.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long honey-blonde waves), today in grey jogging pants and a loose white tank top, hair in a messy bun, still effortlessly pretty, holding packing tape. Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), carrying a sofa cushion, chewing.
 Location: the German apartment stairwell and open front door from @Image5, moving boxes stacked everywhere. The small red enamel bowl from @Image6 sits on top of a moving box.
-Action: Sophie opens the door, sees Tim (off-screen, only his hand with red tulips at the edge of frame), blinks at the tulips. Behind her, Jonas comes down the stairs with the cushion, stops and stares.
+Action: Sophie opens the door, sees Tim (off-screen, only his hand with red tulips at the edge of frame), blinks at the tulips. Behind her, Jonas comes down the stairs with the cushion, stops, stares, says his line and then drops the cushion and slaps both hands over his face in second-hand embarrassment.
 Dialogue:
 Sophie (Bavarian accent, puzzled): "... Mei. San die Bleame für d' Umzugskistn?"
-Jonas (sleepy, drawn-out, chewing): "... Digga. Im Hemd."
+Jonas (sleepy, drawn-out, no dialect, only this line): "... Digga. Im Hemd." Then he silently covers his face with both hands.
 VOICES
 Camera: point of view from Tim at the door, the tulips in the foreground, then a slow push-in on Jonas.
 Sound: stairwell echo, tape ripping. No music. No on-screen text, no subtitles, no logos.
@@ -73,7 +73,7 @@ Sound: stairwell echo, tape ripping. No music. No on-screen text, no subtitles, 
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, warm evening stairwell light, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (platinum-blonde pixie cut, grey jogging pants, oversized t-shirt). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, small silver hoop in his left ear), his light-blue button-up shirt now sweaty and dusty, sleeves rolled up, carrying a heavy moving box, a wilted tulip sticking out of his shirt pocket.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long honey-blonde hair in a messy bun, grey jogging pants, loose white tank top). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, small silver hoop in his left ear), his light-blue button-up shirt now sweaty and dusty, sleeves rolled up, carrying a heavy moving box, a wilted tulip sticking out of his shirt pocket.
 Location: the German apartment stairwell from @Image5. Continue directly from @Image6.
 Action: Tim sets the last box down, out of breath. Sophie hands him a bottle of water and smiles warmly.
 Dialogue:
@@ -86,7 +86,7 @@ Sound: quiet stairwell, Tim panting. No music. No on-screen text, no subtitles, 
 
 ## Prüfliste
 
-- Tim in Clip 2–4 im hellblauen Hemd, sonst wie Referenz (Platin-Buzzcut, keine Glatze). Sophie: Pixie bleibt platinblond auch in Jogginghose.
+- Tim in Clip 2–4 im hellblauen Hemd, sonst wie Referenz (Platin-Buzzcut, keine Glatze). Sophie: lange honigblonde Haare und ihr Gesicht wie Referenz, auch in Jogginghose; attraktiv, aber nie explizit.
 - Napf in Clip 1 und 3 sichtbar, keine lesbare Schrift auf Kartons.
 - Tims Berlinerisch und Sophies Bayerisch hörbar, aber verständlich; Jonas ohne Dialekt.
 - Leitplanke: niemand wird bloßgestellt, warmes Ende.

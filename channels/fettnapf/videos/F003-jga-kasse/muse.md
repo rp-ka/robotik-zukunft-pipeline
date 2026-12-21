@@ -64,7 +64,7 @@ Sound: spoon clinking, quiet fridge hum. No music. No on-screen text, no subtitl
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, evening light, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (platinum-blonde pixie cut, denim jacket covered in enamel pins). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear).
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, cropped denim jacket covered in enamel pins over a snug white top). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear).
 Location: Tim's living room from @Image5.
 Action: Sophie stands in the doorway, phone in hand, eyes glassy, hurt. Tim stands up from the sofa, opens his mouth to explain, and gets cut off.
 Dialogue:

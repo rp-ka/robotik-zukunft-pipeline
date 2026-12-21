@@ -49,7 +49,7 @@ Jede Figur klingt so wiedererkennbar, wie sie aussieht: ein Dialekt-Einschlag un
 | Tante Gabi, 63 | Tante, Schwiegermutter, Nachbarin | riesige lila Dauerwelle, Leoparden-Bluse, übergroße Ohrringe, immer ein Glas in der Hand |
 | Jonas, 22 | Mitbewohner, Cousin, Kollege | Vokuhila, Schnauzer, Beanie, isst immer gerade etwas |
 | Mo Haddad, 30 | Date, Schwarm, der Fremde | perfekt gestutzter Bart, cremefarbener Strickpulli, zu perfektes Lächeln |
-| Sophie, 27 | beste Freundin, Schwester, schlechte Ratgeberin | platinblonder Pixie, Jeansjacke voller Anstecker |
+| Sophie, 27 | Kollegin, beste Freundin, Braut; **künftige Leadfigur und Eyecatcher** (RP, 21.12.2026) | sehr attraktiv, kurvig, lange honigblonde Wellen, Jeansjacke voller Anstecker; geschmackvoll, nie explizit (YouTube-Richtlinien, Thumbnails) |
 
 ## Running Gag: der rote Napf
 
