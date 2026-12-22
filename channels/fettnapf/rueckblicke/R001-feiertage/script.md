@@ -4,14 +4,14 @@ Stand 22.12.2026, Status `skript-entwurf`, wartet auf Freigabe 2 (RP). Terminvor
 
 - **Idee:** Seit der Sache mit dem Teamchat (F004) muss Tim regelmäßig einen Bericht über seine Fettnäpfchen abgeben. Seine Folien reden alles schön, Sophie erzählt aus dem Off, wie es wirklich war.
 - **Format:** Querformat 16:9, 1920×1080. Die hochkanten Shorts laufen groß auf der Folie, daneben Tims Notizen.
-- **Länge:** rund 9 Minuten mit allen sieben Folgen, davon etwa die Hälfte neu. Dazu kommt eine exklusive neue Szene (Teil 9). Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
+- **Länge:** rund 9 Minuten mit allen acht Folgen, davon etwa die Hälfte neu (Erzählung und Folien). Für den Rückblick selbst wird nichts gedreht. Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
 - **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr neun Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
 - **Tim und Jonas** sprechen nur über vorhandene Töne aus den Shorts: „Safe.“ (F001) und „Krass.“ (F002). Das kostet nichts und wird zum Running Gag.
 - **Quelle:** Frei erfunden, nur eigenes Material.
 
 ## Ablauf
 
-Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschneiden, sonst wirkt es wie eine Playlist. F006, F008 und F010 haben nach den Regeln vom 22.12. nur noch Hook-Text über der ersten Szene. Dafür den Render ohne Hook-Text nehmen, weil Tims Folie die Einleitung übernimmt.
+Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschneiden, sonst wirkt es wie eine Playlist. F006, F008, F009 und F010 haben nach den Regeln vom 22.12. nur noch Hook-Text über der ersten Szene. Dafür den Render ohne Hook-Text nehmen, weil Tims Folie die Einleitung übernimmt.
 
 ### 0. Einstieg (ca. 15 s)
 
@@ -26,7 +26,7 @@ Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschne
 
 > Servus, i bin die Sophie. Der Tim muss jetzt regelmäßig einen Bericht abgeben, über alles, was schiefgangen is. Anordnung von der Frau Doktor Berger.
 > Die Folien sind von ihm. Die Wahrheit is von mir.
-> Und ganz zum Schluss kommt Silvester. Des Video habt's ihr noch nirgends gsehn. Der Tim hofft, des bleibt so.
+> Und ganz zum Schluss kommt Silvester. Der Tim wollt die Folie löschen. I hab eine Kopie.
 > Er hat den Bericht übrigens „Alles im Griff“ genannt. I hab ihn gfragt, was genau. Er hat gsagt:
 
 **Ton:** Tim „… Safe.“
@@ -122,28 +122,18 @@ Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschne
 
 > Zwei Leut haben an dem Abend was glernt. Einer davon war die Tante Gabi.
 
-### 9. Folie 9: „Technik: läuft“ (ca. 90 s) *(exklusive neue Szene, nur wenn F008 online ist)*
-
-Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026). Sophie erzählt den Aufbau, gedreht werden nur die sechs Einstellungen, in denen man etwas sehen muss. Prompts: `szene-beamer.md`.
+### 9. Folie 9: „Technik: läuft“ (ca. 30 s), dann F009 *(nur wenn F009 online ist)*
 
 **Bild:** Ein USB-Stick mit Glücksschwein, daneben zwei Dateien: „countdown.mp4“ und „fuer_sophie.mp4“. Beide sind mit „WICHTIG“ beschriftet. Der Mauszeiger wandert unsicher hin und her.
 
 > Gleicher Abend, gleiche Wohnung. Vierzig Leut, ein Beamer, und der Tim hat gsagt, er kümmert sich um die Technik.
 > Er hat genau eine Aufgabe ghabt: um zwölf den Countdown starten. Auf dem Stick waren aber zwei Dateien.
-> Die zweite hat er kurz vorher im Bad aufgnommen. Nur für mich. Da macht er die ganze Verwandtschaft nach.
-> Es wird also zwölf. Alle schaun auf die Leinwand. Und der Tim klickt.
+> Die zweite hat er kurz vorher im Bad aufgnommen. Nur für mich.
+> I sag amal so: Die Chancen standen fünfzig-fünfzig.
 
-**Clip L + A:** Gäste vor der Leinwand, darauf läuft Tims Bad-Video: „Schätzelein, früher war allet anders! … Krass. … Mei, vertrau mir.“ Einblendung „FALSCHE DATEI.“ in Napf-Rot.
-**Clip B:** Gabi, das Lachen erstirbt: „… Schätzelein?!“
+**Clip:** F009, Kurzfassung (ca. 22 s)
 
-> Der Tim war da schon hinterm Kartoffelsalat.
-> Jetzt muss i dazusagen: I hab an dem Abend auch einen Stick dabei ghabt.
-
-**Clip L (zweite Verwendung) + C:** Auf der Leinwand läuft Sophies Bad-Video, sie macht Tim nach: „Janz ehrlich? Det wird safe legendär.“
-**Clip D:** Gabi haut Tim auf die Schulter: „Schätzelein, dat bist DU!“ Tim: „… Safe.“
-**Clip E:** Jonas am Fenster, hinter ihm Feuerwerk: „… Digga. Es is null Uhr drei.“ Einblendung „00:03“ groß in Napf-Rot.
-
-> Den Countdown hat keiner gsehn. Die Tante Gabi will des jetzt jedes Jahr so.
+> Der Tim war die ganze Zeit hinterm Kartoffelsalat. Und die Tante Gabi will des jetzt jedes Jahr so.
 
 ### 10. Folie 81: „Fragen?“ (ca. 30 s)
 
@@ -157,7 +147,7 @@ Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026
 
 ## Bausteine
 
-F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. Teil 9 ist kein Short, setzt aber F008 voraus, weil Tim und Sophie dort zusammenkommen. F010 (22:45 Uhr) spielt am selben Abend vor Teil 9 (Mitternacht).
+F001, F005, F004 und F002 sind fest. Teil 6 bis 9 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. F009 setzt F008 voraus, weil Tim und Sophie dort zusammenkommen. F010 (22:45 Uhr) spielt am selben Abend vor Teil 9 (Mitternacht).
 
 - **Ohne F010:** Teil 9 beginnt mit „Silvester bei der Tante Gabi. Vierzig Leut, …“ statt „Gleicher Abend, gleiche Wohnung. …“.
 - **Zahl der Folien:** In Teil 10 sagt Sophie die tatsächliche Zahl: zehn mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
@@ -167,10 +157,10 @@ F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die j
 
 | Posten | Menge | Kosten (Listenpreis) |
 | --- | --- | --- |
-| Neue Muse-Clips (nur Teil 9) | 34 s, mit Neudrehs höchstens 44 s | 3,52 $, bis Silvester mit Rabatt 1,76 $ |
+| Neue Muse-Clips | keine, alle Clips stammen aus Shorts | 0 $ |
 | Folien und Diagramme | komplett im Render | 0 $ |
-| Bilder für Folien und zwei Orte (Muse Image 2) | höchstens 7 | 0,07 $ |
-| Sophies Stimme | rund 4.200 Zeichen, mit Wiederholungen rund 5.400 | im ElevenLabs-Abo |
+| Bilder für Folien (Muse Image 2) | höchstens 5 | 0,05 $ |
+| Sophies Stimme | rund 4.000 Zeichen, mit Wiederholungen rund 5.200 | im ElevenLabs-Abo |
 
 Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 81 in F004. Sie bewegen sich ständig leicht: Zoom, Pfeile, Häkchen, Mauszeiger. Kein Standbild länger als 4 Sekunden.
 
@@ -186,7 +176,7 @@ Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 
 
 | Check | Ergebnis |
 | --- | --- |
-| Eigenanteil | Etwa die Hälfte neu (rund 4:58 Sprechzeit und die Beamer-Szene): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
-| Leitplanken | In der Beamer-Szene werden nur Marotten nachgemacht, nie der Dialekt als Witz, und am Ende lachen alle mit. Niemand wird bloßgestellt. Sophie zieht Tim auf und mag ihn hörbar. Kein Witz über Dialekt oder Herkunft. |
-| Anschluss | Reihenfolge F006, F008, F010, Beamer-Szene: erst neu in der WG, dann ein Paar, dann Silvester. |
+| Eigenanteil | Etwa die Hälfte neu (rund 4:45 Sprechzeit): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
+| Leitplanken | In F009 werden nur Marotten nachgemacht, nie der Dialekt als Witz, und am Ende lachen alle mit. Niemand wird bloßgestellt. Sophie zieht Tim auf und mag ihn hörbar. Kein Witz über Dialekt oder Herkunft. |
+| Anschluss | Reihenfolge F006, F008, F010, F009: erst neu in der WG, dann ein Paar, dann Silvester. |
 | Verständlich ohne Vorwissen | Jede Folge wird in zwei Sätzen eingeführt, der Twist aber nicht verraten. |
