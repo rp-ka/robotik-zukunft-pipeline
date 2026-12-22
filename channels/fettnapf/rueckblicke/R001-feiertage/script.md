@@ -130,7 +130,7 @@ Sind die beiden bis zum 02.01. nicht online, entfallen Teil 6 und 7. Der Rückbl
 | Neue Muse-Clips | keine | 0 $ |
 | Folien und Diagramme | komplett im Render | 0 $ |
 | Bilder für Folien (Muse Image 2) | höchstens 5 | 0,05 $ |
-| Sophies Stimme | rund 3.200 Zeichen, mit Wiederholungen rund 4.200.0 | im ElevenLabs-Abo |
+| Sophies Stimme | rund 3.200 Zeichen, mit Wiederholungen rund 4.200 | im ElevenLabs-Abo |
 
 Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 81 in F004. Sie bewegen sich ständig leicht: Zoom, Pfeile, Häkchen, Mauszeiger. Kein Standbild länger als 4 Sekunden.
 
