@@ -11,7 +11,7 @@ W, H, RED = 1080, 1920, (0xE8, 0x41, 0x2C)
 FONT = "C:/Windows/Fonts/arialbd.ttf"; EMOJI = "C:/Windows/Fonts/seguiemj.ttf"
 VF = f"scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1"
 AF = "aresample=48000,aformat=channel_layouts=stereo"
-CUTS = [("1", "clip1.mp4", 0.0, 7.0, ""), ("2", "clip2.mp4", 0.0, 3.3, ""), ("3", "clip3.mp4", 0.0, 6.0, ""), ("4", "clip4.mp4", 0.0, 5.0, "")]
+CUTS = [("1", "clip1_sts.mp4", 0.0, 7.0, ""), ("2", "clip2.mp4", 0.0, 3.3, ""), ("3", "clip3_sts.mp4", 0.0, 6.0, ""), ("4", "clip4_sts.mp4", 0.0, 5.0, "")]
 
 
 def run(cmd):
