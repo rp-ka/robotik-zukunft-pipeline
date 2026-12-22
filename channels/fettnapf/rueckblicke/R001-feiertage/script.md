@@ -4,8 +4,8 @@ Stand 22.12.2026, Status `skript-entwurf`, wartet auf Freigabe 2 (RP). Terminvor
 
 - **Idee:** Seit der Sache mit dem Teamchat (F004) muss Tim regelmäßig einen Bericht über seine Fettnäpfchen abgeben. Seine Folien reden alles schön, Sophie erzählt aus dem Off, wie es wirklich war.
 - **Format:** Querformat 16:9, 1920×1080. Die hochkanten Shorts laufen groß auf der Folie, daneben Tims Notizen.
-- **Länge:** rund 9 Minuten mit allen acht Folgen, davon etwa die Hälfte neu. Dazu kommt eine exklusive neue Szene (Teil 9). Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
-- **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr acht Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
+- **Länge:** rund 9 Minuten mit allen sieben Folgen, davon etwa die Hälfte neu. Dazu kommt eine exklusive neue Szene (Teil 9). Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
+- **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr neun Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
 - **Tim und Jonas** sprechen nur über vorhandene Töne aus den Shorts: „Safe.“ (F001) und „Krass.“ (F002). Das kostet nichts und wird zum Running Gag.
 - **Quelle:** Frei erfunden, nur eigenes Material.
 
@@ -160,7 +160,7 @@ Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026
 F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. Teil 9 ist kein Short, setzt aber F008 voraus, weil Tim und Sophie dort zusammenkommen. F010 (22:45 Uhr) spielt am selben Abend vor Teil 9 (Mitternacht).
 
 - **Ohne F010:** Teil 9 beginnt mit „Silvester bei der Tante Gabi. Vierzig Leut, …“ statt „Gleicher Abend, gleiche Wohnung. …“.
-- **Zahl der Folien:** In Teil 9 sagt Sophie die tatsächliche Zahl: zehn mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
+- **Zahl der Folien:** In Teil 10 sagt Sophie die tatsächliche Zahl: zehn mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
 - **Nur die vier festen Folgen:** knapp 6 Minuten, Sophie sagt „Es waren sechs.“
 
 ## Produktion
