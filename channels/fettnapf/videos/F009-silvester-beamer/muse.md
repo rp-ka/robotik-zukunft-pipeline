@@ -34,7 +34,7 @@ Startbild: Standbild aus der ersten Leinwand-Einstellung, Tims riesiges Zwinker-
 | 9 | | Tim | (lacht erleichtert) … Safe. | … Safe. |
 | 10 | Clip 5 s | Jonas | (schaut aufs Handy, kaut, draußen ist das Feuerwerk schon vorbei) … Digga. Es is null Uhr drei. | … Digga. Es ist null Uhr drei. |
 
-**Render-Einblendungen:** Namensschilder beim ersten Auftritt („Tante Gabi“, „Tim“, „Sophie · seit Sonntag mit Tim“, „Jonas“) · Uhrzeit-Einblendung „23:59:50“ in Clip 4 · „FALSCHE DATEI.“ in Napf-Rot in Einstellung 5 · Standbild nach Clip 7 · „00:03“ groß in Napf-Rot in Clip 10 · Endtext „Hättest du's auf den Beamer getraut?“
+**Render-Einblendungen:** Namensschilder beim ersten Auftritt („Tante Gabi“, „Tim“, „Sophie · seit Sonntag mit Tim“, „Jonas“) · Uhrzeit-Einblendung „23:59:50“ in Clip 4 · „FALSCHE DATEI.“ in Napf-Rot in Einstellung 5 · Standbild nach Clip 7 · „00:03“ groß in Napf-Rot in Clip 10 · Endtext „Hättest du's auf den Beamer getraut?“ · darunter Teilen-Einladung (RP 22.12.2026, nur Render, keine Muse-Kosten): „Schick das dem, der Silvester immer den Countdown macht.“ mit kleinem Pfeil-Icon, 2 s
 
 **Länge:** Muse 10 + 8 + 6 + 8 + 6 + 6 + 6 + 8 + 6 + 5 = 69 s. Mit Titelkarte 2 s, Dateien-Einblendung 2 s, Leinwand Tim 8 s, Standbild 2 s und Endtext 2 s = rund 85 bis 92 s.
 
