@@ -2,16 +2,18 @@
 
 Stand 21.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee und Checks: `idea.md`.
 
-- **Format:** hochkant 9:16, rund 92 s. Gegen Abspringen in der Mitte: alle 15 bis 20 s ein Ortswechsel oder eine Einblendung, zwei Leinwand-Momente, ein Standbild mit Frage.
+- **Format:** hochkant 9:16, rund 92 s. Gegen Abspringen in der Mitte: alle 15 bis 20 s ein Ortswechsel oder eine Einblendung, zwei Leinwand-Momente, ein Standbild mit Frage (Ausnahme für das Special), Vorgriff statt Titelkarte.
 - **Figuren:** Tim, Sophie, Tante Gabi, Jonas. Höchstens 2 pro Clip. Die Party (40 Leute) entsteht über Hintergrund-Gäste ohne Gesicht im Fokus.
 - **Neu zu bauen (Muse Image 2, ca. 0,03 $):** Ort `cast/orte/gabi_silvester.png` (Gabis Wohnzimmer zu Silvester: Luftschlangen, Buffet mit Kartoffelsalat und Mettigel-Ersatz Käseigel, Beamer auf dem Couchtisch, weiße Leinwand an der Wand, Fenster zur Straße, viele unscharfe Gäste mit Partyhüten); Ort `cast/orte/gabi_bad.png` (Gabis altrosa gefliestes Bad mit Häkel-Klopapierhut); Requisite USB-Stick mit Glücksschwein-Anhänger.
 - **Leinwand-Trick:** Die beiden Selfie-Videos (Clip 2 Tim, Clip 8 Sophie) werden einmal gedreht und im Render auf die Leinwand im Partyraum gelegt (Projektor-Look: leicht unscharf, Lichtkegel, Staub im Strahl). Keine Extrakosten.
 - **Stimmen:** Tim `cast/tim/voice.wav`, Sophie Bettina (`cast/sophie/voice_ref.mp3`), Gabi `el_v3_strong_barbel` (Kölsch), Jonas Ole (`chill_try1`).
 - **Hook:** Zitat. **Twist:** Doppelter Boden. **Themenwelt:** Feiern.
 
-## Titelkarte (2 s, knallig)
+## Einstieg: Vorgriff statt Titelkarte (angepasst 22.12.2026 an „Bewegte Titelkarte“, bible.md)
 
-Startbild: Standbild aus der ersten Leinwand-Einstellung, Tims riesiges Zwinker-Gesicht auf der Leinwand, davor unscharf Partyhüte, die sich umdrehen. Oben in Weiß mit schwarzer Kontur: „ICH HAB SOPHIE NACHGEMACHT.“ Unten in Napf-Rot auf gelbem Streifen: „VOR 40 LEUTEN.“ Zoom-Punch, Böller-Knall.
+Kein Standbild vor dem Video. Als Special mit 90 s und ruhigem Anfang (Gabi gibt den Stick) bekommt F009 den in `bible.md` vorgesehenen **Vorgriff**: Das Video startet mit 1,5 s aus Einstellung 5, Tims riesiges Zwinker-Gesicht auf der Leinwand, davor drehen sich die Partyhüte zu ihm um. Darüber ab dem ersten Bild der Hook-Text „Mein Video. Vor **40** Leuten.“ (5 Wörter, „40“ in Napf-Rot, oben, nicht auf dem Leinwand-Gesicht), Zoom-Punch, Böller-Knall. Dann harter Schnitt mit Einblendung „90 Minuten vorher“ auf Clip 1. Namensschilder erst ab Clip 1. Kosten: keine, das Material stammt aus Clip 2 und der Leinwand-Einstellung.
+
+Der Vorgriff verrät den Twist nicht (Sophies Video bleibt geheim). Er ist zugleich der Test, den `bible.md` für später vorsieht: Läuft F009 besser an als die kurzen Folgen, wissen wir mehr.
 
 ## Ablauf und Dialog
 
@@ -34,9 +36,9 @@ Startbild: Standbild aus der ersten Leinwand-Einstellung, Tims riesiges Zwinker-
 | 9 | | Tim | (lacht erleichtert) … Safe. | … Safe. |
 | 10 | Clip 5 s | Jonas | (schaut aufs Handy, kaut, draußen ist das Feuerwerk schon vorbei) … Digga. Es is null Uhr drei. | … Digga. Es ist null Uhr drei. |
 
-**Render-Einblendungen:** Namensschilder beim ersten Auftritt („Tante Gabi“, „Tim“, „Sophie · seit Sonntag mit Tim“, „Jonas“) · Uhrzeit-Einblendung „23:59:50“ in Clip 4 · „FALSCHE DATEI.“ in Napf-Rot in Einstellung 5 · Standbild nach Clip 7 · „00:03“ groß in Napf-Rot in Clip 10 · Endtext = Teilen-Einladung (RP 22.12.2026, nur Render, keine Muse-Kosten): „Schick das dem, der bei euch den Beamer bedient.“ mit kleinem Pfeil-Icon, 2 s. Die Frage „Hättest du's auf den Beamer getraut?“ kommt in den angepinnten Kommentar
+**Render-Einblendungen:** Namensschilder beim ersten Auftritt („Tante Gabi“, „Tim“, „Sophie · seit Sonntag mit Tim“, „Jonas“) · Uhrzeit-Einblendung „23:59:50“ in Clip 4 · „FALSCHE DATEI.“ in Napf-Rot in Einstellung 5 · Standbild nach Clip 7 · „00:03“ groß in Napf-Rot in Clip 10 · kein Endtext: Jonas' „null Uhr drei“ endet mit Blick auf die Leinwand, Schnitt zurück auf den Vorgriff (Loop) · **angepinnter Kommentar:** „Hättest du's auf den Beamer getraut? Schick das dem, der bei euch den Beamer bedient.“ · Das Standbild „Was würdest du jetzt tun?“ bleibt als Ausnahme für das lange Special (Atempause in der Mitte, Rate-Moment vor dem Twist).
 
-**Länge:** Muse 10 + 8 + 6 + 8 + 6 + 6 + 6 + 8 + 6 + 5 = 69 s. Mit Titelkarte 2 s, Dateien-Einblendung 2 s, Leinwand Tim 8 s, Standbild 2 s und Endtext 2 s = rund 85 bis 92 s.
+**Länge:** Muse 10 + 8 + 6 + 8 + 6 + 6 + 6 + 8 + 6 + 5 = 69 s. Mit Vorgriff 1,5 s, „90 Minuten vorher“ 1 s, Dateien-Einblendung 2 s, Leinwand Tim 8 s und Standbild 2 s = rund 84 bis 90 s.
 
 Sprechweise (in jeden Prompt): Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
 

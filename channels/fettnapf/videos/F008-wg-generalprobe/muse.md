@@ -1,5 +1,7 @@
 # F008 Muse-Drehbuch: Die Generalprobe
 
+> **Hinweis 22.12.2026:** Diese Langfassung bleibt nur zum Vergleich. Maßgeblich ist `muse_kurz.md`. Wird doch die Langfassung gedreht, gelten statt der Titelkarte, des Standbilds und des Endtexts unten die Regeln „Bewegte Titelkarte“ aus `bible.md`.
+
 Stand 21.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee und Checks: `idea.md`.
 
 - **Figuren:** Tim, Jonas, Sophie. Höchstens 2 pro Clip, deshalb Auflösung in Einzel- und Zweier-Einstellungen.
