@@ -31,14 +31,14 @@ Sound: {Umgebungsgeräusch}. No music. No on-screen text, no subtitles, no logos
 - **Dialog sparsam:** höchstens zwei kurze Sätze pro Clip. Die Erzählstimme kommt als Ton der Figur im Clip oder, falls Muse auf Deutsch schwach spricht, als ElevenLabs-Spur im Render. Das klärt der erste Testclip.
 - **Keine Schrift aus dem Modell:** Untertitel, Hook-Text, Chatnachrichten und Mitmach-Frage setzt der Render.
 - **Musik nicht von Muse:** Sie springt bei Clip-Übergängen. Musik kommt im Render aus der freien Bibliothek.
-- **Mitmach-Moment:** im Render als Standbild aus dem letzten Bild eines Clips, kostet keine Muse-Sekunden.
+- **Mitmach-Moment:** entfällt bei 18 bis 25 Sekunden, die Frage steht im angepinnten Kommentar. Nur Specials wie F009 dürfen ein Standbild mit Frage haben.
 - **Keine echten Personen, Marken, Logos** und nichts, was wie eine bekannte Person aussieht.
 
 ## Untertitel (Render)
 
 Wortgenau, 2 bis 4 Wörter gleichzeitig, fette Schrift, weiß mit dunkler Kontur, **unteres Drittel** (62 bis 80 % der Bildhöhe), damit keine Gesichter verdeckt werden. Unter 82 % bleibt frei für Titel und Buttons der Shorts-App, links und rechts je 120 px. Ein Schlüsselwort pro Satz in Fettnapf-Rot `#E8412C`. Untertitel in normal lesbarem Deutsch, nie in Lautschrift.
 
-- **Hook als Titelkarte vor dem Video:** 1,5 bis 2 s, Hook-Text auf dem weichgezeichneten, abgedunkelten ersten Bild von Clip 1. Danach startet der erste Clip ohne Hook-Overlay. (RP, 21.12.2026)
+- **Bewegte Titelkarte:** Hook-Text groß über der laufenden ersten Szene, ab dem ersten Bild für 2 bis 2,5 s, kein Standbild davor. Regeln: `bible.md`, Abschnitt „Bewegte Titelkarte“. (ersetzt die Karte vor dem Video vom 21.12.2026)
 - **Namensschilder:** Beim ersten Auftritt jeder Figur ca. 2 s ein kleines Schild mit Name und Rolle („Tante Gabi“, „Cousin Jonas“), seitlich neben der Figur, nie auf dem Gesicht, nicht im Untertitelbereich. (RP, 21.12.2026)
 
 ## Kosten pro Short
