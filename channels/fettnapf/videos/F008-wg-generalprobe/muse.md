@@ -8,7 +8,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 
 - **Worum es geht:** Tim ist in seine Mitbewohnerin Sophie verliebt und übt sein Geständnis mit Jonas. Jonas spielt Sophie, mit ihrer Jeansjacke und einer blonden Perücke. Sophie kommt rein und erwischt die beiden. Der Twist: Sophie hat mit Jonas heimlich genau dasselbe geübt. Jonas war für beide die Generalprobe.
 - **Was der Zuschauer nach jedem Clip weiß:** Clip 1 (mit Hook-Text und Schild): Tim übt ein Liebesgeständnis, Jonas spielt Sophie. Clip 2: Die echte Sophie hat es gesehen. Clip 3: Sophie hat auch mit Jonas geübt. Clip 4: Sophie ist auch in Tim verliebt.
-- **Länge fest (RP 22.12.2026):** höchstens 22 s. Was sonst Dialog bräuchte, erklären Hook-Text und Namensschild.
+- **Länge fest (RP 22.12.2026):** höchstens 22 s. Was sonst Dialog bräuchte, erklären Hook-Text.
 - **Figuren:** Tim, Jonas, Sophie. Höchstens zwei pro Clip; wer nicht im Bild ist, steht ausdrücklich im Prompt.
 - **Raumaufteilung in allen Clips:** Sofa links, Wohnungstür rechts hinten. Tim kniet in allen Clips, in denen er vorkommt, vor dem Sofa. Sophie trägt in allen Clips einen langen camelfarbenen Mantel und keine Jeansjacke, weil Jonas ihre Jeansjacke anhat.
 - **Länge:** 4 Muse-Clips, 7 + 4 + 7 + 4 = 22 s. Kein Vorspann, kein Endtext.
@@ -21,7 +21,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 - **Zeitangaben:** keine nötig, alle Clips spielen ohne Zeitsprung direkt hintereinander.
 - **Hook-Text:** „Liebesgeständnis-Probe. Jonas spielt **Sophie**.“ (4 Wörter) Ab dem allerersten Bild, 2 bis 2,5 s, oben über dem Sofa, „Sophie“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Jonas' Gesicht.
 - **Startbild:** Tim kniet schon auf einem Knie und hält Jonas' Hand, Jonas mit Perücke kaut gelangweilt. Ohne Anlauf.
-- **Namensschilder:** erst ab 2,5 s („Tim“, „Jonas · spielt Sophie“), „Sophie · die echte“ in Clip 2.
+- **Namensschilder:** erst ab 2,5 s („Tim“, „Jonas · Mitbewohner“), „Sophie · die echte“ in Clip 2.
 - **Ende und Loop:** Sophies „I bin auch in di verknallt.“ antwortet auf Tims ersten Satz „Ick bin in dich verknallt.“, Tims „Safe.“ schließt ab; danach Schnitt zurück aufs Startbild. Kein Endtext.
 - **Angepinnter Kommentar:** „Hättest du dichtgehalten? Schick das deinem Mitbewohner.“
 
@@ -36,7 +36,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 | Tim | Sophie … ick bin in dich verknallt. | Sophie … ich bin in dich verknallt. |
 | Jonas | Digga. Zum zweiten Mal heute. | Digga. Zum zweiten Mal heute. |
 
-**Einblendungen (Render):** Hook-Text „Liebesgeständnis-Probe. Jonas spielt Sophie.“ 0 bis 2,5 s, danach Namensschilder „Tim“ und „Jonas · spielt Sophie“.
+**Einblendungen (Render):** Hook-Text „Liebesgeständnis-Probe. Jonas spielt Sophie.“ 0 bis 2,5 s, danach Namensschilder „Tim“ und „Jonas · Mitbewohner“.
 
 **Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Jonas master, @Image4 Jonas sheet, @Image5 Jonas Kostüm, @Image6 WG-Wohnzimmer, @Image7 Napf · @Audio1 Tim, @Audio2 Jonas
 
@@ -71,7 +71,7 @@ Tim speaks with the voice from his @Audio reference, fast, with a strong, clearl
 Vertical 9:16 photorealistic sitcom scene, warm evening light, handheld camera feel.
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. She holds a paper grocery bag in her arms.
 Location: the front door of the shared-flat living room from @Image4, seen from inside the room. Only Sophie is in this shot.
-From the first frame the door is already open and Sophie stands frozen in the doorway, staring toward the sofa off-screen left. She says her line. Then the paper bag slips from her arms, three oranges drop and roll across the wooden floor toward the camera; the bag stays on the floor by the door.
+From the first frame the door is already open and Sophie stands frozen in the doorway, staring toward the sofa off-screen left. She says her line. Then the paper bag slips from her arms, a few oranges drop and roll across the wooden floor toward the camera; the bag stays on the floor by the door.
 Dialogue:
 Sophie (Bavarian accent, quiet, stunned): "... Oh."
 VOICES
@@ -95,20 +95,20 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, warm evening light, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. Her hands are empty. Jonas is exactly the young man from @Image4 and @Image5 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), dressed as in @Image6: a cropped denim jacket covered in enamel pins worn open over his grey hoodie and a cheap, crooked honey-blonde wig over his beanie, his thin wispy moustache clearly visible.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. Her hands are empty. A few oranges lie on the wooden floor near her feet. Jonas is exactly the young man from @Image4 and @Image5 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), dressed as in @Image6: a cropped denim jacket covered in enamel pins worn open over his grey hoodie and a cheap, crooked honey-blonde wig over his beanie, his thin wispy moustache clearly visible.
 Location: the shared-flat living room from @Image7.
 The camera is the point of view of a man kneeling directly in front of the sofa, looking slightly up; he is never visible, no hands in frame. Only Jonas and Sophie are in this shot.
-Jonas sits on the sofa, his phone lying next to him on the sofa.
+Jonas sits on the sofa, his phone loosely in his left hand on his thigh.
 Beat 1 (first 3 seconds): Sophie steps into frame from the right, stands next to the sofa, ignores the camera, looks straight at Jonas, outraged and embarrassed, and says her line to him.
-Beat 2 (seconds 3 to 5): Jonas slowly pulls the blonde wig off his head, his beanie stays on, sighs deeply and holds the wig in his lap.
-Beat 3 (last 2 seconds): Jonas answers, stressing "beiden".
+Beat 2 (seconds 3 to 4.5): With his right hand Jonas slowly pulls the blonde wig off his head, his beanie stays on, sighs deeply and holds the wig in his lap.
+Beat 3 (last 2.5 seconds): Jonas answers looking at Sophie, his face turned three-quarters toward the camera, stressing "beiden".
 Dialogue:
 Sophie (Bavarian accent, outraged, to Jonas, stressing "mir"): "Jonas! Du übst doch mit mir!"
 Jonas (sleepy, drawn-out, no dialect, tired): "Digga. Ich üb mit euch beiden."
 VOICES
 Camera: low point-of-view shot from the kneeling position, small push-in when he pulls off the wig.
 Sound: room tone. No music. No on-screen text, no subtitles, no logos.
-Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out and mumbling, chewing. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, tired and flat, but every word clearly articulated. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
 ### Clip 4 (4 s): Auch verknallt
@@ -143,7 +143,7 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 
 - Jonas in Clip 1 und 3 im Kostüm, Schnauzer sichtbar, keine Verwechslung mit Sophie. Sophie in Clip 2 bis 4 im Mantel, nie mit Jeansjacke.
 - Tim kniet in Clip 1 und 4; Clip 3 ist aus seinem Blick gefilmt.
-- Verständlichkeit ohne Vorwissen: Hook-Text und Schild „Jonas · spielt Sophie“ erklären die Probe; „verknallt“ fällt in Clip 1 und 4, „mit euch beiden“ in Clip 3.
+- Verständlichkeit ohne Vorwissen: Der Hook-Text erklärt die Probe; „verknallt“ fällt in Clip 1 und 4, „mit euch beiden“ in Clip 3.
 - Napf in Clip 1 sichtbar. Alle Schrift aus dem Render.
 - Leitplanke: Der Witz ist die ertappte Probe, nicht der Mann in Frauenkleidung. Sophie attraktiv, nie explizit. Warmes Ende.
 - Zusätzlich für den Wochenrückblick einen Render ohne Hook-Text ausgeben (`render_ohne_hook.mp4`).

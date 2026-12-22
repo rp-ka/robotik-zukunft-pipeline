@@ -1,7 +1,7 @@
 # Review F008
 
-- **Fassung:** `1b0f13a4b7a4`
-- **Datum:** 22.12.2026 · **Runden:** 2
+- **Fassung:** `668686ba7ce9`
+- **Datum:** 22.12.2026 · **Runden:** 3 (Runde 3 nach RPs „Safe.“)
 - **Ergebnis:** bereit für RP
 
 ## Behoben
@@ -14,6 +14,9 @@
 | C5, E2, E4 | Clip 2–4 | zu viel Aktion, unklare Betonung | Tür schon offen, drei Takte in Clip 3, „I bin auch in di verknallt“ mit Betonung, kein „fast pacing“ in Clip 4 |
 | F4 | Hook | gleicher Satzbau wie F006 | neuer Hook |
 | RP-Wunsch | Clip 4 | Tim stumm | Tim sagt nach Sophies Satz „Safe.“ (Takt 2, 2,5 bis 4 s) |
+| C5, E4 | Clip 3 | Pointe in 2 s, genuschelt | Takt 3 mit 2,5 s, jedes Wort klar |
+| C3, B3, C9 | Clip 3 | Handy, Hand, Orangen ohne Anschluss | Handy in der linken Hand, Perücke mit rechts, Orangen liegen am Boden |
+| A5 | Schild | „Jonas · spielt Sophie“ doppelt zum Hook | „Jonas · Mitbewohner“ |
 
 ## Abgelehnt oder offen
 | Regel | Befund | Begründung |
@@ -21,4 +24,4 @@
 | F4 | Twist ähnelt F009 | Von RP bestätigt (Karte 22.12.2026); F009 läuft ohnehin nicht mehr als Short. |
 
 ## Entscheidungen für RP
-keine
+- F006 (27.12.) und F008 (28.12.) sind zwei WG-Folgen hintereinander: Termin bestätigen oder tauschen.
