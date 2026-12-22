@@ -24,6 +24,8 @@ Status `freigegeben` (Freigabe 3 gilt für alle Kanäle). Im Videoordner `shorts
 - Aufruf mit dem Ordner unter `channels/fettnapf/videos/`, z. B. `python scripts/distribute.py channels/fettnapf/videos/F001-zug-telefonat --dry-run`. `shorts.json` entfällt, Text und Datei kommen aus `metadata.json` (`social.caption` und `social.hashtags`, sonst aus der Beschreibung).
 - YouTube läuft dort über `publish.py`. Verteilt wird ab Status `hochgeladen`, aber erst, wenn der Short auf YouTube öffentlich ist.
 - Eigene Konten: `python scripts/social_auth.py instagram --channel fettnapf` und `… tiktok --channel fettnapf`. Ohne diese Tokens entsteht nur das Paket, das Konto von Maschinenmorgen wird nie benutzt.
+- Konten (Stand 22.12.2026): Instagram `@fettnapf.shorts`, TikTok `@maschinenmorgen` (Anzeigename nach dem 24.12.2026, Handle nach dem 16.01.2027 änderbar). Beide waren vorher Maschinenmorgen.
+- Reels über etwa 40 Sekunden lehnt der Direkt-Upload von Instagram ab. Dann im Browser posten und das Ergebnis von Hand in `distribute/distribute.json` eintragen, sonst droht ein Doppelpost. TikTok ebenfalls im Browser. Das Upload-Werkzeug für Chrome nimmt höchstens rund 10 MB, dafür eine kleinere Fassung rendern.
 - KI-Label ist Pflicht: Instagram bekommt `is_ai_generated`, TikTok `is_aigc` (nur beim Direktpost; beim Entwurf schaltet der Mensch es in der App ein).
 
 ## Regeln
