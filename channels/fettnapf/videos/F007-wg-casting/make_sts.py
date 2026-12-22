@@ -12,7 +12,8 @@ import fettnapf_cast as fc
 fc.load_env()
 VOICE = "N31pnr41TU5TRfMiGOSR"  # Melanie, dieselbe Stimme wie cast/berger/el_v3_schwaebisch.mp3 (Klon AEg7g0li2z8HrEKGPRpW klang zu tief, Test in clips/sts_klon)
 C = HERE / "clips"; T = C / "sts"; T.mkdir(exist_ok=True)
-WIN = {"1": (4.0, 6.7), "3": (1.5, 5.8), "4": (0.3, 3.2)}  # Bergers Sätze laut Whisper, mit Rand; Tim/Sophie liegen außerhalb
+WIN = {"1": (4.0, 6.7), "3": (1.5, 5.8), "4": (0.3, 3.2)}
+MUTE = {"4": 0.0}  # RP 22.12.: Muse-Rest „Zimmer“ in Clip 4 bei 0–0,3 s mit stummschalten (Fenster ab 0,0 s)  # Bergers Sätze laut Whisper, mit Rand; Tim/Sophie liegen außerhalb
 USD_PER_CREDIT = 6 / 75_000; CREDITS_PER_MIN = 1000
 
 
@@ -44,7 +45,8 @@ for n, (s, e) in WIN.items():
         sts(raw, out); secs += e - s
     gain = lufs(raw) - lufs(out)
     d = e - s; f = 0.06
-    fx = (f"[0:a]aformat=channel_layouts=stereo,volume='if(between(t,{s},{e}),0,1)':eval=frame[bg];"
+    ms = MUTE.get(n, s)
+    fx = (f"[0:a]aformat=channel_layouts=stereo,volume='if(between(t,{ms},{e}),0,1)':eval=frame[bg];"
           f"[1:a]aformat=channel_layouts=stereo,atrim=0:{d},volume={gain:.2f}dB,afade=t=in:d={f},afade=t=out:st={d - f}:d={f},adelay={int(s * 1000)}|{int(s * 1000)},apad[v];"
           f"[bg][v]amix=inputs=2:normalize=0:duration=first[a]")
     if n == "3":  # Schlüsselklimpern 0–1,5 s bleibt Original; im Fenster leicht unterlegen

@@ -74,7 +74,6 @@ ov.append((text_png("name_berger", [("DR.", RED), ("BERGER", RED), ("·", "white
 ov.append((text_png("name_sophie", [("SOPHIE", RED), ("·", "white"), ("Tims", "white"), ("Freundin", "white")], 60), 1250, T["2"] + 0.2, T["2"] + 2.4))
 ov.append((text_png("eigen", [("EIGENTÜMERIN.", RED)], 120), 220, T["3"] + 2.66, T["3"] + 4.3))
 ov.append((text_png("name_berger2", [("DR.", RED), ("BERGER", RED), ("·", "white"), ("Eigentümerin", "white")], 60), 1250, T["3"] + 2.66, T["3"] + 6.0))
-ov.append((text_png("zimmer", [("ZIMMER.", RED)], 130), 1080, T["4"] + 1.38, T["4"] + 2.4))
 SUB = [(0.0, 3.9, "Chefin hin oder her: Helga, hier duzen wir uns. Und der Vermieter hat null Ahnung, wa."), (4.1, 7.0, "Interessant."),
        (T["2"], T["2"] + 2.4, "Du, der Vermieter hat's Haus verkauft."), (T["2"] + 2.45, T["3"], "Später."),
        (T["3"] + 1.5, T["3"] + 6.0, "Ich bin die neue Eigentümerin, Herr Okafor. Und ich hab Ahnung."),
