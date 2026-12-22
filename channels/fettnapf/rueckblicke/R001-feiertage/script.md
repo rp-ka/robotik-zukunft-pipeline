@@ -101,15 +101,15 @@ Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschne
 
 ### 7. Folie 7: „Probenarbeit“ (ca. 30 s), dann F008 *(nur wenn F008 online ist)*
 
-**Bild:** Probenplan mit Mittwoch, Freitag, Sonntag. Bei Mittwoch steht in anderer Handschrift „besetzt“.
+**Bild:** Besetzungsliste „Rolle: Sophie. Besetzung: Jonas.“ Darunter „Requisiten: Perücke ✓, Jacke ✓ (geliehen, nicht gefragt)“.
 
 > Die nächste Folie wollt er weglassen. I hab sie wieder neitan.
 > Der Tim wollt mir was sagen. Und weil er sich net traut hat, hat er's vorher geübt. Mit dem Jonas. In meiner Jacke.
-> Achtet's bitte auf den Mittwoch. Über den Mittwoch reden wir danach.
+> Achtet's bitte auf den Jonas. Der weiß nämlich mehr, als er sagt.
 
-**Clip:** F008 (je nach freigegebener Fassung 22 bis 43 s)
+**Clip:** F008 (ca. 22 s)
 
-> Ja. Mittwoch war i. Mehr sag i dazu net. Nächste Folie.
+> Ja. I hab auch geübt. Wer von uns zwei zuerst angfangen hat, weiß nur der Jonas. Nächste Folie.
 
 ### 8. Folie 8: „Technik: läuft“ (ca. 90 s) *(exklusive neue Szene, nur wenn F008 online ist)*
 
@@ -147,6 +147,11 @@ Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026
 ## Bausteine
 
 F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. Teil 8 ist kein Short, setzt aber F008 voraus, weil Tim und Sophie dort zusammenkommen. Das neue kurze Silvester-Special kann als weiterer Baustein vor Teil 8 dazukommen, sobald es freigegeben ist.
+
+**Anschluss an das Silvester-Special:** Alle drei Ideen spielen am selben Abend vor Mitternacht, Teil 8 beginnt um zwölf. Wird es Idee A (Tim zählt schon um 23 Uhr runter und küsst Sophie), endet Teil 8 stattdessen so:
+
+> Den echten Countdown hat dann keiner gsehn. Den Kuss um zwölf hat's auch net geben. Aber den hatten wir ja um elf schon geübt.
+
 
 - **Zahl der Folien:** In Teil 9 sagt Sophie die tatsächliche Zahl: neun mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
 - **Nur die vier festen Folgen:** knapp 6 Minuten, Sophie sagt „Es waren sechs.“
