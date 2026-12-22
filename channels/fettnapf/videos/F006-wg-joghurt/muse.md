@@ -26,7 +26,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag S
 
 ### Clip 1 (6 s): Küche, die Kamera
 
-**Was man sieht:** Helle Küche am Tag. Tim klebt mit Panzertape eine Webcam oben an die Kühlschranktür, ernst wie ein Detektiv, und redet dabei mit Sophie, ohne sie anzusehen. Sophie geht mit einer Kaffeetasse hinter ihm von links nach rechts vorbei, lacht, antwortet über die Schulter und ist wieder weg.
+**Was man sieht:** Helle Küche am Tag. Tim hat einen Streifen Panzertape zwischen den Zähnen, nimmt ihn in der ersten Sekunde heraus und drückt ihn über die Webcam oben an der Kühlschranktür. Erst danach spricht er, ernst wie ein Detektiv, ohne Sophie anzusehen. Sophie geht mit einer Kaffeetasse hinter ihm von links nach rechts vorbei, lacht, antwortet über die Schulter und ist wieder weg.
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag S
 Vertical 9:16 photorealistic sitcom scene, bright daylight in a small kitchen, handheld camera feel.
 Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). Sophie is exactly the woman from @Image3 and @Image4 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
 Location: the small German shared-flat kitchen from @Image5, old white fridge covered in magnets. The small red enamel bowl from @Image6 stands on the windowsill. Prop: the small cheap webcam from @Image7.
-The clip opens with Tim already standing at the closed fridge, the webcam already pressed against the upper part of the fridge door, a roll of silver duct tape in his hand and one strip of tape between his teeth. He keeps taping the webcam to the fridge door, very serious, like a detective, and talks to Sophie without looking at her.
+The clip opens with Tim already standing at the closed fridge, the webcam already pressed against the upper part of the fridge door, a roll of silver duct tape in his hand and one strip of tape between his teeth. In the first second he takes the strip from his teeth and presses it firmly over the webcam; only then, with his mouth free, does he speak, still smoothing the tape, very serious, like a detective, without looking at Sophie.
 Sophie walks behind him from left to right with a coffee mug, does not stop, laughs and answers over her shoulder, then leaves the frame on the right.
 Dialogue:
 Tim (strong Berlin dialect, offended, fast): "Seit du hier wohnst, fehlt jeden Tag mein Joghurt."
