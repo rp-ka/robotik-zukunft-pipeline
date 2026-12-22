@@ -3,18 +3,22 @@
 channel:
   language: de
   name: Fettnapf          # entschieden 20.12.2026, Handle @fettnapf
-  format: shorts_9x16     # nur Shorts, kein Long-Form
+  format: shorts_9x16     # täglich ein Short, dazu ein Wochenrückblick (Karte RP 22.12.2026)
   short_seconds: [30, 45]
   clips_per_short: [3, 4]
   clip_seconds: [8, 15]
   cadence:
-    shorts_per_month: 7          # Budgetentscheidung 20.12.2026: im 50-EUR-Rahmen bleiben
-    chat_shorts_per_month: 4     # "Chatverlauf", nur Render, kostet nichts
+    # Ab 04.01.2027: ein Short pro Tag (Karte RP 22.12.2026)
+    full_muse_shorts_per_week: 2       # je höchstens 40 erzeugte Sekunden inkl. Neudrehs
+    hybrid_chat_shorts_per_week: 1     # Chat mit einem Reaktionsclip, höchstens 10 Sekunden Muse
+    no_muse_shorts_per_week: 4         # Streitfall Teil 1 und 2, Jonas erzählt's anders, Chatverlauf
+    weekly_recap: 1                    # Tims Wochenbericht, 16:9, rund 8 Minuten, sonntags 16 Uhr
 
 budget:
-  # Gemeinsames Monatsbudget mit Kanal 1: 50 EUR (config/pipeline.yaml).
-  monthly_eur_share: 35   # Kanal 2 darf höchstens 35 EUR davon verbrauchen
-  stop_eur_share: 32
+  # Monatsbudget 50 EUR (config/pipeline.yaml). Kanal 1 wird eingestellt (RP 22.12.2026), daher ganz für Fettnapf.
+  monthly_eur_share: 50
+  stop_eur_share: 45
+  count_paid_price_until: 2026-12-31   # nur im Dezember zählt der bezahlte Rabattpreis (Karte RP 22.12.2026), danach wieder der Listenpreis
   usd_per_eur: 1.08
   vat: 0.19
   retry_factor: 1.3       # Annahme: 30 % der Clips werden neu erzeugt

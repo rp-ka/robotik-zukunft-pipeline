@@ -27,6 +27,8 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 | Fettnapf mit Twist | 50–75 Sek. | Peinliche Situation, drei Eskalationsstufen, Mitmach-Moment, Twist, Nachklapp |
 | Wer ist hier das Problem? | 60–90 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung als „Teil 2" zwei Tage später |
 | Chatverlauf | 30–50 Sek. | Nur animierte Textnachrichten, keine Stimme, Twist in der letzten Nachricht |
+| Jonas erzählt's anders | 30–45 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
+| Tims Wochenbericht | ca. 8 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neues Material |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.
 
