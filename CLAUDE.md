@@ -49,3 +49,5 @@ Alle Kanalinhalte auf Deutsch, Du-Form, Sätze zum Sprechen geschrieben (kurz, a
 ## Kanal 2: Fettnapf (Arbeitstitel)
 
 Alles unter `channels/fettnapf/` gilt für Kanal 2 und ersetzt dort `channel/` (Bibel, Hooks, Prompts, Budget). Vor jeder Aufgabe für Kanal 2 zuerst `channels/fettnapf/README.md` und `channels/fettnapf/bible.md` lesen. Die Quellenregeln dort sind verbindlich: Reddit liefert Ideen, nie Text.
+
+**Review vor Freigabe 2:** Bevor RP ein Drehbuch oder einen Wochenrückblick zur Freigabe bekommt, immer den Skill `script-review` ausführen. Findet RP danach noch einen Fehler, gehört eine Zeile in `channels/fettnapf/review-regeln.md` zur Korrektur.
