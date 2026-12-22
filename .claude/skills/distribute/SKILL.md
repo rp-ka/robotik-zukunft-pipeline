@@ -19,6 +19,13 @@ Status `freigegeben` (Freigabe 3 gilt für alle Kanäle). Im Videoordner `shorts
    - TikTok: Vor der App-Prüfung landet jedes Video als Entwurf im TikTok-Postfach; RP veröffentlicht es in der App mit einem Tipp. Nach der Prüfung `TIKTOK_DIRECT_POST=1`, dann geht es direkt öffentlich. Bei realistischen KI-Inhalten `contains_synthetic_media: true` setzen (wird als KI-Label übergeben).
 4. Dem Menschen sagen, welche Pakete von Hand hochzuladen sind, mit Pfad.
 
+## Kanal 2 (Fettnapf)
+
+- Aufruf mit dem Ordner unter `channels/fettnapf/videos/`, z. B. `python scripts/distribute.py channels/fettnapf/videos/F001-zug-telefonat --dry-run`. `shorts.json` entfällt, Text und Datei kommen aus `metadata.json` (`social.caption` und `social.hashtags`, sonst aus der Beschreibung).
+- YouTube läuft dort über `publish.py`. Verteilt wird ab Status `hochgeladen`, aber erst, wenn der Short auf YouTube öffentlich ist.
+- Eigene Konten: `python scripts/social_auth.py instagram --channel fettnapf` und `… tiktok --channel fettnapf`. Ohne diese Tokens entsteht nur das Paket, das Konto von Maschinenmorgen wird nie benutzt.
+- KI-Label ist Pflicht: Instagram bekommt `is_ai_generated`, TikTok `is_aigc` (nur beim Direktpost; beim Entwurf schaltet der Mensch es in der App ein).
+
 ## Regeln
 
 - Shorts nur aus Passagen schneiden, die im Skript unter „Shorts" stehen (Situation → Wendung → Aha). Das Aha steht in den letzten Sekunden, nicht am Anfang.
