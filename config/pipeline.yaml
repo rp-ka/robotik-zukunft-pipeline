@@ -1,0 +1,64 @@
+# Zentrale Einstellungen der Pipeline. Preise Stand 15.12.2026.
+
+channel:
+  language: de
+  name: Maschinenmorgen   # entschieden 15.12.2026
+  handle: "@maschinenmorgen"
+  channel_id: UCL1UsSzqqS6VlqSKgs7dxJg   # angelegt 15.12.2026
+  branding: channel/branding/   # profile.png, banner.png, description.md
+  cadence:
+    longform_per_week: 2
+    shorts_per_longform: 3
+  longform_minutes: [6, 9]
+
+budget:
+  monthly_eur: 50
+  stop_eur: 45          # Pipeline stoppt kostenpflichtige Aufrufe ab diesem Monatsstand
+  usd_per_eur: 1.08     # Kurs vom 03.12.2026, monatlich prüfen
+  vat: 0.19
+
+models:
+  llm: claude-code-pro  # Skripte im Claude-Pro-Abo; Fallback API: claude-haiku-5-5 / claude-sonnet-5-5
+  tts:
+    provider: elevenlabs
+    plan: starter        # 75.000 Zeichen/Monat
+    model: eleven_multilingual_v2
+    voice_name: KonradKlar        # "Deep, Warm and Storytelling", gewählt am 17.12.2026
+    voice_id: NlRO8ABjJNJNYaRaLiPJ
+    voice_id_env: ELEVENLABS_VOICE_ID   # optional, sonst --voice-id
+  images:
+    provider: higgsfield         # seit 17.12.2026 (Keys und Guthaben vorhanden); fal.ai als Ersatz
+    scene: higgsfield-ai/soul/v2/standard   # 0,004 $/Bild, 1696×954, wird auf 1920×1080 gebracht
+    mascot: alibaba/qwen-image-3/edit       # nur für FUNKE-SZENE, immer mit Referenzbildern, 0,075 $/Bild
+    fallback_scene: fal.ai/flux-2-flash
+    fallback_mascot: fal.ai/flux-2-edit
+    mascot_refs:                 # siehe channel/mascot.md
+      master: channel/mascot/master.png
+      views: channel/mascot/            # view_front/34/side/back.png
+      poses: channel/mascot/poses/      # freigestellte Posen, im Render eingesetzt
+      version: "1.0"                    # Freigabe 2 am 15.12.2026
+    mascot_alternatives:         # noch ungetestet, siehe channel/mascot.md
+      higgsfield_img2img: soul-2-image-to-image   # zuerst testen, 0,0032 $/Bild (720p)
+      higgsfield_soul_id: null                    # custom_reference_id; Training 2,50 $, nur nach Freigabe
+    thumbnail: flux-2
+    images_per_minute: 10
+    max_retries_per_image: 2
+  video:                       # realistische Clips als Akzent, entschieden 20.12.2026
+    provider: fal.ai
+    model: meta/muse-video-2     # text-to-video, image-to-video, reference-to-video
+    script: scripts/muse_video.py
+    usd_per_second: 0.08         # offizieller Preis, Stand 20.12.2026; Budget rechnet immer damit
+    promo_factor: 0.5            # Aktion bei fal.ai: 50 % Rabatt bis Neujahr (nur Anzeige)
+    promo_until: 2026-12-31
+    resolution: 720p             # einzige Stufe, der Render skaliert auf 1080p
+    clip_seconds: [4, 30]
+    real_seconds_per_longform: [20, 30]   # mehr nicht, komplett realistische Videos sind zu teuer
+    max_usd_per_run: 3.00        # Standard für --budget, entspricht 37 s zum offiziellen Preis
+  transcription: whisper-local
+  render: ffmpeg         # scripts/render.py; Remotion erst, wenn Animationen nötig sind
+
+upload:
+  privacy_on_upload: private
+  publish_hour_local: 17
+  timezone: Europe/Berlin
+  contains_synthetic_media: false   # true, sobald realistische Elemente vorkommen (real_clip setzt es automatisch)
