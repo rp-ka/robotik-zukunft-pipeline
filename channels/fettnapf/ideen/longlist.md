@@ -21,7 +21,22 @@ Stand 22.12.2026. Alle Ideen sind Status `idee` und noch nicht freigegeben. F-Nu
 | 11 | Gute Besserung | Job und Alltag | Rollentausch | Tim, Berger, Sophie | Auto innen |
 | 12 | Nie zurückwinken | Alltag | Falsche Annahme | Tim, Lena | Lena, Taxi, Straße |
 
-Die Reihenfolge ist meine Einschätzung: oben stehen die Ideen, die am schnellsten zu verstehen und am günstigsten zu drehen sind.
+**Rubrik „Typisch deutsch“**
+
+| Nr. | Titel | Themenwelt | Twist-Typ | Figuren | Neu zu bauen |
+| --- | --- | --- | --- | --- | --- |
+| 13 | Zusammen oder getrennt? | Dates | Falsche Annahme | Tim, Sophie, Kellner (nur Stimme) | Restaurant |
+| 14 | Einmal bohren am Sonntag | Nachbarn | Wholesome | Tim, Berger | Wohnungstür von innen |
+| 15 | So! | Familie | Falsche Annahme | Tim, Gabi | nichts |
+| 16 | Rot ist rot | Alltag | Falsche Annahme | Tim, Jonas | Straße mit Ampel |
+| 17 | Die Müllpolizei | Nachbarn | Doppelter Boden | Tim, Gabi | nichts |
+| 18 | Fünf vor drei | Familie | Falsche Annahme | Tim, Sophie, Gabi | nichts |
+| 19 | Acht Cent | Alltag | Doppelter Boden | Tim, Jonas | Pfandautomat |
+| 20 | Einen Tag zu früh | Job | Karma | Tim, Berger | nichts |
+| 21 | Stoßlüften | Job | Karma | Tim, Berger, Jonas | nichts |
+| 22 | Der Brückentag | Job | Die Erzählfigur ist das Problem | Tim, Berger | nichts |
+
+Die Reihenfolge ist jeweils meine Einschätzung: oben stehen die Ideen, die am schnellsten zu verstehen und am günstigsten zu drehen sind.
 
 ## Neue Ideen
 
@@ -106,10 +121,86 @@ Tim ist krankgemeldet, springt mit einem Döner ins falsche Auto, und am Steuer 
 ### 12. Nie zurückwinken
 Eine Frau winkt wild, Tim ignoriert sie stolz und steigt ins Taxi. Sie rennt hinterher und winkt mit seinem Portemonnaie. Voller Ablauf: `F009-drei-vorschlaege.md`, Idee C.
 
+## Typisch deutsch
+
+Der Witz ist immer die Regel und wie ernst sie alle nehmen, nie eine Herkunft. Jede Folge funktioniert mit genau einer Regel, die in Deutschland, Österreich und der Schweiz jeder kennt.
+
+### 13. Zusammen oder getrennt?
+- **Hook-Text:** „Die schlimmste Frage beim **Date**.“
+- **Ablauf:** Tim und Sophie im Restaurant. Kellner aus dem Off: „Zusammen oder getrennt?“ Tim wird rot, nimmt Sophies Hand, feierlich: „Zusammen. Seit fünf Tagen.“
+- **Pointe:** Sophie: „Tim. Er meint die Rechnung.“ Pause. Tim: „… Getrennt.“
+- **Loop:** Sophie zieht die Hand weg, der Kellner: „Also getrennt?“
+- **Inspiration:** Getrennt zahlen ist normal, sogar beim Date ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
+
+### 14. Einmal bohren am Sonntag
+- **Hook-Text:** „Sonntag. Nur ein **Loch**.“
+- **Ablauf:** Tim setzt die Bohrmaschine an: „Det hört keener.“ Eine Sekunde Bohren. Sofort klingelt es Sturm. Tim macht auf, die Hände oben. Vor der Tür steht Dr. Berger, Augenbraue oben.
+- **Pointe:** Sie hält ihm ein Regalbrett hin: „Wenn Se grad dabei sin.“
+- **Loop:** Hinter ihr klingelt schon der Nächste, Tim bohrt wieder.
+- **Inspiration:** Lärm am Sonntag bringt sofort Ärger mit den Nachbarn ([The Local](https://www.thelocal.de/20190906/10-weird-taboos-you-should-never-break-in-germany)).
+
+### 15. So!
+- **Hook-Text:** „Ich wollte nur kurz **gehen**.“
+- **Ablauf:** Tim sitzt bei Tante Gabi, klatscht sich auf die Schenkel: „So! Ick muss denn mal.“ Einblendung 18:00. Gabi stellt Kuchen hin. „So!“ 20:00, Gabi holt Fotoalben. „So!“ 22:00.
+- **Pointe:** Gabi legt ihm einen Schlafanzug auf den Schoß: „Dat Bett is jemacht, Schätzelein.“
+- **Loop:** Am Morgen sitzt Tim im Schlafanzug am Tisch: „So!“
+- **Inspiration:** eigene Alltagsbeobachtung, keine Vorlage.
+
+### 16. Rot ist rot
+- **Hook-Text:** „Nachts um drei. Rote **Ampel**.“
+- **Ablauf:** Tim und Jonas stehen allein an einer leeren Straße, kein Auto weit und breit. Tim hebt den Fuß. Jonas: „Digga. Kinder.“ Tim zieht den Fuß zurück.
+- **Pointe:** Es wird hell, Einblendung 06:10. Beide stehen immer noch da. Die Kamera zeigt den Zettel am Mast: „Ampel defekt“.
+- **Loop:** Tim: „Jleich wird's jrün.“
+- **Inspiration:** In Deutschland wartet man auch an leeren Straßen auf Grün ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/), [Ryan Murdock](https://ryanmurdock.com/2020/12/scolded-by-germans/)).
+
+### 17. Die Müllpolizei
+- **Hook-Text:** „Meine Nachbarin kennt meinen **Müll**.“
+- **Ablauf:** Es klingelt. Tante Gabi, hier Tims Nachbarin, hält einen Joghurtbecher hoch: „Schätzelein. Deckel ab, sonst is dat nix.“ Tim lacht verlegen.
+- **Pointe:** Gabi: „Und dat mit der Sophie freut mich.“ Sie hält seinen zerknüllten Liebesbrief hoch: „Dat is aber Altpapier.“
+- **Loop:** Tim wirft den Becher neu ein, es klingelt wieder.
+- **Inspiration:** Falsch sortierter Müll fällt den Nachbarn auf ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
+
+### 18. Fünf vor drei
+- **Hook-Text:** „Wir sind zu **früh**.“
+- **Ablauf:** Kaffee bei Gabi um 15 Uhr. Tim und Sophie stehen um 14:55 im Treppenhaus. Tim flüstert: „Nich klingeln! Fünf Minuten zu früh is unhöflich.“ Sie warten reglos. Punkt 15:00 klingeln sie.
+- **Pointe:** Gabi öffnet im Bademantel: „Schätzelein. Morjen.“
+- **Loop:** Tim: „Denn warten wa.“ Beide setzen sich auf die Treppe.
+- **Inspiration:** Pünktlichkeit wird streng genommen ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
+
+### 19. Acht Cent
+- **Hook-Text:** „Ich geh hier nicht **weg**.“
+- **Ablauf:** Der Pfandautomat spuckt Tims Flasche immer wieder aus. Einblendung 14:00. Er dreht, streichelt und beatmet sie. Einblendung 17:30. Tim: „Et jeht ums Prinzip.“
+- **Pointe:** Der Automat nimmt sie. Bon: 0,08 €. Tim jubelt. Hinter ihm steht Jonas mit drei vollen Säcken: „Digga. Der is jetzt voll.“
+- **Loop:** Tim findet noch eine Flasche in der Jacke.
+- **Inspiration:** Pfandflaschen werden gesammelt und am Automaten zurückgebracht ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
+
+### 20. Einen Tag zu früh
+- **Hook-Text:** „Das sagt man **nie** vorher.“
+- **Ablauf:** Büro. Tim strahlt: „Allet Jute zum Jeburtstag, Frau Doktor Berger!“ Stille. Berger, leise: „Morga, Herr Okafor. Der isch morga.“
+- **Pointe:** Das Licht geht aus, der Drucker qualmt, ein Bild fällt von der Wand. Berger: „Interessant.“
+- **Loop:** Tim im Dunkeln: „… Denn nachträglich?“
+- **Inspiration:** Zu früh gratulieren bringt angeblich Unglück ([The Local](https://www.thelocal.de/20190906/10-weird-taboos-you-should-never-break-in-germany), [Ryan Murdock](https://ryanmurdock.com/2020/12/scolded-by-germans/)).
+
+### 21. Stoßlüften
+- **Hook-Text:** „Fünf Minuten. Minus **zehn** Grad.“
+- **Ablauf:** Meeting. Dr. Berger reißt das Fenster auf: „Stoßlüfta.“ Tim, bibbernd, will trotzdem präsentieren und legt seinen Papierstapel aufs Fensterbrett. Ein Windstoß, alles fliegt raus.
+- **Pointe:** Unten auf dem Gehweg hält Jonas ein Blatt in der Hand, kaut: „Digga. Tippfehler.“
+- **Loop:** Berger schließt das Fenster: „So. Jetzt sin mir frisch.“
+- **Inspiration:** Mehrmals am Tag wird auch im Winter weit gelüftet ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
+
+### 22. Der Brückentag
+- **Hook-Text:** „Ein Tag Urlaub. **Vier** Tage frei.“
+- **Ablauf:** Tim erklärt stolz seinen Kalender: „Donnerstag Feiertag, Freitag Brückentag. Man muss nur schlau sein.“ Schnitt: Freitag, das Büro ist komplett leer. Nur Tim sitzt da.
+- **Pointe:** Berger per Videoanruf vom Liegestuhl: „Alle ham's eigreicht, Herr Okafor. Nur Sie net.“
+- **Loop:** Tim schaut wieder auf den Kalender.
+- **Termin:** Christi Himmelfahrt, 6. Mai 2027.
+- **Inspiration:** frei erfunden, Muster Feiertage und Urlaubsplanung.
+
 ## Planung
 
-- **Nie direkt hintereinander:** 7, 10 und 11 (Tim gegen Berger), 4 und 9 (Gabis Essen).
+- **Nie direkt hintereinander:** 7, 10, 11, 14, 20, 21 und 22 (Tim gegen Berger), 4 und 9 (Gabis Essen), 15 und 18 (Besuch bei Gabi).
 - **Auto innen** nur einmal bauen und für 3 und 11 nutzen.
-- **Ohne neue Bilder drehbar:** 1, 2, 7 und 10, sobald die WG-Orte aus F006 und F008 da sind.
+- **Ohne neue Bilder drehbar:** 1, 2, 7, 10, 15, 17, 18, 20, 21 und 22, sobald die WG-Orte aus F006 und F008 da sind.
+- **„Typisch deutsch“ als feste Rubrik:** eine Folge pro Woche, immer am selben Tag. Im Hook steht klein „Typisch deutsch“ als Reihenname.
 - **Leitplanken geprüft:** kein Witz über Körper, Herkunft, Krankheit oder Dialekt, niemand kommt zu Schaden.
 - **Aussortiert:** Geschichten über Unfälle auf der Toilette, Nacktheit, Trauer, Krankheit und Behinderung. Davon gab es viele, sie passen nicht zum Kanal.
