@@ -1,0 +1,4 @@
+# Freigaben F010
+
+- 22.12.2026 19:54, RP im Projekt-Chat: „Silvester Short nehmen wir Version B.“
+- 22.12.2026 20:06, RP im Projekt-Chat: „F010 freigegeben.“ Das ist Freigabe 2 für `muse.md` (Stand 3f34720). Den Status `skript-freigegeben` setzt RP selbst; Claude produziert auf Grundlage dieser Nachricht.
