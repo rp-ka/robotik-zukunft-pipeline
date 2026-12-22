@@ -2,3 +2,4 @@
 
 - 22.12.2026 19:54, RP im Projekt-Chat: „Silvester Short nehmen wir Version B.“
 - 22.12.2026 20:06, RP im Projekt-Chat: „F010 freigegeben.“ Das ist Freigabe 2 für `muse.md` (Stand 3f34720). Den Status `skript-freigegeben` setzt RP selbst; Claude produziert auf Grundlage dieser Nachricht.
+- 22.12.2026 22:10, RP: „F010 letzte Szene ist eine Hand zu viel!“ Clip 4 im Render auf Gesicht + Handy zugeschnitten (dritte Hand am Lichtschalter weg), kein Nachdreh.
