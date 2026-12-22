@@ -1,6 +1,6 @@
 # Review F008
 
-- **Fassung:** `6839ce7bc955`
+- **Fassung:** `1b0f13a4b7a4`
 - **Datum:** 22.12.2026 · **Runden:** 2
 - **Ergebnis:** bereit für RP
 
@@ -13,6 +13,7 @@
 | E1, B3 | Clip 2–4 | Sophies Jeansjacke nicht ausgeschlossen | eigenes Mantel-Referenzbild, „She does not wear a denim jacket“ in jedem Clip |
 | C5, E2, E4 | Clip 2–4 | zu viel Aktion, unklare Betonung | Tür schon offen, drei Takte in Clip 3, „I bin auch in di verknallt“ mit Betonung, kein „fast pacing“ in Clip 4 |
 | F4 | Hook | gleicher Satzbau wie F006 | neuer Hook |
+| RP-Wunsch | Clip 4 | Tim stumm | Tim sagt nach Sophies Satz „Safe.“ (Takt 2, 2,5 bis 4 s) |
 
 ## Abgelehnt oder offen
 | Regel | Befund | Begründung |

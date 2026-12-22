@@ -22,7 +22,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 - **Hook-Text:** „Liebesgeständnis-Probe. Jonas spielt **Sophie**.“ (4 Wörter) Ab dem allerersten Bild, 2 bis 2,5 s, oben über dem Sofa, „Sophie“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Jonas' Gesicht.
 - **Startbild:** Tim kniet schon auf einem Knie und hält Jonas' Hand, Jonas mit Perücke kaut gelangweilt. Ohne Anlauf.
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Jonas · spielt Sophie“), „Sophie · die echte“ in Clip 2.
-- **Ende und Loop:** Sophies „I bin auch in di verknallt.“ antwortet auf Tims ersten Satz „Ick bin in dich verknallt.“; danach Schnitt zurück aufs Startbild. Kein Endtext.
+- **Ende und Loop:** Sophies „I bin auch in di verknallt.“ antwortet auf Tims ersten Satz „Ick bin in dich verknallt.“, Tims „Safe.“ schließt ab; danach Schnitt zurück aufs Startbild. Kein Endtext.
 - **Angepinnter Kommentar:** „Hättest du dichtgehalten? Schick das deinem Mitbewohner.“
 
 ## Clips
@@ -113,27 +113,30 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 
 ### Clip 4 (4 s): Auch verknallt
 
-**Was man sieht:** Tim kniet noch vor dem Sofa, hat sich zu Sophie umgedreht und schaut zu ihr hoch. Sophie steht vor ihm (Mantel, keine Jeansjacke), beide werden rot. Jonas ist nicht im Bild. Sophie sagt schüchtern, aber mutig ihren Satz zu ihm herunter. Tim sagt nichts, versteht und grinst breit mit Zahnlücke. Tims Knien passt zum Loop zurück ins Startbild.
+**Was man sieht:** Tim kniet noch vor dem Sofa, hat sich zu Sophie umgedreht und schaut zu ihr hoch. Sophie steht vor ihm (Mantel, keine Jeansjacke), beide werden rot. Jonas ist nicht im Bild. Takt 1 (0 bis 2,5 s): Sophie sagt schüchtern, aber mutig ihren Satz zu ihm herunter. Takt 2 (2,5 bis 4 s): Tim versteht, grinst breit mit Zahnlücke und sagt nur ein lässiges Wort (RP 22.12.2026). Tims Knien passt zum Loop zurück ins Startbild.
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
 | Sophie | I bin auch in di verknallt. | Ich bin auch in dich verknallt. |
+| Tim | Safe. | Safe. |
 
 **Einblendungen (Render):** Kein Endtext. Danach Schnitt zurück aufs Startbild (Loop).
 
-**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 Sophie Mantel, @Image4 Tim master, @Image5 Tim sheet, @Image6 WG-Wohnzimmer · @Audio1 Sophie
+**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 Sophie Mantel, @Image4 Tim master, @Image5 Tim sheet, @Image6 WG-Wohnzimmer · @Audio1 Sophie, @Audio2 Tim
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, warm fairy-light glow, handheld camera feel.
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. Tim is exactly the man from @Image4 and @Image5 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
 Location: the shared-flat living room from @Image6. The camera stands at the sofa and looks away from it: the sofa is behind the camera and never visible. Jonas is not in this shot.
-Tim is on one knee on the right, in profile facing left, looking up. Sophie stands on the left, facing him, both blushing. Sophie, shy but brave, says her line down to Tim, clearly and slowly, stressing "auch". Tim does not speak; he understands and breaks into a huge gap-toothed grin.
+Tim is on one knee on the right, in profile facing left, looking up. Sophie stands on the left, facing him, both blushing. Beat 1 (first 2.5 seconds): Sophie, shy but brave, says her line down to Tim, clearly, stressing "auch". Tim stays silent while she speaks.
+Beat 2 (last 1.5 seconds): Tim breaks into a huge gap-toothed grin and says one cool word.
 Dialogue:
 Sophie (Bavarian accent, shy, warm, clear): "I bin auch in di verknallt."
+Tim (strong Berlin dialect, cool, grinning, short): "Safe."
 VOICES
 Camera: static medium two-shot in profile, Sophie standing, Tim kneeling.
 Sound: quiet room. No music. No on-screen text, no subtitles, no logos.
-Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Tim speaks with the voice from his @Audio reference, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Prüfliste vor dem Render
