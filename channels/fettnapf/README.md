@@ -1,6 +1,6 @@
 # Kanal 2: Fettnapf (Arbeitstitel)
 
-Realistische Kurzfilme (30 bis 45 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Nur Shorts, kein Long-Form.
+Realistische Kurzfilme (30 bis 45 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat („Tims Wochenbericht“, `rueckblicke/`).
 
 Konzept mit Begründungen: Projektdokument „Konzept: Reddit-Storys-Kanal (Fettnäppchen & Plot-Twists)".
 
@@ -14,6 +14,7 @@ Dieser Ordner nutzt dieselben Skripte unter `scripts/` wie Kanal 1 (Stimme, Zeit
 | `cast.md` | Figuren-Ensemble mit Referenzbildern unter `cast/`, roter Napf als Running Gag |
 | `pipeline.yaml` | Takt, Budget, Modelle für Kanal 2 |
 | `style-samples/` | frühere Stilproben (abgelöst durch realistischen Look) |
+| `rueckblicke/RNNN-slug/` | ein Ordner pro Wochenrückblick (`script.md`, `status`) |
 | `videos/FNNN-slug/` | ein Ordner pro Short (`idea.md`, `script.md`, `status`) |
 
 ## Ablauf pro Short
