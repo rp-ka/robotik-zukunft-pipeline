@@ -4,14 +4,14 @@ Stand 22.12.2026, Status `skript-entwurf`, wartet auf Freigabe 2 (RP). Terminvor
 
 - **Idee:** Seit der Sache mit dem Teamchat (F004) muss Tim regelmäßig einen Bericht über seine Fettnäpfchen abgeben. Seine Folien reden alles schön, Sophie erzählt aus dem Off, wie es wirklich war.
 - **Format:** Querformat 16:9, 1920×1080. Die hochkanten Shorts laufen groß auf der Folie, daneben Tims Notizen.
-- **Länge:** rund 8 Minuten mit allen sechs Folgen, davon etwa die Hälfte neu.
+- **Länge:** rund 8 Minuten mit allen sieben Folgen, davon etwa die Hälfte neu. Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
 - **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr acht Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
 - **Tim und Jonas** sprechen nur über vorhandene Töne aus den Shorts: „Safe.“ (F001) und „Krass.“ (F002). Das kostet nichts und wird zum Running Gag.
 - **Quelle:** Frei erfunden, nur eigenes Material.
 
 ## Ablauf
 
-Clips ohne Titelkarte, Standbildfrage und Endtext einsetzen, sonst wirkt es wie eine Playlist.
+Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschneiden, sonst wirkt es wie eine Playlist. F006 und F008 haben nach den Regeln vom 22.12. nur noch Hook-Text über der ersten Szene. Dafür den Render ohne Hook-Text nehmen, weil Tims Folie die Einleitung übernimmt.
 
 ### 0. Einstieg (ca. 15 s)
 
@@ -85,19 +85,32 @@ Clips ohne Titelkarte, Standbildfrage und Endtext einsetzen, sonst wirkt es wie 
 
 > Er hat alle Kisten tragen. Im Hemd. Und i sag's, wie's is: Die Tulpen stehn immer noch bei mir.
 
-### 6. Folie 6: „Probenarbeit“ (ca. 30 s), dann F008 *(nur wenn F008 online ist)*
+### 6. Folie 6: „Sicherheitskonzept Küche“ (ca. 30 s), dann F006 *(nur wenn F006 online ist)*
+
+**Bild:** Fahndungsplakat mit einem Erdbeerjoghurt: „VERMISST“. Darunter eine Liste „Verdächtige“: Sophie, Sophie, Jonas. Jonas ist durchgestrichen, daneben „isst nur Cornflakes“.
+
+> Folie sechs. Inzwischen wohn i in der WG. Und seitdem verschwindet jede Nacht ein Joghurt.
+> Der Tim hat ermittelt. Es gab drei Verdächtige. Zwei davon war i.
+> I mag gar keinen Joghurt. Des hab i ihm auch gsagt. Er hat's notiert, unter „verdächtig“.
+> Und dann hat er eine Kamera aufghängt. Des war sein erster Fehler.
+
+**Clip:** F006 (ca. 20 s)
+
+> Fall gelöst. Der Täter is geständig, aber er kann sich an nix erinnern.
+
+### 7. Folie 7: „Probenarbeit“ (ca. 30 s), dann F008 *(nur wenn F008 online ist)*
 
 **Bild:** Probenplan mit Mittwoch, Freitag, Sonntag. Bei Mittwoch steht in anderer Handschrift „besetzt“.
 
-> Folie sechs. Die wollt er weglassen. I hab sie wieder neitan.
+> Die nächste Folie wollt er weglassen. I hab sie wieder neitan.
 > Der Tim wollt mir was sagen. Und weil er sich net traut hat, hat er's vorher geübt. Mit dem Jonas. In meiner Jacke.
 > Achtet's bitte auf den Mittwoch. Über den Mittwoch reden wir danach.
 
-**Clip:** F008 (ca. 42 s)
+**Clip:** F008 (je nach freigegebener Fassung 22 bis 43 s)
 
 > Ja. Mittwoch war i. Mehr sag i dazu net. Nächste Folie.
 
-### 7. Folie 7: „Technik: läuft“ (ca. 30 s), dann F009 *(nur wenn F009 online ist)*
+### 8. Folie 8: „Technik: läuft“ (ca. 30 s), dann F009 *(nur wenn F009 online ist)*
 
 **Bild:** Ein USB-Stick mit Glücksschwein, daneben zwei Dateien: „countdown.mp4“ und „fuer_sophie.mp4“. Beide sind mit „WICHTIG“ beschriftet.
 
@@ -109,19 +122,22 @@ Clips ohne Titelkarte, Standbildfrage und Endtext einsetzen, sonst wirkt es wie 
 
 > Den Countdown hat bis heut keiner gsehn. Aber die Tante Gabi will des jetzt jedes Jahr so.
 
-### 8. Folie 81: „Fragen?“ (ca. 30 s)
+### 9. Folie 81: „Fragen?“ (ca. 30 s)
 
 **Bild:** Leere weiße Folie, nur „Fragen?“ und riesig „81“ in Napf-Rot. Danach die Abstimmung mit einem Bild pro Folge.
 
-> Und des war die letzte Folie. Nummer einundachtzig. Es waren acht. I hab nachgfragt. Er hat gsagt, einundachtzig wirkt professioneller.
+> Und des war die letzte Folie. Nummer einundachtzig. Es waren neun. I hab nachgfragt. Er hat gsagt, einundachtzig wirkt professioneller.
 > Jetzt seid ihr dran: Was war der Fettnapf des Monats? Schreibt's die Nummer in die Kommentare. Der Sieger kommt nächste Woche auf Folie eins.
 > Und falls euch einer eingfallen is, dem des auch passiert wär: Ihr wisst's, was zu tun is. Aber schaut's vorher, in welchem Chat ihr seid.
 
 **Ton:** Tim „… Safe.“, Folie klickt weg.
 
-## Fassung ohne F008 und F009
+## Bausteine
 
-Sind die beiden bis zum 02.01. nicht online, entfallen Teil 6 und 7. Der Rückblick dauert dann knapp 6 Minuten. In Teil 8 heißt es „Es waren sechs.“
+F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. F009 setzt F008 voraus.
+
+- **Zahl der Folien:** In Teil 9 sagt Sophie die tatsächliche Zahl: neun mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
+- **Nur die vier festen Folgen:** knapp 6 Minuten, Sophie sagt „Es waren sechs.“
 
 ## Produktion
 
@@ -130,7 +146,7 @@ Sind die beiden bis zum 02.01. nicht online, entfallen Teil 6 und 7. Der Rückbl
 | Neue Muse-Clips | keine | 0 $ |
 | Folien und Diagramme | komplett im Render | 0 $ |
 | Bilder für Folien (Muse Image 2) | höchstens 5 | 0,05 $ |
-| Sophies Stimme | rund 3.200 Zeichen, mit Wiederholungen rund 4.200 | im ElevenLabs-Abo |
+| Sophies Stimme | rund 3.600 Zeichen, mit Wiederholungen rund 4.600 | im ElevenLabs-Abo |
 
 Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 81 in F004. Sie bewegen sich ständig leicht: Zoom, Pfeile, Häkchen, Mauszeiger. Kein Standbild länger als 4 Sekunden.
 
@@ -138,7 +154,7 @@ Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 
 
 - **Titel:** „Tims Fettnäpfchen im Dezember: Er hat Folien gemacht. 😬“
 - **Thumbnail-Idee:** Tims eingefrorenes Grinsen neben dem Tortendiagramm „Wer war schuld?“, Text „ICH NICHT.“
-- **Angepinnter Kommentar:** „Fettnapf des Monats? 1 Zug, 2 Duschgel, 3 Teamchat, 4 Umzug, 5 Generalprobe, 6 Beamer“ (ohne F008/F009 nur 1 bis 4)
+- **Angepinnter Kommentar:** „Fettnapf des Monats? 1 Zug, 2 Duschgel, 3 Teamchat, 4 Umzug, 5 Joghurt, 6 Generalprobe, 7 Beamer“ (nur die Folgen, die drin sind)
 - **Beschreibung:** Kapitelmarken je Folge, dann „Frei erfundene Geschichten. Video, Stimmen und Figuren mit KI erstellt.“
 - **KI-Kennzeichnung:** `contains_synthetic_media: true`
 
@@ -146,7 +162,7 @@ Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 
 
 | Check | Ergebnis |
 | --- | --- |
-| Eigenanteil | Etwa die Hälfte neu (rund 3:50 Sprechzeit): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
+| Eigenanteil | Etwa die Hälfte neu (rund 4:13 Sprechzeit): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
 | Leitplanken | Niemand wird bloßgestellt. Sophie zieht Tim auf und mag ihn hörbar. Kein Witz über Dialekt oder Herkunft. |
-| Anschluss | Teil 6 und 7 setzen voraus, dass F008 vor F009 gelaufen ist. |
+| Anschluss | Reihenfolge F006, F008, F009: erst neu in der WG, dann ein Paar, dann Silvester. |
 | Verständlich ohne Vorwissen | Jede Folge wird in zwei Sätzen eingeführt, der Twist aber nicht verraten. |
