@@ -1,4 +1,4 @@
-# F009 Muse-Drehbuch: Der Beamer um Mitternacht (Silvester-Special)
+# F009 Drehbuch: Der Beamer um Mitternacht (Silvester-Special)
 
 Stand 21.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee und Checks: `idea.md`.
 
@@ -9,11 +9,11 @@ Stand 21.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee und C
 - **Stimmen:** Tim `cast/tim/voice.wav`, Sophie Bettina (`cast/sophie/voice_ref.mp3`), Gabi `el_v3_strong_barbel` (Kölsch), Jonas Ole (`chill_try1`).
 - **Hook:** Zitat. **Twist:** Doppelter Boden. **Themenwelt:** Feiern.
 
-## Einstieg: Vorgriff statt Titelkarte (angepasst 22.12.2026 an „Bewegte Titelkarte“, bible.md)
+## Einstieg: Vorgriff
 
-Kein Standbild vor dem Video. Als Special mit 90 s und ruhigem Anfang (Gabi gibt den Stick) bekommt F009 den in `bible.md` vorgesehenen **Vorgriff**: Das Video startet mit 1,5 s aus Einstellung 5, Tims riesiges Zwinker-Gesicht auf der Leinwand, davor drehen sich die Partyhüte zu ihm um. Darüber ab dem ersten Bild der Hook-Text „Mein Video. Vor **40** Leuten.“ (5 Wörter, „40“ in Napf-Rot, oben, nicht auf dem Leinwand-Gesicht), Zoom-Punch, Böller-Knall. Dann harter Schnitt mit Einblendung „90 Minuten vorher“ auf Clip 1. Namensschilder erst ab Clip 1. Kosten: keine, das Material stammt aus Clip 2 und der Leinwand-Einstellung.
+Kein Standbild vor dem Video. Als Special mit 90 s und ruhigem Anfang (Gabi gibt den Stick) beginnt F009 mit einem **Vorgriff**: Das Video startet mit 1,5 s aus Einstellung 5, Tims riesiges Zwinker-Gesicht auf der Leinwand, davor drehen sich die Partyhüte zu ihm um. Darüber ab dem ersten Bild der Hook-Text „Mein Video. Vor **40** Leuten.“ (5 Wörter, „40“ in Napf-Rot, oben, nicht auf dem Leinwand-Gesicht), Zoom-Punch, Böller-Knall. Dann harter Schnitt mit Einblendung „90 Minuten vorher“ auf Clip 1. Namensschilder erst ab Clip 1. Kosten: keine, das Material stammt aus Clip 2 und der Leinwand-Einstellung.
 
-Der Vorgriff verrät den Twist nicht (Sophies Video bleibt geheim). Er ist zugleich der Test, den `bible.md` für später vorsieht: Läuft F009 besser an als die kurzen Folgen, wissen wir mehr.
+Der Vorgriff verrät den Twist nicht (Sophies Video bleibt geheim). Er ist zugleich ein Test: Läuft F009 besser an als die kurzen Folgen, wissen wir, ob ein Vorgriff hilft.
 
 ## Ablauf und Dialog
 
@@ -55,6 +55,7 @@ Tim (strong Berlin dialect, overconfident): "Janz ehrlich? Det wird safe legend�
 VOICES
 Camera: medium two-shot, the screen visible behind them, push-in on the stick in Tim's hand.
 Sound: party chatter, glasses clinking, muffled schlager from another room. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 2 (8 Sek.): Gabis Bad, Tims Selfie-Video
@@ -69,6 +70,7 @@ Tim (strong Berlin dialect, imitating, playful): "Schätzelein, früher war alle
 VOICES
 Camera: handheld selfie framing, Tim's face fills most of the frame.
 Sound: bathroom echo, faint party noise through the door. No music. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 3 (6 Sek.): Flur, Sophies Ankündigung
@@ -83,6 +85,7 @@ Sophie (Bavarian accent, playful, mysterious): "I hob für Mitternacht a no wos 
 VOICES
 Camera: medium two-shot, end on Sophie's wink.
 Sound: party chatter. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 4 (8 Sek.): Der Countdown
@@ -98,6 +101,7 @@ Tim (strong Berlin dialect, triumphant): "Und ... Action!"
 VOICES
 Camera: close two-shot at the laptop, the laptop screen not readable.
 Sound: crowd counting down in the background, laptop click. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 6 (6 Sek.): Gabi
@@ -112,6 +116,7 @@ Tante Gabi (strong Kölsch sing-song, slow, dangerously sweet): "... Schätzelei
 VOICES
 Camera: close-up, slow push-in.
 Sound: party noise fades to awkward silence. No on-screen text, no subtitles, no logos.
+Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 7 (6 Sek.): Tim hinterm Buffet
@@ -126,6 +131,7 @@ Tim (strong Berlin dialect, whispering, defeated): "Det ... is Kunst."
 VOICES
 Camera: low angle from the buffet table, Tim's eyes just above the bowl.
 Sound: awkward silence, one person coughing. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 8a (6 Sek.): Sophie übernimmt
@@ -140,6 +146,7 @@ Sophie (Bavarian accent, calm, confident): "Vertrau mir."
 VOICES
 Camera: medium shot, follow her to the laptop, end on her wink to camera.
 Sound: silent room, the click of the stick. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 8 (8 Sek.): Sophies Selfie-Video (läuft auf der Leinwand)
@@ -154,6 +161,7 @@ Sophie (playfully imitating a deep, cocky voice): "Janz ehrlich? Hemd jeht imma,
 VOICES
 Camera: handheld selfie framing.
 Sound: bathroom echo. No music. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 9 (6 Sek.): Gabi und Tim
@@ -169,6 +177,7 @@ Tim (strong Berlin dialect, relieved): "... Safe."
 VOICES
 Camera: medium two-shot.
 Sound: the whole party laughing. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Clip 10 (5 Sek.): Jonas, null Uhr drei
@@ -183,6 +192,7 @@ Jonas (flat, drawn-out, no dialect): "... Digga. Es is null Uhr drei."
 VOICES
 Camera: close-up, window in the background.
 Sound: party laughter behind him, one last lonely firework pop outside. No on-screen text, no subtitles, no logos.
+Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Prüfliste

@@ -1,128 +1,137 @@
-# F006 Muse-Drehbuch: Der Joghurt-Dieb
+# F006 Drehbuch: Der Joghurt-Dieb
 
-> **Hinweis 22.12.2026:** Diese Langfassung bleibt nur zum Vergleich. Maßgeblich ist `muse_kurz.md`. Wird doch die Langfassung gedreht, gelten statt der Titelkarte, des Standbilds und des Endtexts unten die Regeln „Bewegte Titelkarte“ aus `bible.md`.
+Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag So., 27.12.2026, 18:00
 
-Stand 22.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee: `idea.md`. Spielt **vor** F008: Sophie ist neu in der WG, Tim ist heimlich verknallt, die beiden sind noch nicht zusammen. Terminvorschlag: So., 27.12.2026, 18:00.
+## Überblick
 
-- **Figuren:** Tim, Sophie, Jonas. Höchstens 2 pro Clip.
-- **Neu zu bauen (Muse Image 2, ca. 0,02 $):** Ort `cast/orte/wg_kueche.png` (kleine Altbau-WG-Küche, alter weißer Kühlschrank voller Magnete, Klebezettel, Wäscheständer, Napf auf der Fensterbank). Requisite: billige Webcam mit Panzertape.
-- **Länge:** 6 Clips, 7 + 8 + 5 + 6 + 5 + 4 = **35 s** Muse (Grenze 40 s inkl. Neudreh). Mit Titelkarte, Standbild und Endtext rund 41 s.
-- **Hook:** Geständnis. **Twist:** Die Erzählfigur ist das Problem. **Themenwelt:** WG.
-- **Stimmen:** Tim `cast/tim/voice.wav`, Sophie Bettina, Jonas Ole (`chill_try1`). Kein einzelnes „o“ am Satzende.
+- **Worum es geht:** Tims Joghurt verschwindet jede Nacht, seit Sophie in die WG gezogen ist. Er klebt eine Webcam an den Kühlschrank. Am nächsten Morgen zeigt er Jonas stolz „den Dieb“ auf seinem Handy: Es ist er selbst, schlafwandelnd um 03:12 Uhr.
+- **Wann es spielt:** Sophie ist neu in der WG, Tim ist heimlich in sie verknallt, die beiden sind noch nicht zusammen.
+- **Figuren:** Tim, Sophie, Jonas. Höchstens zwei pro Clip.
+- **Länge:** 4 Muse-Clips, 6 + 5 + 7 + 4 = 22 s. Kein Vorspann, kein Endtext. Fertiges Video rund 22 s.
+- **Kosten:** 22 s × 0,08 $ = 1,76 $ Listenpreis, mit Rabatt 0,88 $. Grenze 25 s inklusive Neudreh. Neuer Ort WG-Küche ca. 0,01 $.
+- **Neu zu bauen (Muse Image 2):** Ort WG-Küche (`cast/orte/wg_kueche.png`): kleine Altbau-Küche, alter weißer Kühlschrank voller Magnete, Fensterbank mit dem roten Napf. Requisite Webcam (`cast/requisiten/webcam.png`): kleine billige Webcam.
+- **Stimmen:** Tim `cast/tim/voice.wav`, Sophie `cast/sophie/voice_ref.mp3` (Bettina), Jonas `cast/jonas/voice_ref.mp3` (Ole, chill_try1).
 
-## Titelkarte (2 s, knallig)
+## Hook, Startbild, Ende
 
-Startbild: Standbild aus Clip 2, Tim klebt mit Panzertape eine Webcam an die Kühlschranktür, Jonas kauend dahinter. Oben weiß mit schwarzer Kontur: „ICH HAB MEINE MITBEWOHNERIN ÜBERWACHT.“ Unten in Napf-Rot auf gelbem Streifen: „WEGEN EINEM JOGHURT.“ Zoom-Punch, Klebeband-Ratsch.
+- **Hook-Text:** „Ich **überwache** meine Mitbewohnerin.“ Ab dem allerersten Bild, 2 bis 2,5 s, oben im Bild über dem Kühlschrank, „überwache“ in Napf-Rot `#E8412C`, kurzer Zoom-Punch. Nicht auf Gesichtern, nicht im Untertitelbereich.
+- **Startbild:** Tim steht schon am Kühlschrank, Panzertape zwischen den Zähnen, die Webcam halb festgeklebt, Blick wie ein Detektiv. Ohne Ton in einer Sekunde verständlich.
+- **Namensschilder:** erst ab 2,5 s („Tim“, „Sophie · neue Mitbewohnerin“), „Jonas“ beim ersten Auftritt in Clip 3.
+- **Ende und Loop:** Sophie schließt den Kühlschrank direkt vor der Webcam, das führt zurück ins Startbild am Kühlschrank. Kein Endtext.
+- **Angepinnter Kommentar:** „Wer war bei euch schon mal der Joghurt-Dieb? Schick das deinem Mitbewohner, der nachts an den Kühlschrank geht.“
+- **Schnittfolge im Render:** Clip 1 → Clip 3 bis ca. 3,0 s → Clip 2 komplett → Clip 3 ab ca. 3,0 s → Clip 4.
 
-## Dialog
+## Clips
 
-| Clip | Figur | Gesprochen (Lautschrift im Prompt) | Untertitel |
-| --- | --- | --- | --- |
-| 1 | Tim | (hält einen leeren Joghurtbecher hoch, zu Sophie) Schon wieder weg! Seit du hier wohnst, fehlt jeden Tag eener. | Schon wieder weg! Seit du hier wohnst, fehlt jeden Tag einer. |
-| 1 | Sophie | (lacht, im Vorbeigehen) Mei, i mog gar koan Joghurt. | Mei, ich mag gar keinen Joghurt. |
-| 2 | Jonas | (kaut, lehnt am Türrahmen) Digga. Das is 'ne Babykamera. | Digga. Das ist 'ne Babykamera. |
-| 2 | Tim | (klebt die Kamera an den Kühlschrank) Det is Beweissicherung, wa. | Das ist Beweissicherung, wa. |
-| 3 | Tim | (morgens, Handy in der Hand, triumphierend zu Sophie off-screen) Jetzt hab ick dich. | Jetzt hab ich dich. |
-| 4 | (Kamera) | Nachtsicht-Aufnahme: Tim schlafwandelt im Unterhemd an den Kühlschrank und isst den Joghurt mit den Fingern. Kein Dialog, nur ein zufriedenes Schmatzen. | – |
-| 5 | Jonas | (schaut Tim über die Schulter aufs Handy) … Krass. Du hast sogar den Deckel abgeleckt. | … Krass. Du hast sogar den Deckel abgeleckt. |
-| 5 | Tim | (bleich) … Wa? | … Wa? |
-| 6 | Sophie | (stellt grinsend einen Joghurt mit Zettel in den Kühlschrank, zwinkert) Vertrau mir. | Vertrau mir. |
+### Clip 1 (6 s): Küche, die Kamera
 
-**Render-Einblendungen:** Namensschilder („Tim“, „Sophie · neue Mitbewohnerin“, „Jonas“) · nach Clip 3 Standbild 2 s „Wer klaut den Joghurt?“ · Clip 4 im Nachtsicht-Look (grün-grau, Rauschen, REC-Punkt, Zeitstempel „03:12“ in Napf-Rot) · in Clip 6 Zettel auf dem Becher als Render-Text „Für heute Nacht. 💤 S.“ · Endtext = Teilen-Einladung „Schick das deinem Mitbewohner, der nachts an den Kühlschrank geht.“ Die Frage „Wer war schon mal der Joghurt-Dieb?“ kommt in den angepinnten Kommentar.
+**Was man sieht:** Helle Küche am Tag. Tim klebt mit Panzertape eine Webcam oben an die Kühlschranktür, ernst wie ein Detektiv, und redet dabei mit Sophie, ohne sie anzusehen. Sophie geht mit einer Kaffeetasse hinter ihm von links nach rechts vorbei, lacht, antwortet über die Schulter und ist wieder weg.
 
-Sprechweise (in jeden Prompt): Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out and mumbling, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Tim | Seit du hier wohnst, fehlt jeden Tag mein Joghurt. | Seit du hier wohnst, fehlt jeden Tag mein Joghurt. |
+| Sophie | Mei, i mog gar koan Joghurt. | Mei, ich mag gar keinen Joghurt. |
 
-## Clip 1 (7 Sek.): WG-Küche, der Vorwurf
+**Einblendungen (Render):** Hook-Text „Ich überwache meine Mitbewohnerin.“ 0 bis 2,5 s, danach Namensschilder „Tim“ und „Sophie · neue Mitbewohnerin“.
+
+**Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Sophie master, @Image4 Sophie sheet, @Image5 WG-Küche, @Image6 Napf, @Image7 Webcam · @Audio1 Tim, @Audio2 Sophie
 
 ```text
-Vertical 9:16 photorealistic sitcom scene, morning light through a small kitchen window, handheld camera feel.
+Vertical 9:16 photorealistic sitcom scene, bright daylight in a small kitchen, handheld camera feel.
 Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). Sophie is exactly the woman from @Image3 and @Image4 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
-Location: the small German shared-flat kitchen from @Image5, old white fridge covered in magnets and sticky notes. The small red enamel bowl from @Image6 on the windowsill.
-Action: Tim stands at the open fridge and accusingly holds up an empty strawberry yogurt cup. Sophie walks past with a coffee mug, laughs it off without stopping.
+Location: the small German shared-flat kitchen from @Image5, old white fridge covered in magnets. The small red enamel bowl from @Image6 stands on the windowsill. Prop: the small cheap webcam from @Image7.
+The clip opens with Tim already standing at the closed fridge, the webcam already pressed against the upper part of the fridge door, a roll of silver duct tape in his hand and one strip of tape between his teeth. He keeps taping the webcam to the fridge door, very serious, like a detective, and talks to Sophie without looking at her.
+Sophie walks behind him from left to right with a coffee mug, does not stop, laughs and answers over her shoulder, then leaves the frame on the right.
 Dialogue:
-Tim (strong Berlin dialect, offended): "Schon wieder weg! Seit du hier wohnst, fehlt jeden Tag eener."
+Tim (strong Berlin dialect, offended, fast): "Seit du hier wohnst, fehlt jeden Tag mein Joghurt."
 Sophie (Bavarian accent, amused, walking past): "Mei, i mog gar koan Joghurt."
 VOICES
-Camera: medium two-shot, Tim in the foreground at the fridge.
-Sound: fridge hum. No music. No on-screen text, no subtitles, no logos.
-```
-
-## Clip 2 (8 Sek.): Die Kamera
-
-```text
-Vertical 9:16 photorealistic sitcom scene, evening kitchen light, handheld camera feel.
-Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker, small silver hoop, gap between his front teeth). Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), eating cereal from the box.
-Location: the shared-flat kitchen from @Image5. Every yogurt cup in the open fridge now has a handwritten name label (no readable text).
-Action: Tim tapes a cheap little webcam to the fridge door with lots of silver duct tape, very serious, like a detective. Jonas leans in the doorway, chewing, watching him.
-Dialogue:
-Jonas (sleepy, flat, chewing, no dialect): "Digga. Das is 'ne Babykamera."
-Tim (strong Berlin dialect, deadly serious): "Det is Beweissicherung, wa."
-VOICES
-Camera: medium shot on Tim taping, Jonas in the doorway behind him.
+Camera: static medium shot from the side of the fridge, Tim in the foreground on the right, Sophie passing in the background.
 Sound: duct tape ripping, fridge hum. No music. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
-## Clip 3 (5 Sek.): Der Triumph
+### Clip 2 (5 s): Die Nachtaufnahme
+
+**Was man sieht:** Die Aufnahme der Webcam in der Nacht, gesehen aus der Kühlschranktür. Dunkle Küche, nur das kalte Kühlschranklicht. Tim im weißen Unterhemd und grauen Boxershorts schlafwandelt: Augen die ganze Zeit zu, beide Arme nach vorn gestreckt. Er öffnet den Kühlschrank, nimmt einen Erdbeerjoghurt, isst ihn selig mit zwei Fingern, leckt den Deckel ab und schlurft mit geschlossenen Augen wieder weg. Läuft im fertigen Video mitten in Clip 3, als Video auf Tims Handy.
+
+**Dialog:** keiner.
+
+**Einblendungen (Render):** Bildschirmfüllend im Look einer Handy-Kamera-App: grünlich-graue Nachtsicht, leichtes Rauschen, REC-Punkt, oben „Kühlschrank-Cam“, unten groß „03:12 Uhr“ in Napf-Rot. Nach 1 s zusätzlich „Tim schläft. 💤“.
+
+**Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 WG-Küche · kein @Audio
 
 ```text
-Vertical 9:16 photorealistic sitcom scene, morning kitchen light, handheld camera feel.
-Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker, small silver hoop, gap between his front teeth).
-Location: the shared-flat kitchen from @Image3, breakfast table.
-Action: Tim slams his phone onto the breakfast table like evidence in court and points at someone off-screen, triumphant grin.
+Vertical 9:16 footage from a cheap security camera that is taped to a fridge door at head height, looking out into a small kitchen at night. Static camera, slightly fisheye, the only light is the cold light from the open fridge.
+Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, small silver hoop in his left ear), wearing a white sleeveless undershirt and grey boxer shorts.
+Location: the same shared-flat kitchen from @Image3, dark, at night.
+Tim is clearly sleepwalking: his eyes stay fully closed the whole time, both arms stretched forward, he shuffles slowly toward the camera. He opens the fridge door (the camera image swings slightly with the door), takes a strawberry yogurt cup, peels off the lid, scoops yogurt with two fingers into his mouth with a blissful sleepy smile, licks the lid clean, and turns away, still with closed eyes.
+Only a contented smacking sound and the fridge hum.
+No music. No on-screen text, no subtitles, no logos, no timestamps.
+No dialogue.
+```
+
+### Clip 3 (7 s): Am nächsten Morgen, Tims Handy
+
+**Was man sieht:** Helle Morgenküche. Tim und Jonas stehen vom ersten Bild an Schulter an Schulter an der Arbeitsplatte, Tim links, Jonas rechts, beide Richtung Kamera. Es gibt genau ein Handy: Tim hält es in der rechten Hand vor der Brust zwischen ihnen, das Display zeigt zu ihnen und ist nie im Bild. Jonas hält eine Müslischale und einen Löffel, kein Handy. Takt 1 (0 bis 3 s): Tim tippt stolz aufs Handy und sagt seinen Satz zu Jonas. Takt 2 (3 bis 5 s): Beide schauen still auf dasselbe Display, Jonas kaut, Tims Grinsen verschwindet, er wird bleich. Takt 3 (5 bis 7 s): Jonas sagt trocken seinen Satz, Tim rührt sich nicht. Niemand wechselt die Position. Im Hintergrund klebt die Webcam am Kühlschrank.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Tim | Kiek ma. Der Dieb. | Guck mal. Der Dieb. |
+| Jonas | Krass. Du hast den Deckel abgeleckt. | Krass. Du hast den Deckel abgeleckt. |
+
+**Einblendungen (Render):** „Am nächsten Morgen“ oben in den ersten 1,5 s. Namensschild „Jonas“. Schnitt: nach Tims „Der Dieb.“ (ca. 3,0 s) läuft Clip 2, danach geht Clip 3 ab ca. 3,0 s weiter.
+
+**Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Jonas master, @Image4 Jonas sheet, @Image5 WG-Küche · @Audio1 Tim, @Audio2 Jonas
+
+```text
+Vertical 9:16 photorealistic sitcom scene, bright morning light in a small kitchen, handheld camera feel.
+Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie). He holds a bowl of cereal and a spoon, no phone.
+Location: the shared-flat kitchen from @Image5, the webcam with silver duct tape visible on the fridge door in the background.
+Tim and Jonas stand shoulder to shoulder at the kitchen counter from the very first frame, both facing the camera, Tim on the left, Jonas on the right. There is exactly one phone in the scene: Tim holds it in his right hand at chest height between the two of them, screen turned toward their faces and away from the camera, so the screen is never visible.
+Beat 1 (first 3 seconds): Tim, proud and smug, taps the phone and says his line, looking at Jonas.
+Beat 2 (seconds 3 to 5): both look down at the same screen in silence, Jonas chewing slowly; Tim's smug grin fades, his face drains to pale, his eyes go wide.
+Beat 3 (last 2 seconds): Jonas, still looking at the screen and chewing, says his line flatly. Tim does not move.
+Neither of them changes position during the clip.
 Dialogue:
-Tim (strong Berlin dialect, triumphant): "Jetzt hab ick dich."
+Tim (strong Berlin dialect, proud, fast): "Kiek ma. Der Dieb."
+Jonas (sleepy, flat, chewing, no dialect, after the silence): "Krass. Du hast den Deckel abgeleckt."
 VOICES
-Camera: low angle from the table, phone in the foreground (screen not readable).
-Sound: phone slap on the table. No music. No on-screen text, no subtitles, no logos.
+Camera: static medium two-shot from the front, both faces fully visible the whole time.
+Sound: kitchen room tone, spoon in the cereal bowl. No music. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out and mumbling, chewing. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
-## Clip 4 (6 Sek.): Die Aufnahme (läuft im Render als Nachtsicht)
+### Clip 4 (4 s): Sophie und die Webcam
+
+**Was man sieht:** Abend, gesehen aus der Webcam an der Kühlschranktür (normale Farben, keine Nachtsicht). Sophie öffnet den Kühlschrank, stellt einen einzelnen Erdbeerjoghurt mit gelbem Klebezettel hinein, beugt sich zur Webcam, schaut direkt in die Linse, zwinkert, sagt ihren Satz und schließt die Tür. Die zufallende Tür beendet das Bild.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Sophie | Vertrau mir. | Vertrau mir. |
+
+**Einblendungen (Render):** Auf dem Zettel als Render-Text: „Für heute Nacht. S.“ Kein Endtext.
+
+**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 WG-Küche, @Image4 Webcam · @Audio1 Sophie
 
 ```text
-Vertical 9:16 photorealistic footage from a cheap fixed security camera mounted on a fridge door, night, very dark kitchen, only the fridge light.
-Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, small silver hoop in his left ear), wearing a white sleeveless undershirt and boxer shorts, eyes half closed, sleepwalking.
-Location: the shared-flat kitchen from @Image3 at night.
-Action: Tim shuffles toward the camera, opens the fridge, takes a strawberry yogurt, peels off the lid, eats it with his fingers with a blissful sleepy smile, licks the lid clean, and shuffles away.
-No dialogue, only a contented smacking sound.
-Camera: static, slightly fisheye, high angle from the fridge door.
-Sound: fridge hum, smacking. No music. No on-screen text, no subtitles, no logos.
-```
-
-## Clip 5 (5 Sek.): Die Erkenntnis
-
-```text
-Vertical 9:16 photorealistic sitcom scene, morning kitchen light, handheld camera feel.
-Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker, small silver hoop, gap between his front teeth). Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), chewing.
-Location: the shared-flat kitchen from @Image5.
-Action: Tim stares at his phone, his triumphant face draining to pale. Jonas looks over his shoulder at the screen, chewing slowly.
+Vertical 9:16 photorealistic sitcom scene, warm evening light in a small kitchen.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
+Location: the shared-flat kitchen from @Image3. The webcam from @Image4 is taped to the fridge door at head height.
+The camera is the taped webcam itself, looking out from the fridge door. Sophie opens the fridge, places a single strawberry yogurt cup with a small yellow sticky note on it inside, then leans toward the webcam, looks straight into the lens, winks and says her line, and closes the fridge door, which ends the shot.
 Dialogue:
-Jonas (sleepy, drawn-out, no dialect): "... Krass. Du hast sogar den Deckel abgeleckt."
-Tim (strong Berlin dialect, tiny voice): "... Wa?"
+Sophie (Bavarian accent, teasing, warm, close to the lens): "Vertrau mir."
 VOICES
-Camera: tight two-shot, phone screen not readable.
-Sound: fridge hum. No music. No on-screen text, no subtitles, no logos.
+Camera: static, slightly fisheye, the webcam's point of view, normal daylight colors (not night vision).
+Sound: fridge hum, fridge door closing at the end. No music. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
-## Clip 6 (4 Sek.): Sophie
+## Prüfliste vor dem Render
 
-```text
-Vertical 9:16 photorealistic sitcom scene, evening kitchen light, handheld camera feel.
-Sophie is exactly the woman from @Image1 and @Image2 (long glossy honey-blonde waves, off-the-shoulder cream knit top, denim jacket with enamel pins).
-Location: the shared-flat kitchen from @Image3, the webcam with duct tape still on the fridge door.
-Action: Sophie puts a single strawberry yogurt with a small sticky note into the fridge, closes the door, looks straight into the taped webcam and winks.
-Dialogue:
-Sophie (Bavarian accent, teasing, warm): "Vertrau mir."
-VOICES
-Camera: medium close-up, then her wink directly into the lens.
-Sound: fridge door closing. No music. No on-screen text, no subtitles, no logos.
-```
-
-## Prüfliste
-
-- Tim in Clip 4 im Unterhemd (Pointe), sonst Standardoutfit; Sophie und Jonas wie Referenz.
-- Napf in Clip 1 sichtbar, keine lesbare Schrift auf Zetteln und Bechern (Text nur im Render).
-- Leitplanke: kein Ekel als Selbstzweck (nur Joghurt mit Fingern), niemand wird bloßgestellt, warmes Ende.
-
-## Kosten (Schätzung)
-
-35 s × 0,08 $ = 2,80 $ Listenpreis, mit Rabatt 1,40 $. Bilder ca. 0,02 $. Neudreh höchstens 5 s.
+- Tim in Clip 1 und 3 in Windjacke, in Clip 2 im Unterhemd. Sophie und Jonas wie Referenz.
+- Nur ein Handy in Clip 3 (Tims), Display nie im Bild.
+- Nachtaufnahme und Clip 4 aus derselben Webcam-Perspektive, damit klar ist: Das ist Tims Kamera.
+- Napf in Clip 1 auf der Fensterbank sichtbar. Alle Schrift kommt aus dem Render, nie von Muse.
+- Leitplanke: kein Ekel als Selbstzweck (nur Joghurt mit Fingern), warmes Ende.
+- Zusätzlich für den Wochenrückblick einen Render ohne Hook-Text ausgeben (`render_ohne_hook.mp4`).
