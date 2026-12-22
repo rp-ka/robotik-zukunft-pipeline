@@ -246,3 +246,7 @@ Jonas speaks with the voice from his @Audio reference, standard German without a
 ## Kosten (Schätzung)
 
 74 s × 0,08 $ = 5,92 $ Listenpreis, mit Rabatt 2,96 $. Bilder ca. 0,04 $. Mit Nachdreh-Puffer höchstens 7,50 $ Listenpreis.
+
+## Hinweis 22.12.2026
+
+Läuft nicht mehr als Short (RP: zu lang). Das Drehbuch bleibt als Material für den Wochenrückblick R001. Die Befunde aus Review-Runde 2 zu F009 sind deshalb hier nicht mehr eingearbeitet; maßgeblich für die Beamer-Szene ist das Rückblick-Skript.

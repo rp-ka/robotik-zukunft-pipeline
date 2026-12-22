@@ -15,6 +15,8 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag J
 
 ## Hook, Startbild, Ende
 
+- **Zeitangaben:** keine nötig, alle Clips spielen ohne Zeitsprung direkt hintereinander.
+
 - **Hook-Text:** „Meine **Chefin** will unser WG-Zimmer.“ Ab dem allerersten Bild, 2 bis 2,5 s, oben links, „Chefin“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Bergers Gesicht. Sagt sofort, worum es geht, und verrät den Twist nicht.
 - **Startbild:** mitten im Casting. Tim sitzt lässig mit Klemmbrett auf der Sofalehne, Berger steht steif davor, die Braue schon leicht oben.
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Dr. Berger · Tims Chefin“), nach dem Twist wechselt es auf „Dr. Berger · Eigentümerin“.
@@ -48,7 +50,7 @@ Tim (strong Berlin dialect, overly casual, fast, enjoying that his boss is the o
 Dr. Berger (flat, strong Swabian dialect): "Interessant."
 VOICES
 Camera: static medium two-shot from the front, both faces visible.
-Sound: room tone. No music. No on-screen text, no subtitles, no logos.
+Sound: room tone. No music. No on-screen text, no subtitles, no logos, no readable writing on the clipboard or the letter.
 Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Dr. Berger speaks calmly and precisely with the voice and accent from her @Audio reference, with a strong, clearly audible Swabian German dialect. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
@@ -61,7 +63,7 @@ Tim speaks with the voice from his @Audio reference, fast, with a strong, clearl
 | Sophie | Du, der Vermieter hot's Haus verkauft. | Du, der Vermieter hat's Haus verkauft. |
 | Tim | Später. | Später. |
 
-**Einblendungen (Render):** Namensschild „Sophie“.
+**Einblendungen (Render):** Namensschild „Sophie · Mitbewohnerin“.
 
 **Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 Tim master, @Image4 Tim sheet, @Image5 WG-Wohnzimmer, @Image6 Klemmbrett · @Audio1 Sophie, @Audio2 Tim
 
@@ -69,13 +71,13 @@ Tim speaks with the voice from his @Audio reference, fast, with a strong, clearl
 Vertical 9:16 photorealistic sitcom scene, afternoon daylight, handheld camera feel.
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open). Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
 Location: the shared-flat living room from @Image5.
-Tim sits on the sofa armrest with the clipboard from @Image6, looking off-screen to the right at a visitor who is not in this shot. In the first second Sophie steps in from the left and stops directly behind the sofa, an opened letter in her left hand, and reads from it in a low, casual voice, not worried. Tim waves her off with his right hand without turning his head; his eyes stay off-screen right. Only Sophie and Tim are in this shot.
+Tim sits on the sofa armrest, the clipboard from @Image6 in his left hand resting on his knee, a pen in his right hand, looking off-screen to the right at a visitor who is not in this shot. In the first second Sophie steps in from the left and stops directly behind the sofa, an opened letter in her left hand, and reads from it in a low, casual voice, not worried. Tim waves her off with his right hand, still holding the pen, without turning his head; his eyes stay off-screen right. Only Sophie and Tim are in this shot.
 Dialogue:
 Sophie (Bavarian accent, in a low voice, casual, reading from the letter): "Du, der Vermieter hot's Haus verkauft."
 Tim (strong Berlin dialect, quick, dismissive, still looking off-screen): "Später."
 VOICES
 Camera: close two-shot, Sophie's face just above Tim's shoulder.
-Sound: room tone. No music. No on-screen text, no subtitles, no logos.
+Sound: room tone. No music. No on-screen text, no subtitles, no logos, no readable writing on the clipboard or the letter.
 Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
@@ -87,22 +89,22 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 | --- | --- | --- |
 | Berger | I bin die neue Eigentümerin, Herr Okafor. Und i hab Ahnung. | Ich bin die neue Eigentümerin, Herr Okafor. Und ich hab Ahnung. |
 
-**Einblendungen (Render):** „EIGENTÜMERIN.“ in Napf-Rot, Namensschild wechselt auf „Dr. Berger · Eigentümerin“. Schlüsselklimpern betonen.
+**Einblendungen (Render):** „EIGENTÜMERIN.“ in Napf-Rot und das neue Schild „Dr. Berger · Eigentümerin“ erst ab dem gesprochenen Wort „Eigentümerin“. Schlüsselklimpern betonen.
 
 **Referenzen für Muse:** @Image1 Berger master, @Image2 Berger sheet, @Image3 WG-Wohnzimmer, @Image4 Schlüsselbund · @Audio1 Berger
 
 ```text
 Vertical 9:16 photorealistic sitcom scene, afternoon daylight, handheld camera feel.
 Dr. Berger is exactly the woman from @Image1 and @Image2 (sleek chin-length silver bob, red cat-eye glasses on a thin beaded chain, black turtleneck, small silver alpaca brooch on the collar).
-She carries the same small plain black leather handbag with a short handle, hanging from her left forearm.
+She carries a small plain black leather handbag with a short handle, hanging from her left forearm.
 Location: the shared-flat living room from @Image3; she stands on the right, looking toward the sofa off-screen left. Only Dr. Berger is in this shot; the man she talks to is off-screen left and not visible.
-Beat 1 (first 2 seconds): she pulls the heavy old bunch of keys from @Image4 out of her handbag and lets it jingle once at eye height.
-Beat 2 (seconds 2 to 6): she says her line with a tiny satisfied smile. Her glasses stay on.
+Beat 1 (first 2 seconds): she pulls the heavy old bunch of keys from @Image4 out of her handbag with her right hand and lets it jingle once at eye height.
+Beat 2 (seconds 2 to 6): she says her line with a tiny satisfied smile, still holding the keys up in her right hand. Her glasses stay on.
 Dialogue:
-Dr. Berger (calm, precise, strong Swabian dialect): "I bin die neue Eigentümerin, Herr Okafor. Und i hab Ahnung."
+Dr. Berger (calm, precise, strong Swabian dialect, stressing "Eigentümerin"): "I bin die neue Eigentümerin, Herr Okafor. Und i hab Ahnung."
 VOICES
 Camera: slow push-in from medium shot to close-up on her face.
-Sound: keys jingling, then silence. No music. No on-screen text, no subtitles, no logos.
+Sound: keys jingling, then silence. No music. No on-screen text, no subtitles, no logos, no readable writing on the clipboard or the letter.
 Dr. Berger speaks calmly and precisely with the voice and accent from her @Audio reference, with a strong, clearly audible Swabian German dialect. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
@@ -122,12 +124,12 @@ Dr. Berger speaks calmly and precisely with the voice and accent from her @Audio
 Vertical 9:16 photorealistic sitcom scene, afternoon daylight, handheld camera feel.
 Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). Sophie is exactly the woman from @Image3 and @Image4 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
 Location: the shared-flat living room from @Image5.
-Tim sits on the sofa armrest in the foreground, Sophie stands behind the sofa in the background, both looking off-screen right. Tim slowly pulls the clipboard from @Image6 up in front of his chest like a shield and says his line with a forced smile, voice cracking. Behind him Sophie, the letter in her left hand, silently presses her right hand over her mouth, eyes wide. Sophie does not speak. Only Tim and Sophie are in this shot.
+Tim sits on the sofa armrest in the foreground, Sophie stands behind the sofa in the background, both looking off-screen right. Tim, a pen in his right hand, slowly pulls the clipboard from @Image6 up in front of his chest like a shield with his left hand, his mouth and face fully visible above it, and says his line with a forced smile, voice cracking. Behind him Sophie, the letter in her left hand, silently presses her right hand over her mouth, eyes wide. Sophie does not speak. Only Tim and Sophie are in this shot.
 Dialogue:
 Tim (strong Berlin dialect, voice cracking, too high): "... Nächste Bewerberin?"
 VOICES
 Camera: static medium shot, Tim sharp in the foreground, Sophie slightly soft behind him.
-Sound: room tone. No music. No on-screen text, no subtitles, no logos.
+Sound: room tone. No music. No on-screen text, no subtitles, no logos, no readable writing on the clipboard or the letter.
 Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 

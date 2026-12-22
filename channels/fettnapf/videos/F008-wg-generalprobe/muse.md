@@ -22,19 +22,19 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 - **Hook-Text:** „Liebesgeständnis-Probe. Jonas spielt **Sophie**.“ (4 Wörter) Ab dem allerersten Bild, 2 bis 2,5 s, oben über dem Sofa, „Sophie“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Jonas' Gesicht.
 - **Startbild:** Tim kniet schon auf einem Knie und hält Jonas' Hand, Jonas mit Perücke kaut gelangweilt. Ohne Anlauf.
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Jonas · spielt Sophie“), „Sophie · die echte“ in Clip 2.
-- **Ende und Loop:** Sophies „I bin aa in di verknallt.“ antwortet auf Tims ersten Satz „Ick bin in dich verknallt.“; danach Schnitt zurück aufs Startbild. Kein Endtext.
+- **Ende und Loop:** Sophies „I bin auch in di verknallt.“ antwortet auf Tims ersten Satz „Ick bin in dich verknallt.“; danach Schnitt zurück aufs Startbild. Kein Endtext.
 - **Angepinnter Kommentar:** „Hättest du dichtgehalten? Schick das deinem Mitbewohner.“
 
 ## Clips
 
 ### Clip 1 (7 s): Die Probe
 
-**Was man sieht:** Wohnzimmer am Abend, Lichterkette. Vom ersten Bild an sitzt Jonas lümmelnd auf dem Sofa, kaut, das Handy in der linken Hand, verkleidet mit Sophies Jeansjacke und einer schiefen blonden Perücke, sein Schnauzer gut sichtbar. Tim kniet bereits auf einem Knie rechts neben Jonas' Knien, im Profil nach links, und hält Jonas' rechte Hand mit beiden Händen, feierlich und nervös. Beide Gesichter sind gut zu sehen. Niemand wechselt die Position. Tim sagt sein Geständnis zu Jonas hoch. Jonas schaut gelangweilt vom Handy auf und sagt nur ein Wort.
+**Was man sieht:** Wohnzimmer am Abend, Lichterkette. Vom ersten Bild an sitzt Jonas lümmelnd auf dem Sofa, kaut, das Handy in der linken Hand, verkleidet mit Sophies Jeansjacke und einer schiefen blonden Perücke, sein Schnauzer gut sichtbar. Tim kniet bereits auf einem Knie rechts neben Jonas' Knien, im Profil nach links, und hält Jonas' rechte Hand mit beiden Händen, feierlich und nervös. Beide Gesichter sind gut zu sehen. Niemand wechselt die Position. Tim sagt sein Geständnis zu Jonas hoch. Jonas schaut gelangweilt vom Handy auf und antwortet trocken. „Zum zweiten Mal heute“ klingt erst nach Tims Wiederholung und ist das Setup für den Twist: Jonas übt heute auch mit Sophie.
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
 | Tim | Sophie … ick bin in dich verknallt. | Sophie … ich bin in dich verknallt. |
-| Jonas | Digga. Lauter. | Digga. Lauter. |
+| Jonas | Digga. Zum zweiten Mal heute. | Digga. Zum zweiten Mal heute. |
 
 **Einblendungen (Render):** Hook-Text „Liebesgeständnis-Probe. Jonas spielt Sophie.“ 0 bis 2,5 s, danach Namensschilder „Tim“ und „Jonas · spielt Sophie“.
 
@@ -43,12 +43,12 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 ```text
 Vertical 9:16 photorealistic sitcom scene, warm evening light from a string of fairy lights, handheld camera feel.
 Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). Jonas is exactly the young man from @Image3 and @Image4 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), dressed as in @Image5: a cropped denim jacket covered in enamel pins worn open over his grey hoodie and a cheap, crooked honey-blonde wig over his beanie, his thin wispy moustache clearly visible.
-Location: the shared-flat living room from @Image6, worn green sofa on the left, the apartment front door in the back right. The small red enamel bowl from @Image7 on the coffee table.
+Location: the shared-flat living room from @Image6, worn green sofa on the left, the apartment front door, closed, in the back right. The small red enamel bowl from @Image7 on the coffee table.
 From the very first frame: Jonas sits slouched on the sofa, chewing, holding his phone in his left hand. Tim already kneels on one knee to the right of Jonas' knees, in profile facing left, both faces clearly visible, holding Jonas' right hand in both of his hands, solemn and nervous. Only Tim and Jonas are in this shot. Nobody changes position during the clip.
-Tim says his confession looking up at Jonas. Jonas glances up from his phone, completely bored, and says one word, like a tired theatre director.
+Tim says his confession looking up at Jonas. Jonas glances up from his phone, completely bored, and answers flatly, like someone who has heard this before.
 Dialogue:
 Tim (strong Berlin dialect, solemn, nervous): "Sophie ... ick bin in dich verknallt."
-Jonas (sleepy, flat, chewing, no dialect): "Digga. Lauter."
+Jonas (sleepy, flat, chewing, no dialect): "Digga. Zum zweiten Mal heute."
 VOICES
 Camera: static wide-medium shot so the whole absurd picture reads at once, the front door visible in the back right.
 Sound: quiet living room. No music. No on-screen text, no subtitles, no logos.
@@ -76,7 +76,7 @@ Dialogue:
 Sophie (Bavarian accent, quiet, stunned): "... Oh."
 VOICES
 Camera: medium shot from the sofa side, low angle as the oranges roll toward the lens.
-Sound: door creak, oranges thumping on the floor. No music. No on-screen text, no subtitles, no logos.
+Sound: oranges thumping on the floor. No music. No on-screen text, no subtitles, no logos.
 Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
 ```
 
@@ -98,7 +98,10 @@ Vertical 9:16 photorealistic sitcom scene, warm evening light, handheld camera f
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. Her hands are empty. Jonas is exactly the young man from @Image4 and @Image5 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie), dressed as in @Image6: a cropped denim jacket covered in enamel pins worn open over his grey hoodie and a cheap, crooked honey-blonde wig over his beanie, his thin wispy moustache clearly visible.
 Location: the shared-flat living room from @Image7.
 The camera is the point of view of a man kneeling directly in front of the sofa, looking slightly up; he is never visible, no hands in frame. Only Jonas and Sophie are in this shot.
-Jonas sits on the sofa. Sophie steps into frame from the right and stands next to the sofa. She ignores the camera and looks straight at Jonas, outraged and embarrassed, and says her line to him. Jonas slowly pulls the blonde wig off his head, sighs deeply, holds the wig in his lap and answers.
+Jonas sits on the sofa, his phone lying next to him on the sofa.
+Beat 1 (first 3 seconds): Sophie steps into frame from the right, stands next to the sofa, ignores the camera, looks straight at Jonas, outraged and embarrassed, and says her line to him.
+Beat 2 (seconds 3 to 5): Jonas slowly pulls the blonde wig off his head, his beanie stays on, sighs deeply and holds the wig in his lap.
+Beat 3 (last 2 seconds): Jonas answers, stressing "beiden".
 Dialogue:
 Sophie (Bavarian accent, outraged, to Jonas, stressing "mir"): "Jonas! Du übst doch mit mir!"
 Jonas (sleepy, drawn-out, no dialect, tired): "Digga. Ich üb mit euch beiden."
@@ -114,7 +117,7 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
-| Sophie | I bin aa in di verknallt. | Ich bin auch in dich verknallt. |
+| Sophie | I bin auch in di verknallt. | Ich bin auch in dich verknallt. |
 
 **Einblendungen (Render):** Kein Endtext. Danach Schnitt zurück aufs Startbild (Loop).
 
@@ -123,14 +126,14 @@ Sophie speaks with the voice and accent from her @Audio reference, warm, with a 
 ```text
 Vertical 9:16 photorealistic sitcom scene, warm fairy-light glow, handheld camera feel.
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top). She wears the long camel coat from @Image3, worn open over her top. She does not wear a denim jacket. Tim is exactly the man from @Image4 and @Image5 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth).
-Location: the shared-flat living room from @Image6, in front of the sofa. Jonas is not in this shot.
-Tim is still on one knee in front of the sofa but has turned around toward Sophie and looks up at her. Sophie stands in front of him, both blushing. Sophie, shy but brave, says her line down to Tim, clearly and slowly. Tim does not speak; he understands and breaks into a huge gap-toothed grin.
+Location: the shared-flat living room from @Image6. The camera stands at the sofa and looks away from it: the sofa is behind the camera and never visible. Jonas is not in this shot.
+Tim is on one knee on the right, in profile facing left, looking up. Sophie stands on the left, facing him, both blushing. Sophie, shy but brave, says her line down to Tim, clearly and slowly, stressing "auch". Tim does not speak; he understands and breaks into a huge gap-toothed grin.
 Dialogue:
-Sophie (Bavarian accent, shy, warm, clear): "I bin aa in di verknallt."
+Sophie (Bavarian accent, shy, warm, clear): "I bin auch in di verknallt."
 VOICES
 Camera: static medium two-shot in profile, Sophie standing, Tim kneeling.
 Sound: quiet room. No music. No on-screen text, no subtitles, no logos.
-Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German. Fast pacing, no pauses between lines.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
 ## Prüfliste vor dem Render
