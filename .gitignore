@@ -13,3 +13,6 @@ videos/*/thumb_*.png
 videos/*/render/
 videos/*/thumbnails/
 channels/*/videos/**/*.mp4
+# Nereo-Test: Clips, Auftragsnotizen und Vergleiche bleiben lokal, nur der Plan liegt im Repo
+channels/fettnapf/tests/nereo/*
+!channels/fettnapf/tests/nereo/README.md
