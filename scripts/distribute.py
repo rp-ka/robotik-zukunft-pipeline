@@ -33,10 +33,17 @@ Plattformen:
              TIKTOK_DIRECT_POST=1 direkt öffentlich. Token: secrets/tiktok_token.json
              (scripts/social_auth.py tiktok). Ohne Token bleibt es beim Paket.
 
+Kanal 2 (Fettnapf): Der Videopfad unter channels/fettnapf/videos/ genügt. Dort ist das
+Video selbst der Short, shorts.json entfällt: Datei, Titel und Text kommen aus metadata.json
+(optional "social": {"caption": …, "hashtags": […]}). YouTube läuft dort über publish.py,
+hier nur Instagram und TikTok, mit eigenen Tokens (social_auth.py … --channel fettnapf).
+Verteilt wird ab Status `hochgeladen`, denn die Freigabe liegt dann schon vor.
+
 Aufrufe:
   python scripts/distribute.py videos/001-roboterhaende --dry-run
   python scripts/distribute.py videos/001-roboterhaende --prepare-only
   python scripts/distribute.py videos/001-roboterhaende --platform instagram
+  python scripts/distribute.py channels/fettnapf/videos/F001-zug-telefonat --platform instagram
 """
 import argparse
 import datetime
@@ -88,12 +95,44 @@ def probe(path):
             "width": stream.get("width"), "height": stream.get("height")}
 
 
+def is_fettnapf(video):
+    return (ROOT / "channels" / "fettnapf") in video.parents
+
+
+def fettnapf_shorts(video):
+    """Baut den Short-Eintrag aus metadata.json (ein Fettnapf-Video = ein Short)."""
+    meta_path = video / "metadata.json"
+    if not meta_path.exists():
+        raise SystemExit(f"{meta_path} fehlt.")
+    meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    # Beschreibung = Textabsätze, Hashtag-Zeile, Hinweistext mit "mit KI erstellt"
+    paragraphs = [p.strip() for p in meta["description"].split("\n\n") if p.strip()]
+    notes = [p for p in paragraphs if "mit KI erstellt" in p]
+    if not notes:
+        raise SystemExit("Hinweistext („… mit KI erstellt.“) fehlt in der Beschreibung von metadata.json.")
+    tag_lines = [p for p in paragraphs if all(w.startswith("#") for w in p.split())]
+    hook = meta["title"].replace("#shorts", "").replace("#Shorts", "").strip()
+    text = [p for p in paragraphs if p not in notes and p not in tag_lines]
+    social = meta.get("social", {})
+    tags = social.get("hashtags") or [w for line in tag_lines for w in line.split()]
+    return [{
+        "id": video.name.split("-")[0],
+        "file": meta.get("video", "render.mp4"),
+        "title": hook,
+        "caption": social.get("caption") or "\n\n".join([hook] + text),
+        "hashtags": [t for t in tags if t.lstrip("#").lower() != "shorts"],
+        "ai_note": notes[0],
+        "contains_synthetic_media": True,   # Kanal 2: immer realistische KI-Personen
+    }]
+
+
 def caption_for(platform, short):
     tags = [t.lstrip("#").replace(" ", "") for t in short.get("hashtags", [])]
     if platform == "youtube" and "Shorts" not in tags:
         tags = ["Shorts"] + tags
     tags = tags[: HASHTAG_MAX[platform]]
-    parts = [short.get("caption", "").strip(), " ".join(f"#{t}" for t in tags), AI_NOTE_SHORT]
+    parts = [short.get("caption", "").strip(), " ".join(f"#{t}" for t in tags),
+             short.get("ai_note", AI_NOTE_SHORT)]
     text = "\n\n".join(p for p in parts if p)
     if len(text) > CAPTION_MAX[platform]:
         raise SystemExit(f"{short['id']}: Beschreibung für {platform} zu lang ({len(text)} Zeichen).")
@@ -183,8 +222,10 @@ def upload_instagram(short, media, caption):
     token, ig_id, host = auth
     version = os.environ.get("INSTAGRAM_GRAPH_VERSION", "v27.0")
     api = f"https://{host}/{version}"
-    container = http_json("POST", f"{api}/{ig_id}/media", token, {
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"})
+    params = {"media_type": "REELS", "upload_type": "resumable", "caption": caption, "share_to_feed": "true"}
+    if short.get("contains_synthetic_media"):
+        params["is_ai_generated"] = "true"   # Label „KI-Info“; ohne Label empfiehlt Instagram das Reel nicht
+    container = http_json("POST", f"{api}/{ig_id}/media", token, params)
     cid = container["id"]
     size = media.stat().st_size
     upload_uri = container.get("uri") or f"https://rupload.facebook.com/ig-api-upload/{version}/{cid}"
@@ -277,15 +318,26 @@ def main():
 
     video = pathlib.Path(args.video)
     video = video if video.is_absolute() else (ROOT / video).resolve()
-    shorts_file = video / "shorts" / "shorts.json"
-    if not shorts_file.exists():
-        raise SystemExit(f"{shorts_file} fehlt.")
-    shorts = json.loads(shorts_file.read_text(encoding="utf-8"))
-    mark_real_clips(video, shorts)
+    fettnapf = is_fettnapf(video)
+    import social_auth
+    social_auth.set_channel("fettnapf" if fettnapf else "maschinenmorgen")
+    if fettnapf:
+        if "youtube" in (args.platform or []):
+            raise SystemExit("Fettnapf geht über scripts/publish.py auf YouTube, hier nur Instagram und TikTok.")
+        shorts = fettnapf_shorts(video)
+        media_dir = video
+    else:
+        shorts_file = video / "shorts" / "shorts.json"
+        if not shorts_file.exists():
+            raise SystemExit(f"{shorts_file} fehlt.")
+        shorts = json.loads(shorts_file.read_text(encoding="utf-8"))
+        mark_real_clips(video, shorts)
+        media_dir = video / "shorts"
     status = (video / "status").read_text(encoding="utf-8").strip() if (video / "status").exists() else ""
-    platforms = args.platform or list(PLATFORMS)
+    platforms = args.platform or [p for p in PLATFORMS if not (fettnapf and p == "youtube")]
     uploading = not (args.dry_run or args.prepare_only)
-    if uploading and status not in ("freigegeben", "verteilt"):
+    released = ("freigegeben", "verteilt") + (("hochgeladen",) if fettnapf else ())
+    if uploading and status not in released:
         raise SystemExit(f"Status ist '{status}'. Verteilt wird erst nach Freigabe 3 (Status 'freigegeben').")
 
     log_path = video / "distribute" / "distribute.json"
@@ -294,7 +346,7 @@ def main():
         load_env()
 
     for short in shorts:
-        media_src = video / "shorts" / short["file"]
+        media_src = media_dir / short["file"]
         info = probe(media_src) if media_src.exists() else None
         for platform in platforms:
             key = f"{short['id']}:{platform}"
@@ -341,7 +393,9 @@ def main():
                     print(f"  TikTok: veröffentlicht ({result['tiktok_status']})")
                 elif result:
                     entry.update(result, status="Entwurf in TikTok")
-                    print("  TikTok: als Entwurf im TikTok-Postfach, in der App mit einem Tipp veröffentlichen")
+                    print("  TikTok: als Entwurf im TikTok-Postfach, in der App veröffentlichen.")
+                    print(f"  Der Entwurf enthält keinen Text. Aus {out / (short['id'] + '_caption.txt')} einfügen"
+                          + (" und „KI-generierter Inhalt“ einschalten." if short.get("contains_synthetic_media") else "."))
                 else:
                     entry["status"] = "von Hand hochladen"
                     print(f"  TikTok: Paket in {out}, in der App hochladen (kein Token, siehe social_auth.py)")

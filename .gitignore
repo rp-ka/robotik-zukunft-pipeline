@@ -12,3 +12,4 @@ videos/*/thumb_*.png
 .DS_Store
 videos/*/render/
 videos/*/thumbnails/
+channels/*/videos/**/*.mp4

@@ -8,6 +8,9 @@ Tokens liegen in secrets/ (gitignored) und werden nie ausgegeben.
                                             braucht TIKTOK_CLIENT_KEY und TIKTOK_CLIENT_SECRET
   python scripts/social_auth.py status      zeigt, welche Kanäle verbunden sind
 
+Kanal 2 (Fettnapf): --channel fettnapf anhängen. Die Tokens liegen dann getrennt in
+secrets/instagram_token_fettnapf.json und secrets/tiktok_token_fettnapf.json.
+
 Instagram-Tokens gelten 60 Tage und werden ab 7 Tagen Alter bei jedem Lauf verlängert.
 TikTok-Zugriffstokens gelten 24 Stunden und werden über das Refresh-Token (365 Tage) erneuert.
 """
@@ -29,10 +32,27 @@ import webbrowser
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SECRETS = ROOT / "secrets"
-IG_FILE = SECRETS / "instagram_token.json"
-TT_FILE = SECRETS / "tiktok_token.json"
+CHANNELS = ("maschinenmorgen", "fettnapf")
+CHANNEL = "maschinenmorgen"
 TT_REDIRECT = os.environ.get("TIKTOK_REDIRECT_URI", "http://localhost:8765/callback/")
 TT_SCOPES = "user.info.basic,video.upload,video.publish"
+
+
+def _is_main():
+    return CHANNEL == "maschinenmorgen"
+
+
+def set_channel(name):
+    """Legt fest, für welchen Kanal Tokens gelesen und gespeichert werden."""
+    global CHANNEL
+    if name not in CHANNELS:
+        raise SystemExit(f"Unbekannter Kanal '{name}'. Möglich: {', '.join(CHANNELS)}")
+    CHANNEL = name
+
+
+def token_file(platform):
+    suffix = "" if _is_main() else f"_{CHANNEL}"
+    return SECRETS / f"{platform}_token{suffix}.json"
 
 
 def _env():
@@ -69,23 +89,24 @@ def instagram_token():
     host ist graph.instagram.com (Instagram-Login-Token, 60 Tage, wird ab 7 Tagen Alter
     verlängert) oder graph.facebook.com (Unified Login / Systemnutzer-Token, läuft nicht ab).
     """
-    if IG_FILE.exists():
-        data = json.loads(IG_FILE.read_text(encoding="utf-8"))
-    elif os.environ.get("INSTAGRAM_ACCESS_TOKEN"):
+    ig_file = token_file("instagram")
+    if ig_file.exists():
+        data = json.loads(ig_file.read_text(encoding="utf-8"))
+    elif _is_main() and os.environ.get("INSTAGRAM_ACCESS_TOKEN"):  # .env gilt nur für Kanal 1
         data = {"access_token": os.environ["INSTAGRAM_ACCESS_TOKEN"],
                 "user_id": os.environ.get("INSTAGRAM_USER_ID"), "refreshed_at": 0}
     else:
         return None
     if not (data.get("user_id") and data.get("host")):
         data.update(_ig_lookup(data["access_token"], data.get("user_id")))
-        _save(IG_FILE, data)
+        _save(ig_file, data)
     if data["host"] == "graph.instagram.com" and time.time() - data.get("refreshed_at", 0) > 7 * 86400:
         try:
             r = _req("GET", "https://graph.instagram.com/refresh_access_token",
                      {"grant_type": "ig_refresh_token", "access_token": data["access_token"]})
             data.update(access_token=r["access_token"], refreshed_at=time.time(),
                         expires_at=time.time() + r.get("expires_in", 0))
-            _save(IG_FILE, data)
+            _save(ig_file, data)
         except RuntimeError as e:
             print(f"  Hinweis: Instagram-Token nicht verlängert ({e})")
     return data["access_token"], data["user_id"], data["host"]
@@ -119,14 +140,15 @@ def _ask_gui():
     import tkinter as tk
     result = {}
     root = tk.Tk()
-    root.title("Instagram verbinden")
+    root.title(f"Instagram verbinden ({CHANNEL})")
     root.attributes("-topmost", True)
     tk.Label(root, text="Instagram-Token (Strg+V oder Rechtsklick > Einfügen):").pack(padx=12, pady=(12, 2), anchor="w")
     tok = tk.Entry(root, show="•", width=60)
     tok.pack(padx=12)
     tk.Label(root, text="Instagram-Konto-ID:").pack(padx=12, pady=(10, 2), anchor="w")
     uid = tk.Entry(root, width=60)
-    uid.insert(0, os.environ.get("INSTAGRAM_USER_ID", "17841412848217860"))
+    if _is_main():
+        uid.insert(0, os.environ.get("INSTAGRAM_USER_ID", "17841412848217860"))
     uid.pack(padx=12)
     menu = tk.Menu(root, tearoff=0)
     menu.add_command(label="Einfügen", command=lambda: tok.event_generate("<<Paste>>"))
@@ -141,10 +163,19 @@ def _ask_gui():
     return result.get("token", ""), result.get("user_id", "")
 
 
+def _refuse_other_channel(user_id):
+    """Verhindert, dass ein Kanal versehentlich mit dem Konto des anderen verbunden wird."""
+    for name in CHANNELS:
+        other = SECRETS / f"instagram_token{'' if name == 'maschinenmorgen' else '_' + name}.json"
+        if name != CHANNEL and other.exists():
+            if str(json.loads(other.read_text(encoding="utf-8")).get("user_id")) == str(user_id):
+                raise SystemExit(f"Dieses Instagram-Konto gehört schon zu {name}. Nichts gespeichert.")
+
+
 def setup_instagram():
     if "--console" in sys.argv:
         token = getpass.getpass("Instagram-Token aus dem Meta-App-Dashboard (Eingabe bleibt unsichtbar): ").strip()
-        user_id = os.environ.get("INSTAGRAM_USER_ID") or input(
+        user_id = (os.environ.get("INSTAGRAM_USER_ID") if _is_main() else None) or input(
             "Instagram-Konto-ID (Zahl neben dem Konto im Meta-Dashboard, leer = automatisch suchen): ").strip()
     else:
         token, user_id = _ask_gui()
@@ -152,7 +183,8 @@ def setup_instagram():
         raise SystemExit("Kein Token eingegeben, abgebrochen.")
     data = {"access_token": token, "refreshed_at": 0}
     data.update(_ig_lookup(token, user_id or None))
-    _save(IG_FILE, data)
+    _refuse_other_channel(data["user_id"])
+    _save(token_file("instagram"), data)
     print(f"Instagram verbunden: @{data.get('username')} über {data['host']}")
     instagram_token()
 
@@ -165,9 +197,10 @@ def _tt_post(params):
 
 
 def tiktok_token():
-    if not TT_FILE.exists():
+    tt_file = token_file("tiktok")
+    if not tt_file.exists():
         return None
-    data = json.loads(TT_FILE.read_text(encoding="utf-8"))
+    data = json.loads(tt_file.read_text(encoding="utf-8"))
     if time.time() > data.get("expires_at", 0) - 300:
         r = _tt_post({"client_key": os.environ["TIKTOK_CLIENT_KEY"],
                       "client_secret": os.environ["TIKTOK_CLIENT_SECRET"],
@@ -176,7 +209,7 @@ def tiktok_token():
             raise RuntimeError(f"TikTok-Token nicht erneuert: {r.get('error_description') or r}")
         data.update(access_token=r["access_token"], refresh_token=r["refresh_token"],
                     expires_at=time.time() + r["expires_in"])
-        _save(TT_FILE, data)
+        _save(tt_file, data)
     return data["access_token"]
 
 
@@ -220,21 +253,28 @@ def setup_tiktok():
                   "grant_type": "authorization_code", "redirect_uri": TT_REDIRECT, "code_verifier": verifier})
     if "access_token" not in r:
         raise SystemExit(f"TikTok-Token nicht erhalten: {r.get('error_description') or r}")
-    _save(TT_FILE, {"access_token": r["access_token"], "refresh_token": r["refresh_token"],
+    _save(token_file("tiktok"), {"access_token": r["access_token"], "refresh_token": r["refresh_token"],
                     "expires_at": time.time() + r["expires_in"], "open_id": r.get("open_id"),
                     "scope": r.get("scope")})
     print(f"TikTok verbunden (Rechte: {r.get('scope')}).")
 
 
 def status():
-    ig = IG_FILE.exists() or bool(os.environ.get("INSTAGRAM_ACCESS_TOKEN"))
+    ig = token_file("instagram").exists() or (_is_main() and bool(os.environ.get("INSTAGRAM_ACCESS_TOKEN")))
+    print(f"Kanal:     {CHANNEL}")
     print(f"Instagram: {'verbunden' if ig else 'nicht verbunden'}")
-    print(f"TikTok:    {'verbunden' if TT_FILE.exists() else 'nicht verbunden'}"
+    print(f"TikTok:    {'verbunden' if token_file("tiktok").exists() else 'nicht verbunden'}"
           + (" (Direktpost an)" if os.environ.get("TIKTOK_DIRECT_POST") == "1" else " (Entwürfe ins Postfach)"))
 
 
 if __name__ == "__main__":
     _env()
+    if "--channel" in sys.argv:
+        i = sys.argv.index("--channel")
+        if i + 1 >= len(sys.argv):
+            raise SystemExit("--channel braucht einen Namen, z. B. --channel fettnapf")
+        set_channel(sys.argv[i + 1])
+        del sys.argv[i:i + 2]
     cmd = sys.argv[1] if len(sys.argv) > 1 else "status"
     {"instagram": setup_instagram, "tiktok": setup_tiktok, "status": status}.get(
         cmd, lambda: sys.exit(__doc__))()
