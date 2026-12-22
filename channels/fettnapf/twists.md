@@ -30,8 +30,8 @@
 
 ## Twist-Regeln
 
-- Der Twist braucht ein Setup in den ersten 10 Sekunden, das beim ersten Hören harmlos wirkt. Kein Twist aus dem Nichts.
-- Der Twist kommt nach 65 bis 85 % der Länge, danach höchstens 10 Sekunden.
+- Der Twist braucht ein Setup vor der Mitte des Shorts, das beim ersten Hören harmlos wirkt. Kein Twist aus dem Nichts.
+- Der Twist kommt nach 65 bis 85 % der Länge, danach höchstens 5 Sekunden.
 - Der Twist muss in einem Satz erklärbar sein.
 
 ## Protokoll

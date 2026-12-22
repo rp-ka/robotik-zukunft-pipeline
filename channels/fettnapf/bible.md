@@ -24,24 +24,23 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 
 | Serie | Länge | Kern |
 | --- | --- | --- |
-| Fettnapf mit Twist | 50–75 Sek. | Peinliche Situation, drei Eskalationsstufen, Mitmach-Moment, Twist, Nachklapp |
-| Wer ist hier das Problem? | 60–90 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung als „Teil 2" zwei Tage später |
-| Chatverlauf | 30–50 Sek. | Nur animierte Textnachrichten, keine Stimme, Twist in der letzten Nachricht |
-| Jonas erzählt's anders | 30–45 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
-| Tims Wochenbericht | ca. 8 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neues Material |
+| Fettnapf mit Twist | 18–25 Sek. | Eine peinliche Situation, ein Setup, ein Twist |
+| Wer ist hier das Problem? | 18–25 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung im Wochenrückblick |
+| Chatverlauf | 18–25 Sek. | Animierte Textnachrichten, gern mit kurzem Reaktionsclip, Twist in der letzten Nachricht |
+| Jonas erzählt's anders | 18–25 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
+| Tims Wochenbericht | ca. 6–7 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neues Material |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.
 
 ## Aufbau eines Shorts
 
-Pflicht in dieser Reihenfolge, Wortlaut immer neu. Ziel 30 bis 45 Sekunden, 80 bis 115 gesprochene Wörter (Muse-Kosten: 0,08 $ pro Sekunde). Gebaut aus 3 bis 4 Clips à 8 bis 15 Sekunden.
+Standard seit 22.12.2026 (RP): **18 bis 25 Sekunden**, etwa 45 bis 65 gesprochene Wörter, höchstens 25 erzeugte Muse-Sekunden inklusive Neudrehs. Eine Situation, ein Fettnapf, eine Pointe. Specials wie F009 dürfen länger sein.
 
-1. **Hook (0–2 Sek.):** Der peinlichste Satz zuerst, als Ich-Aussage, mit konkreter Person, Zahl oder Ort. Gleichzeitig groß als Text im Bild.
-2. **Ausgangslage (2–10 Sek.):** Wer, wo, was will die Ich-Figur. Ein Detail, das später den Twist trägt (Setup).
-3. **Eskalation (10–35 Sek.):** Drei Schritte, jeder peinlicher. Ein Bildwechsel pro Satz.
-4. **Mitmach-Moment (35–40 Sek.):** Bild friert ein, Einblendung „Was würdest du tun?" oder „Wer ist hier das Problem?".
-5. **Twist (40–52 Sek.):** Das Setup-Detail kippt die Geschichte. Pause davor, Soundeffekt, Farbwechsel.
-6. **Nachklapp (52–60 Sek.):** Eine trockene Pointe und eine echte Frage an die Kommentare. Wenn möglich führt der letzte Satz in den ersten zurück (Loop).
+1. **Hook (0–3 Sek.):** Direkt in die Szene, ohne Begrüßung. Der peinlichste Satz oder das peinlichste Bild zuerst, der Hook-Text liegt über dem laufenden Bild.
+2. **Aufbau (4–14 Sek.):** Nur was man für die Pointe braucht, schnelles Tempo, keine Pausen. Ein Detail hier trägt den Twist.
+3. **Pointe und Loop (15–20 Sek., spätestens 25):** Der Twist sitzt am Ende. Der letzte Satz oder das letzte Bild führt möglichst in den Anfang zurück.
+
+Titelkarte, Standbildfrage und Endtext kosten zusammen rund 6 Sekunden und entfallen bei dieser Länge. Frage und Teilen-Einladung kommen in den angepinnten Kommentar.
 
 Hook- und Twist-Typen: `twists.md`.
 
