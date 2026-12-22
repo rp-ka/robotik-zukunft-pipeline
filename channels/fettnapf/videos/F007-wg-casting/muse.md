@@ -15,6 +15,8 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag J
 
 ## Hook, Startbild, Ende
 
+- **Zeitangaben:** keine nötig, alle Clips spielen ohne Zeitsprung direkt hintereinander.
+
 - **Hook-Text:** „Ich **duze** die neue Bewerberin.“ Ab dem allerersten Bild, 2 bis 2,5 s, oben links, „duze“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Bergers Gesicht. Verrät den Twist nicht: „Bewerberin“ ist Tims Irrtum.
 - **Startbild:** mitten im Casting. Tim sitzt lässig mit Klemmbrett auf der Sofalehne, Berger steht steif davor, die Braue schon leicht oben.
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Dr. Berger · ???“), nach dem Twist wechselt es auf „Dr. Berger · Eigentümerin“.

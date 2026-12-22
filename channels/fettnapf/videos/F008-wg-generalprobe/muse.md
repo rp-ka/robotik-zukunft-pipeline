@@ -15,6 +15,8 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag M
 
 ## Hook, Startbild, Ende
 
+- **Zeitangaben:** keine nötig, alle Clips spielen ohne Zeitsprung direkt hintereinander.
+
 - **Hook-Text:** „Ich knie vor meinem **Mitbewohner**.“ Ab dem allerersten Bild, 2 bis 2,5 s, oben über dem Sofa, „Mitbewohner“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Jonas' Gesicht.
 - **Startbild:** Tim kniet schon auf einem Knie und hält Jonas' Hand, Jonas mit Perücke kaut gelangweilt. Ohne Anlauf.
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Jonas“), „Sophie · Mitbewohnerin“ in Clip 2.

@@ -36,6 +36,8 @@ Der Vorgriff verrät den Twist nicht (Sophies Video bleibt geheim). Er ist zugle
 | 9 | | Tim | (lacht erleichtert) … Safe. | … Safe. |
 | 10 | Clip 5 s | Jonas | (schaut aufs Handy, kaut, draußen ist das Feuerwerk schon vorbei) … Digga. Es is null Uhr drei. | … Digga. Es ist null Uhr drei. |
 
+**Zeitangaben (Grundsatz RP 22.12.2026, bei jedem Zeitsprung):** kleine weiße Schrift auf halbtransparentem dunklem Kästchen, oben links, 1,5 s, nie über Hook-Text oder Untertiteln. Clip 1 „22:30“ (passt zu „90 Minuten vorher“ nach dem Vorgriff) · Clip 2 „23:10“ · Clip 3 „23:15“ · Clip 4 „23:59:50“ · Clip 10 „00:03“. Clips 5 bis 9 laufen ohne Zeitsprung durch und bekommen keine Angabe.
+
 **Render-Einblendungen:** Namensschilder beim ersten Auftritt („Tante Gabi“, „Tim“, „Sophie · seit Sonntag mit Tim“, „Jonas“) · Uhrzeit-Einblendung „23:59:50“ in Clip 4 · „FALSCHE DATEI.“ in Napf-Rot in Einstellung 5 · Standbild nach Clip 7 · „00:03“ groß in Napf-Rot in Clip 10 · kein Endtext: Jonas' „null Uhr drei“ endet mit Blick auf die Leinwand, Schnitt zurück auf den Vorgriff (Loop) · **angepinnter Kommentar:** „Hättest du's auf den Beamer getraut? Schick das dem, der bei euch den Beamer bedient.“ · Das Standbild „Was würdest du jetzt tun?“ bleibt als Ausnahme für das lange Special (Atempause in der Mitte, Rate-Moment vor dem Twist).
 
 **Länge:** Muse 10 + 8 + 6 + 8 + 6 + 6 + 6 + 8 + 6 + 5 = 69 s. Mit Vorgriff 1,5 s, „90 Minuten vorher“ 1 s, Dateien-Einblendung 2 s, Leinwand Tim 8 s und Standbild 2 s = rund 84 bis 90 s.

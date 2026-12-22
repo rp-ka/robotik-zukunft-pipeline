@@ -19,6 +19,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag S
 - **Namensschilder:** erst ab 2,5 s („Tim“, „Sophie · neue Mitbewohnerin“), „Jonas“ beim ersten Auftritt in Clip 3.
 - **Ende und Loop:** Sophie schließt den Kühlschrank direkt vor der Webcam, das führt zurück ins Startbild am Kühlschrank. Kein Endtext.
 - **Angepinnter Kommentar:** „Wer war bei euch schon mal der Joghurt-Dieb? Schick das deinem Mitbewohner, der nachts an den Kühlschrank geht.“
+- **Zeitangaben (RP 22.12.2026):** Jeder Clip springt in der Zeit, deshalb steht bei jedem Clip eine kleine Zeitangabe als Render-Einblendung: weiße Schrift auf halbtransparentem dunklem Kästchen, oben links, 1,5 s, nie gleichzeitig mit dem Hook-Text, nie im Untertitelbereich. Reihenfolge: Clip 1 „Montag, 16:00“ → Clip 3 „Dienstag, 07:30“ → darin die Aufnahme „Dienstag, 03:12“ (Rückblick auf die Nacht, als Kamera-Zeitstempel) → Clip 4 „Dienstag, 22:00“. Der Loop zurück zum Startbild bleibt: Am Dienstagabend steht Sophie am Kühlschrank, am Anfang Tim, der nächste Joghurt-Abend kann beginnen.
 - **Schnittfolge im Render:** Clip 1 → Clip 3 bis ca. 3,0 s → Clip 2 komplett → Clip 3 ab ca. 3,0 s → Clip 4.
 
 ## Clips
@@ -32,7 +33,7 @@ Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag S
 | Tim | Seit du hier wohnst, fehlt jeden Tag mein Joghurt. | Seit du hier wohnst, fehlt jeden Tag mein Joghurt. |
 | Sophie | Mei, i mog gar koan Joghurt. | Mei, ich mag gar keinen Joghurt. |
 
-**Einblendungen (Render):** Hook-Text „Ich überwache meine Mitbewohnerin.“ 0 bis 2,5 s, danach Namensschilder „Tim“ und „Sophie · neue Mitbewohnerin“.
+**Einblendungen (Render):** Hook-Text „Ich überwache meine Mitbewohnerin.“ 0 bis 2,5 s. Ab 2,5 s Zeitangabe „Montag, 16:00“ (1,5 s, oben links) und Namensschilder „Tim“ und „Sophie · neue Mitbewohnerin“ (unten über dem Untertitelbereich).
 
 **Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Sophie master, @Image4 Sophie sheet, @Image5 WG-Küche, @Image6 Napf, @Image7 Webcam · @Audio1 Tim, @Audio2 Sophie
 
@@ -57,7 +58,7 @@ Tim speaks with the voice from his @Audio reference, fast, with a strong, clearl
 
 **Dialog:** keiner.
 
-**Einblendungen (Render):** Bildschirmfüllend im Look einer Handy-Kamera-App: grünlich-graue Nachtsicht, leichtes Rauschen, REC-Punkt, oben „Kühlschrank-Cam“, unten groß „03:12 Uhr“ in Napf-Rot. Nach 1 s zusätzlich „Tim schläft. 💤“.
+**Einblendungen (Render):** Bildschirmfüllend im Look einer Handy-Kamera-App: grünlich-graue Nachtsicht, leichtes Rauschen, REC-Punkt, oben „Kühlschrank-Cam“, unten groß als Kamera-Zeitstempel „Dienstag, 03:12“ in Napf-Rot. Nach 1 s zusätzlich „Tim schläft. 💤“.
 
 **Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 WG-Küche · kein @Audio
 
@@ -80,7 +81,7 @@ No dialogue.
 | Tim | Kiek ma. Der Dieb. | Guck mal. Der Dieb. |
 | Jonas | Krass. Du hast den Deckel abgeleckt. | Krass. Du hast den Deckel abgeleckt. |
 
-**Einblendungen (Render):** „Am nächsten Morgen“ oben in den ersten 1,5 s. Namensschild „Jonas“. Schnitt: nach Tims „Der Dieb.“ (ca. 3,0 s) läuft Clip 2, danach geht Clip 3 ab ca. 3,0 s weiter.
+**Einblendungen (Render):** Zeitangabe „Dienstag, 07:30“ oben links in den ersten 1,5 s. Namensschild „Jonas“. Schnitt: nach Tims „Der Dieb.“ (ca. 3,0 s) läuft Clip 2, danach geht Clip 3 ab ca. 3,0 s weiter.
 
 **Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Jonas master, @Image4 Jonas sheet, @Image5 WG-Küche · @Audio1 Tim, @Audio2 Jonas
 
@@ -110,7 +111,7 @@ Tim speaks with the voice from his @Audio reference, fast, with a strong, clearl
 | --- | --- | --- |
 | Sophie | Vertrau mir. | Vertrau mir. |
 
-**Einblendungen (Render):** Auf dem Zettel als Render-Text: „Für heute Nacht. S.“ Kein Endtext.
+**Einblendungen (Render):** Zeitangabe „Dienstag, 22:00“ oben links in den ersten 1,5 s. Auf dem Zettel als Render-Text: „Für heute Nacht. S.“ Kein Endtext.
 
 **Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 WG-Küche, @Image4 Webcam · @Audio1 Sophie
 
