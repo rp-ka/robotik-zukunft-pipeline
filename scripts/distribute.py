@@ -67,6 +67,7 @@ LIMITS = {  # Sekunden; Stand Dezember 2026, siehe Plan-Dokument „Weitere Kan�
     "instagram": {"max": 180, "note": "Reels über 3 Minuten werden Nicht-Followern nicht empfohlen"},
     "tiktok": {"max": 600, "min_rewards": 61, "note": "Creator Rewards nur für Videos über 1 Minute"},
 }
+IG_API_SAFE_SECONDS = 40  # Erfahrungswert: F001 (43,5 s) wurde am 22.12.2026 abgelehnt, andere melden dieselbe Grenze
 CAPTION_MAX = {"youtube": 5000, "instagram": 2200, "tiktok": 4000}
 HASHTAG_MAX = {"youtube": 3, "instagram": 5, "tiktok": 5}
 AI_NOTE_SHORT = "Mit KI-Unterstützung produziert (Stimme, Illustrationen). Recherche und Abnahme durch einen Menschen."
@@ -145,6 +146,9 @@ def check_short(platform, short, info):
         lim = LIMITS[platform]
         if info["duration"] > lim["max"]:
             warnings.append(f"{info['duration']:.0f} s ist länger als {lim['max']} s ({lim['note']})")
+        if platform == "instagram" and info["duration"] > IG_API_SAFE_SECONDS:
+            warnings.append(f"{info['duration']:.0f} s: Der Direkt-Upload per API scheitert ab etwa "
+                            f"{IG_API_SAFE_SECONDS} s (HTTP 400 ProcessingFailedError). Im Browser hochladen.")
         if platform == "tiktok" and info["duration"] < lim["min_rewards"]:
             warnings.append(f"{info['duration']:.0f} s: {lim['note']}")
         if info["width"] and info["height"] and abs(info["width"] / info["height"] - 9 / 16) > 0.02:
