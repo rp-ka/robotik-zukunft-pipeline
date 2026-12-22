@@ -1,6 +1,6 @@
 # Drei Vorschläge für den neuen F009
 
-Stand 22.12.2026. RP wählt einen davon, danach schreibt der Shorts-Thread das Drehbuch. Der alte F009 (Beamer) ist verworfen.
+Stand 22.12.2026. **Gewählt: A** (RP 22.12.2026), das Drehbuch schreibt der Shorts-Thread. B und C stehen in `longlist.md`. Der alte F009 (Beamer) ist verworfen.
 
 Vorgabe: in 20 Sekunden ohne Vorwissen verständlich, eine Situation, höchstens zwei Figuren pro Clip, keine Wiederholung des Twists aus F010 (falsche Person geküsst). Terminvorschlag: Fr., 01.01.2027, 18:00.
 
