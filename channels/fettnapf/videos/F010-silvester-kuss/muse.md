@@ -1,0 +1,143 @@
+# F010 Drehbuch: Der Kuss im Dunkeln (Silvester-Special)
+
+Stand 22.12.2026 · Status `idee` (RP hat die Idee gewählt, Drehbuch wartet auf Freigabe) · Termin Do., 31.12.2026, 18:00
+
+## Überblick
+
+- **Worum es geht:** Silvester bei Tante Gabi, eine gute Stunde vor Mitternacht. Tim und Sophie sind seit F008 zusammen. Tim will den Mitternachtskuss proben: Licht aus, Countdown, Kuss im Dunkeln. Sophie macht das Licht aus und filmt. Im Dunkeln kommt Tante Gabi zur Tür herein, und Tim drückt ihr einen lauten Schmatzer auf die Wange. Licht an: Gabi strahlt, Tim ist starr, Sophie hat alles auf dem Handy.
+- **Was der Zuschauer nach jedem Clip weiß:** Clip 1 (mit Hook-Text und Zeitangabe): Silvester, Tim probt den Kuss im Dunkeln mit Sophie. Clip 2: Im Dunkeln ist jemand mit großer Lockenmähne zur Tür hereingekommen, Tim küsst diese Person auf die Wange. Clip 3: Es war Tante Gabi, und sie freut sich. Clip 4: Sophie hat alles gefilmt und will noch eine Probe.
+- **Harmlos (Leitplanke):** Der Kuss ist ein lauter Schmatzer auf Gabis Wange, nie auf den Mund. Gabi findet es herzlich und lustig, niemand ist peinlich berührt außer Tim.
+- **Verständlich im Dunkeln:** Clip 2 ist nicht schwarz. Durch die halb offene Flurtür fällt ein warmer Lichtstreifen. Darin sieht man Gabis riesige lila Dauerwelle mit Glitzer-Partyhut als klare Silhouette, bevor Tim sie küsst. Das Schmatzgeräusch ist laut.
+- **Passt zum Wochenrückblick:** spielt um 22:45, vor der Beamer-Szene. Kein Beamer, keine Leinwand, kein USB-Stick im Bild.
+- **Figuren:** Tim, Sophie, Tante Gabi. Höchstens zwei pro Clip; wer nicht im Bild ist, steht ausdrücklich im Prompt.
+- **Raumaufteilung in allen Clips:** Wir sind in der Ecke von Gabis Wohnzimmer an der Flurtür. Die Flurtür ist rechts im Bild, der Lichtschalter direkt links neben der Tür. Sophie steht am Lichtschalter. Tim steht in der Mitte des Raums, mit dem Gesicht zur Tür. Beamer und Leinwand stehen am anderen Ende des Raums und sind nie im Bild.
+- **Länge:** 4 Muse-Clips, 6 + 5 + 6 + 4 = 21 s. Kein Vorspann, kein Endtext.
+- **Kosten:** 21 s × 0,08 $ = 1,68 $ Listenpreis, mit Rabatt 0,84 $. Grenze 25 s inklusive Neudreh.
+- **Orte und Requisiten (Muse Image 2):** Gabis Wohnzimmer zu Silvester (`cast/orte/gabi_silvester.png`, wird auch für den Wochenrückblick gebaut, ca. 0,01 $). Für F010 zusätzlich eine Ansicht der Ecke an der Flurtür (`cast/orte/gabi_silvester_flurtuer.png`): weiße Zimmertür zum hell beleuchteten Flur rechts, Lichtschalter links daneben, Luftschlangen, Sideboard mit dem roten Napf voller Chips, ca. 0,01 $.
+- **Stimmen:** Tim `cast/tim/voice.wav`, Sophie `cast/sophie/voice_ref.mp3` (Bettina), Gabi `cast/gabi/voice_ref.mp3` (el_v3_strong_barbel, Kölsch).
+
+## Hook, Startbild, Ende
+
+- **Hook-Text:** „Licht aus. Kuss. **Falsche** Person.“ (5 Wörter) Ab dem allerersten Bild, 2 bis 2,5 s, oben, „Falsche“ in Napf-Rot `#E8412C`, Zoom-Punch. Nicht über Tims Gesicht.
+- **Zeitangabe:** „Silvester, 22:45“ oben links, 1,5 s, direkt nach dem Hook-Text (ab 2,5 s). Danach keine weiteren, alle Clips spielen ohne Zeitsprung direkt hintereinander.
+- **Startbild:** Tim steht schon mit gespitzten Lippen und Partyhut in der Raummitte, Sophie mit erhobenem Handy am Lichtschalter. Ohne Anlauf.
+- **Namensschilder:** erst ab 4 s, nach der Zeitangabe („Tim“, „Sophie · Tims Freundin“), „Tante Gabi“ in Clip 3 ab dem Moment, in dem das Licht angeht.
+- **Ende und Loop:** Sophies „Probe zwei, Schatz?“ führt zurück ins Startbild mit Tims „Probe-Countdown“. Kein Endtext.
+- **Angepinnter Kommentar:** „Wen hättest du im Dunkeln erwischt? Schick das dem, der um Mitternacht immer knutschen will.“
+
+## Clips
+
+### Clip 1 (6 s): Die Probe
+
+**Was man sieht:** Gabis Wohnzimmer, Ecke an der Flurtür, warmes Partylicht, Luftschlangen. Vom ersten Bild an steht Tim in der Raummitte, Papier-Partyhut auf dem Kopf, und schließt schon die Augen. Sophie steht rechts am Lichtschalter neben der geschlossenen Flurtür, Glitzer-Partyhut, ihr Handy in der linken Hand hochgehalten, als würde sie filmen. Tim sagt großspurig seinen Satz. Sophie grinst und legt in der letzten Sekunde den rechten Zeigefinger auf den Lichtschalter. Nur die beiden sind im Bild.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Tim | Probe-Countdown, Schatz. Licht aus, und ick find dich blind. | Probe-Countdown, Schatz. Licht aus, und ich find dich blind. |
+| Sophie | Na guad. Licht aus. | Na gut. Licht aus. |
+
+**Einblendungen (Render):** Hook-Text „Licht aus. Kuss. Falsche Person.“ 0 bis 2,5 s, Zeitangabe „Silvester, 22:45“ 2,5 bis 4 s, danach Namensschilder „Tim“ und „Sophie · Tims Freundin“.
+
+**Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Sophie master, @Image4 Sophie sheet, @Image5 Gabis Wohnzimmer Flurtür-Ecke, @Image6 Napf · @Audio1 Tim, @Audio2 Sophie
+
+```text
+Vertical 9:16 photorealistic sitcom scene, New Year's Eve party evening, warm party lighting, handheld camera feel.
+Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth), wearing a paper party hat. Sophie is exactly the woman from @Image3 and @Image4 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open), wearing a small glittery party hat.
+Location: the corner of Gabi's living room from @Image5: a closed white door to the hallway on the right, a light switch on the wall directly left of the door, paper streamers. The small red enamel bowl from @Image6 filled with crisps on the sideboard. No projector and no projection screen are in frame.
+From the very first frame Tim stands in the middle of the room facing the door, lips already puckered, eyes closing, confident. Sophie stands on the right next to the light switch, holding her phone up in her left hand as if filming him, grinning. Tim says his line with big swagger. Sophie answers and, in the last second, puts her right index finger on the light switch without pressing it yet. Only Tim and Sophie are in this shot. Neither changes position.
+Dialogue:
+Tim (strong Berlin dialect, cocky, eyes closed): "Probe-Countdown, Schatz. Licht aus, und ick find dich blind."
+Sophie (Bavarian accent, amused, teasing): "Na guad. Licht aus."
+VOICES
+Camera: static medium two-shot, both faces visible, the door and light switch on the right.
+Sound: muffled party chatter from another room. No music. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
+```
+
+### Clip 2 (5 s): Im Dunkeln
+
+**Was man sieht:** Das Licht im Zimmer ist aus, aber es ist nicht schwarz: Ein schwaches blaues Restlicht liegt im Raum. Takt 1 (0 bis 2 s): Die Flurtür rechts geht auf, ein breiter warmer Lichtstreifen aus dem Flur fällt herein. Darin tritt Tante Gabi als klare Silhouette ins Zimmer: riesige lila Dauerwelle, Glitzer-Partyhut, Sektglas in der rechten Hand. Sie bleibt direkt vor Tim stehen und schaut sich suchend um. Takt 2 (2 bis 5 s): Tim, Augen geschlossen, zählt, beugt sich vor und drückt Gabi einen lauten Schmatzer auf die linke Wange. Gabi zuckt überrascht und freut sich. Sophie ist in diesem Bild nicht zu sehen.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Tim | Drei … zwei … eins … | Drei … zwei … eins … |
+| Gabi | Huch! | Huch! |
+
+**Einblendungen (Render):** keine. Clip nicht zusätzlich abdunkeln; der Lichtstreifen und Gabis Silhouette müssen klar zu sehen sein. Schmatzgeräusch betonen.
+
+**Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Gabi master, @Image4 Gabi sheet, @Image5 Gabis Wohnzimmer Flurtür-Ecke · @Audio1 Tim, @Audio2 Gabi
+
+```text
+Vertical 9:16 photorealistic sitcom scene, New Year's Eve, the room light is switched off, handheld camera feel.
+Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth), wearing a paper party hat. Tante Gabi is exactly the woman from @Image3 and @Image4 (huge purple perm, leopard-print blouse, oversized earrings), wearing a glittery party hat, a glass of sparkling wine in her right hand.
+Location: the corner of Gabi's living room from @Image5, door to the hallway on the right. The room light is off, but the room is not black: dim bluish ambient light, faces and shapes still readable. No projector and no projection screen are in frame.
+Beat 1 (first 2 seconds): the hallway door on the right opens; a wide warm stripe of hallway light falls into the room. Tante Gabi steps through it, a clear silhouette with her huge purple perm and glittery party hat, and stops right in front of Tim, looking around, confused by the dark.
+Beat 2 (seconds 2 to 5): Tim, eyes closed, lips puckered, counts down, leans forward and plants a loud, harmless smacking kiss on Gabi's left cheek. Gabi flinches in surprise, then smiles. The kiss is only on the cheek. Sophie is not in this shot; only Tim and Tante Gabi are visible.
+Dialogue:
+Tim (strong Berlin dialect, slow, eyes closed, romantic): "Drei ... zwei ... eins ..."
+Tante Gabi (Cologne accent, surprised, delighted): "Huch!"
+VOICES
+Camera: static medium two-shot in profile, the stripe of hallway light between them and the door.
+Sound: door opening, a loud smacking kiss sound, muffled party chatter. No music. No on-screen text, no subtitles, no logos.
+Tim speaks with the voice from his @Audio reference, with a strong, clearly audible Berlin German dialect. Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. All pronounce every line exactly as spelled. All dialogue is in German.
+```
+
+### Clip 3 (6 s): Licht an
+
+**Was man sieht:** Das Zimmerlicht springt an, wieder warmes Partylicht. Tim steht noch vorgebeugt mit gespitzten Lippen vor Gabi, Augen zu. Gabi legt die linke Hand gerührt an die geküsste Wange, Sektglas in der rechten, und strahlt. Tim öffnet die Augen, sieht Gabi und erstarrt mit gespitzten Lippen. Gabi sagt ihren Satz laut und herzlich. Tim antwortet leise. Sophie ist in diesem Bild nicht zu sehen.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Gabi | Schätzelein! Dat Jahr fängt jut an! | Schätzelein! Das Jahr fängt gut an! |
+| Tim | … Tante Gabi. | … Tante Gabi. |
+
+**Einblendungen (Render):** Namensschild „Tante Gabi“ ab dem Moment, in dem das Licht angeht.
+
+**Referenzen für Muse:** @Image1 Gabi master, @Image2 Gabi sheet, @Image3 Tim master, @Image4 Tim sheet, @Image5 Gabis Wohnzimmer Flurtür-Ecke · @Audio1 Gabi, @Audio2 Tim
+
+```text
+Vertical 9:16 photorealistic sitcom scene, New Year's Eve, warm party lighting, handheld camera feel.
+Tante Gabi is exactly the woman from @Image1 and @Image2 (huge purple perm, leopard-print blouse, oversized earrings), wearing a glittery party hat, a glass of sparkling wine in her right hand. Tim is exactly the man from @Image3 and @Image4 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth), wearing a paper party hat.
+Location: the corner of Gabi's living room from @Image5, the hallway door open on the right. No projector and no projection screen are in frame.
+In the first frame the room light snaps on. Tim still stands leaning forward toward Gabi with puckered lips and closed eyes. Gabi touches her left cheek with her left hand, moved, and beams at him, the glass still in her right hand. Tim opens his eyes, sees Gabi and freezes, lips still puckered. Gabi says her line loudly and warmly; Tim answers quietly, mortified. Sophie is not in this shot; only Tante Gabi and Tim are visible.
+Dialogue:
+Tante Gabi (Cologne accent, loud, delighted, warm): "Schätzelein! Dat Jahr fängt jut an!"
+Tim (strong Berlin dialect, tiny voice): "... Tante Gabi."
+VOICES
+Camera: static medium two-shot from the side, both faces visible, slight push-in on Tim's frozen face.
+Sound: light switch click, muffled party chatter. No music. No on-screen text, no subtitles, no logos.
+Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. Tim speaks with the voice from his @Audio reference, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German.
+```
+
+### Clip 4 (4 s): Sophie hat alles
+
+**Was man sieht:** Sophie allein am Lichtschalter rechts, der rechte Zeigefinger noch am Schalter, das Handy in der linken Hand hochgehalten, Bildschirm zu ihr gedreht. Sie schaut über das Handy hinweg nach links zu Tim, der in diesem Bild nicht zu sehen ist, beißt sich vor Lachen auf die Lippe und fragt zuckersüß.
+
+| Figur | Gesprochen | Untertitel |
+| --- | --- | --- |
+| Sophie | Probe zwei, Schatz? | Probe zwei, Schatz? |
+
+**Einblendungen (Render):** Kein Endtext. Danach Schnitt zurück aufs Startbild.
+
+**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 Gabis Wohnzimmer Flurtür-Ecke · @Audio1 Sophie
+
+```text
+Vertical 9:16 photorealistic sitcom scene, New Year's Eve, warm party lighting, handheld camera feel.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open), wearing a small glittery party hat.
+Location: the corner of Gabi's living room from @Image3; Sophie stands next to the light switch beside the open hallway door. No projector and no projection screen are in frame.
+Sophie, her right index finger still on the light switch, holds her phone up in her left hand, the screen facing her, and looks over the phone toward someone off-screen left, biting her lip to hold back laughter. She asks her line sweetly. Only Sophie is in this shot; the man she talks to is off-screen left and not visible.
+Dialogue:
+Sophie (Bavarian accent, sweet, barely holding back laughter): "Probe zwei, Schatz?"
+VOICES
+Camera: static medium close-up on Sophie.
+Sound: muffled party chatter. No music. No on-screen text, no subtitles, no logos, no readable writing on the phone screen.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
+```
+
+## Prüfliste vor dem Render
+
+- Gabi wie Referenz (lila Dauerwelle, Leoparden-Bluse, große Ohrringe), Glitzer-Partyhut, Sektglas immer rechts. Kölsch hörbar.
+- Clip 2: Lichtstreifen und Gabis Silhouette klar sichtbar, Kuss nur auf die Wange.
+- Sophie spricht nur in Clip 1 und 4; in Clip 2 und 3 nicht im Bild. Napf in Clip 1 sichtbar.
+- Kein Beamer, keine Leinwand, kein USB-Stick im Bild (Szene gehört zum Wochenrückblick).
+- Leitplanke: harmloser Familien-Schmatzer, niemand wird bloßgestellt außer Tims Ego. Sophie attraktiv, nie explizit. Kein Alkohol im Fokus, das Sektglas ist nur Gabis Markenzeichen.
