@@ -2,6 +2,8 @@
 
 Realistische Kurzfilme (18 bis 25 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat („Tims Wochenbericht“, `rueckblicke/`).
 
+**Parallel online (RP 22.12.2026):** Jede freigegebene Folge geht zum selben Termin auf YouTube, Instagram und TikTok online. Pro Folge liegen dafür bereit: `render.mp4`, das gewählte Thumbnail, `metadata.json` mit Titel, Beschreibung inklusive KI-Hinweis, angepinntem Kommentar und Termin.
+
 Konzept mit Begründungen: Projektdokument „Konzept: Reddit-Storys-Kanal (Fettnäppchen & Plot-Twists)".
 
 Dieser Ordner nutzt dieselben Skripte unter `scripts/` wie Kanal 1 (Stimme, Zeitstempel, Bilder, Render, Upload). Was Kanal 2 anders macht, steht hier:
