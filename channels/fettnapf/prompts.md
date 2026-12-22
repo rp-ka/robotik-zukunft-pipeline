@@ -31,7 +31,7 @@ Sound: {Umgebungsgeräusch}. No music. No on-screen text, no subtitles, no logos
 - **Dialog sparsam:** höchstens zwei kurze Sätze pro Clip. Die Erzählstimme kommt als Ton der Figur im Clip oder, falls Muse auf Deutsch schwach spricht, als ElevenLabs-Spur im Render. Das klärt der erste Testclip.
 - **Keine Schrift aus dem Modell:** Untertitel, Hook-Text, Chatnachrichten und Mitmach-Frage setzt der Render.
 - **Musik nicht von Muse:** Sie springt bei Clip-Übergängen. Musik kommt im Render aus der freien Bibliothek.
-- **Mitmach-Moment:** entfällt bei 18 bis 25 Sekunden, die Frage steht im angepinnten Kommentar. Nur Specials wie F009 dürfen ein Standbild mit Frage haben.
+- **Mitmach-Moment:** entfällt bei 18 bis 25 Sekunden, die Frage steht im angepinnten Kommentar.
 - **Keine echten Personen, Marken, Logos** und nichts, was wie eine bekannte Person aussieht.
 
 ## Untertitel (Render)

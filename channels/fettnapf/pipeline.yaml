@@ -4,7 +4,7 @@ channel:
   language: de
   name: Fettnapf          # entschieden 20.12.2026, Handle @fettnapf
   format: shorts_9x16     # täglich ein Short, dazu ein Wochenrückblick (Karte RP 22.12.2026)
-  short_seconds: [18, 25]  # RP 22.12.2026, vorher 30 bis 45; Specials wie F009 ausgenommen
+  short_seconds: [18, 25]  # RP 22.12.2026, vorher 30 bis 45; gilt auch für Specials
   clips_per_short: [2, 4]
   clip_seconds: [4, 12]
   cadence:
