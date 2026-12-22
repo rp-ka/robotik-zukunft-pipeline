@@ -4,15 +4,15 @@ channel:
   language: de
   name: Fettnapf          # entschieden 20.12.2026, Handle @fettnapf
   format: shorts_9x16     # täglich ein Short, dazu ein Wochenrückblick (Karte RP 22.12.2026)
-  short_seconds: [30, 45]
-  clips_per_short: [3, 4]
-  clip_seconds: [8, 15]
+  short_seconds: [18, 25]  # RP 22.12.2026, vorher 30 bis 45; Specials wie F009 ausgenommen
+  clips_per_short: [2, 4]
+  clip_seconds: [4, 12]
   cadence:
     # Ab 04.01.2027: ein Short pro Tag (Karte RP 22.12.2026)
-    full_muse_shorts_per_week: 2       # je höchstens 40 erzeugte Sekunden inkl. Neudrehs
-    hybrid_chat_shorts_per_week: 1     # Chat mit einem Reaktionsclip, höchstens 10 Sekunden Muse
-    no_muse_shorts_per_week: 4         # Streitfall Teil 1 und 2, Jonas erzählt's anders, Chatverlauf
-    weekly_recap: 1                    # Tims Wochenbericht, 16:9, rund 8 Minuten, sonntags 16 Uhr
+    full_muse_shorts_per_week: 3       # je höchstens 25 erzeugte Sekunden inkl. Neudrehs
+    hybrid_chat_shorts_per_week: 2     # Chat mit einem Reaktionsclip, je höchstens 10 Sekunden Muse
+    no_muse_shorts_per_week: 2         # Streitfall und Jonas erzählt's anders
+    weekly_recap: 1                    # Tims Wochenbericht, 16:9, rund 6 bis 7 Minuten, sonntags 16 Uhr
 
 budget:
   # Monatsbudget 50 EUR (config/pipeline.yaml). Kanal 1 wird eingestellt (RP 22.12.2026), daher ganz für Fettnapf.
