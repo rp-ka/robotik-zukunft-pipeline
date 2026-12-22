@@ -2,7 +2,7 @@
 
 > **Hinweis 22.12.2026:** Diese Langfassung bleibt nur zum Vergleich. Maßgeblich ist `muse_kurz.md`. Wird doch die Langfassung gedreht, gelten statt der Titelkarte, des Standbilds und des Endtexts unten die Regeln „Bewegte Titelkarte“ aus `bible.md`.
 
-Stand 22.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee: `idea.md`. Spielt **vor** F008: Sophie ist neu in der WG, Tim ist heimlich verknallt, die beiden sind noch nicht zusammen. Terminvorschlag: Sa., 27.12.2026, 18:00.
+Stand 22.12.2026. Status bleibt `idee`, bis RP Freigabe 1 und 2 gibt. Idee: `idea.md`. Spielt **vor** F008: Sophie ist neu in der WG, Tim ist heimlich verknallt, die beiden sind noch nicht zusammen. Terminvorschlag: So., 27.12.2026, 18:00.
 
 - **Figuren:** Tim, Sophie, Jonas. Höchstens 2 pro Clip.
 - **Neu zu bauen (Muse Image 2, ca. 0,02 $):** Ort `cast/orte/wg_kueche.png` (kleine Altbau-WG-Küche, alter weißer Kühlschrank voller Magnete, Klebezettel, Wäscheständer, Napf auf der Fensterbank). Requisite: billige Webcam mit Panzertape.

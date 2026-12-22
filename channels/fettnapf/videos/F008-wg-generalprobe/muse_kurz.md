@@ -34,3 +34,7 @@ Sprechweise wie in `muse.md`: Tim strong, clearly audible Berlin dialect, **fast
 - Tims Panik-Satz „Det is nich, wat du denkst!“ fällt weg, der ist eigentlich der lauteste Lacher.
 - Jonas' Abgang „Krass. Feierabend.“ mit Orange fällt weg (lässt sich als Reaktionsclip später nachschieben).
 - **Empfehlung:** Mittelweg mit 28 s (Clip 3 der Langfassung mit „Det is nich, wat du denkst!“ als 4-s-Clip wieder rein, Tims „… Safe.“ am Schluss): 2,24 $ Listenpreis. Oder die Langfassung lassen, weil F008 die Serie trägt.
+
+## Zusatz-Render
+
+Für den Wochenrückblick (R001) zusätzlich einen Render **ohne Hook-Text** ausgeben (`render_ohne_hook.mp4`), sonst identisch.

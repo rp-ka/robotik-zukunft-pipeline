@@ -33,3 +33,7 @@ Sprechweise wie in `muse.md`: Tim strong, clearly audible Berlin dialect, **fast
 - Die drei Eskalationsstufen (Zettel, Namensschilder, Kamera) fallen zu einer zusammen; Jonas' „Babykamera“-Gag fällt weg.
 - Ohne Standbild „Wer klaut den Joghurt?“ gibt es keinen Rate-Moment; die Frage steht im angepinnten Kommentar.
 - **Empfehlung:** Kurzfassung nehmen.
+
+## Zusatz-Render
+
+Für den Wochenrückblick (R001) zusätzlich einen Render **ohne Hook-Text** ausgeben (`render_ohne_hook.mp4`), sonst identisch.
