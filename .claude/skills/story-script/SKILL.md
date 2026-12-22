@@ -27,3 +27,4 @@ Status `idee-freigegeben`, `idea.md` vorhanden (Link und Zusammenfassung in eige
 9. Abschnitt „Checks" als Tabelle (Quelle, veränderte Details, Setup → Twist, Twist-Position, Leitplanken, Varianz) und „Veröffentlichung" (3 Titel, Pinned Comment, 5 Hashtags).
 10. Zeile ins Protokoll in `twists.md` eintragen.
 11. Status auf `skript-entwurf` setzen. Nie selbst auf `skript-freigegeben`.
+12. Skill `script-review` ausführen. Erst danach geht das Skript zu RP.
