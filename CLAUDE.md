@@ -51,3 +51,9 @@ Alle Kanalinhalte auf Deutsch, Du-Form, Sätze zum Sprechen geschrieben (kurz, a
 Alles unter `channels/fettnapf/` gilt für Kanal 2 und ersetzt dort `channel/` (Bibel, Hooks, Prompts, Budget). Vor jeder Aufgabe für Kanal 2 zuerst `channels/fettnapf/README.md` und `channels/fettnapf/bible.md` lesen. Die Quellenregeln dort sind verbindlich: Reddit liefert Ideen, nie Text.
 
 **Review vor Freigabe 2:** Bevor RP ein Drehbuch oder einen Wochenrückblick zur Freigabe bekommt, immer den Skill `script-review` ausführen. Findet RP danach noch einen Fehler, gehört eine Zeile in `channels/fettnapf/review-regeln.md` zur Korrektur.
+
+## Arbeitsrechner
+
+**Aktuell: PC** (`DESKTOP-JMV3VIL`). Dreh, Render, Uploads und Browser-Posts laufen nur auf dem Arbeitsrechner, auch wenn ein zweites Gerät online ist. Sonst geht ein Beitrag doppelt raus. Der Umzug auf den Raspberry Pi steht in `pi/README.md`. Diese Zeile auf „Raspberry Pi“ ändern darf Claude erst nach RPs Zustimmung.
+
+Auf dem Pi liegen die Pakete in `.venv`. Neue Render-Skripte dürfen Schriften weiter über `C:/Windows/Fonts/…` laden, wenn `pi/fonts.py` die Datei installiert.

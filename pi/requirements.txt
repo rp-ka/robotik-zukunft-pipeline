@@ -1,0 +1,5 @@
+# Zusätzlich zu ../requirements.txt: was auf dem PC von Hand installiert wurde
+pillow>=11
+numpy>=2
+fonttools>=4.50
+faster-whisper>=1.1
