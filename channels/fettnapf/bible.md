@@ -36,11 +36,24 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 
 Standard seit 22.12.2026 (RP): **18 bis 25 Sekunden**, etwa 45 bis 65 gesprochene Wörter, höchstens 25 erzeugte Muse-Sekunden inklusive Neudrehs. Eine Situation, ein Fettnapf, eine Pointe. Specials wie F009 dürfen länger sein.
 
-1. **Hook (0–3 Sek.):** Direkt in die Szene, ohne Begrüßung. Der peinlichste Satz oder das peinlichste Bild zuerst, der Hook-Text liegt über dem laufenden Bild.
+1. **Hook (0–3 Sek.):** Direkt in die Szene, ohne Begrüßung. Das peinlichste Bild läuft ab dem ersten Bild, darüber liegt der Hook als große bewegte Titelkarte (siehe unten).
 2. **Aufbau (4–14 Sek.):** Nur was man für die Pointe braucht, schnelles Tempo, keine Pausen. Ein Detail hier trägt den Twist.
 3. **Pointe und Loop (15–20 Sek., spätestens 25):** Der Twist sitzt am Ende. Der letzte Satz oder das letzte Bild führt möglichst in den Anfang zurück.
 
-Titelkarte, Standbildfrage und Endtext kosten zusammen rund 6 Sekunden und entfallen bei dieser Länge. Frage und Teilen-Einladung kommen in den angepinnten Kommentar.
+### Bewegte Titelkarte (RP-Auftrag 22.12.2026)
+
+Die Titelkarte behält ihren knalligen Look, steht aber nicht mehr als Standbild vor dem Video. Sie liegt über der laufenden ersten Szene und kostet keine Zeit.
+
+- **Startbild zuerst schreiben:** Clip 1 beginnt mitten im peinlichen Moment, nicht mit Reinkommen, Hinsetzen oder Begrüßen. Man muss die Lage ohne Ton in einer Sekunde verstehen. Notfalls den Clip vorne kürzen.
+- **Text:** höchstens 6 Wörter in 2 Zeilen, ein Wort in Napf-Rot. Er macht neugierig, verrät aber den Twist nicht und wiederholt nicht den ersten gesprochenen Satz.
+- **Zeit:** vollständig ab dem allerersten Bild (kein Einblenden), kurzer Zoom-Punch auf dem Text, nach 2 bis 2,5 Sekunden weg.
+- **Platz:** nie auf einem Gesicht und nicht im Untertitelbereich. Solange der Hook steht, kein Namensschild.
+- **Ende:** kein Standbild, kein Endtext. Der letzte Satz oder Blick führt zurück ins Startbild.
+- **Frage und Teilen-Einladung:** in den angepinnten Kommentar.
+- **Thumbnail:** eigenes Bild im Stil der bisherigen Titelkarten (Gesicht groß, 2 bis 4 Wörter). Es wirkt in Suche und Kanalansicht, nicht im Shorts-Feed.
+- **Chats:** Die erste Nachricht ist das Startbild, der Hook steht darüber.
+
+**Prüfung:** nach den ersten sechs kurzen Folgen. Werden im Schnitt mehr als 30 % weggewischt, testen wir als Nächstes einen Vorgriff: 1 bis 1,5 Sekunden vom peinlichsten Moment vorneweg, dann die Szene.
 
 Hook- und Twist-Typen: `twists.md`.
 
