@@ -11,7 +11,7 @@ FONT = "C:/Windows/Fonts/arialbd.ttf"; EMOJI = "C:/Windows/Fonts/seguiemj.ttf"
 VF = f"scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1"
 AF = "aresample=48000,aformat=channel_layouts=stereo"
 KISS = "volume=2.2:enable='between(t,2.1,2.7)',"  # Schmatzgeräusch in Clip 2 hervorheben
-CROP4 = ",crop=675:1200:0:0,scale=1080:1920:flags=lanczos,setsar=1"  # RP 22.12.: dritte Hand am Lichtschalter wegschneiden, Nahaufnahme Gesicht + Handy
+CROP4 = ",crop=810:1440:270:165,scale=1080:1920:flags=lanczos,setsar=1"  # RP 22.12.: Handy weg, Hand am Lichtschalter bleibt (eine Hand), ohne Nachdreh
 CUTS = [("1", "clip1.mp4", 0.0, 6.0, "", ""), ("2", "clip2_v2.mp4", 0.0, 4.0, "", KISS), ("3", "clip3.mp4", 0.0, 5.6, "", ""), ("4", "clip4.mp4", 0.0, 3.2, CROP4, "")]
 
 
