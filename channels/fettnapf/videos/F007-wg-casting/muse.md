@@ -118,7 +118,7 @@ Dr. Berger speaks calmly and precisely with the voice and accent from her @Audio
 | Berger | Und i nehm des Zimmer. Hier duzet mir uns, gell, Tim? | Und ich nehm das Zimmer. Hier duzen wir uns, gell, Tim? |
 | Tim | … Willkommen, Helga. | … Willkommen, Helga. |
 
-**Einblendungen (Render):** „ZIMMER.“ in Napf-Rot ab dem gesprochenen Wort „Zimmer“, 1 s. Kein Endtext. Danach Schnitt zurück aufs Startbild (Loop).
+**Einblendungen (Render):** keine (RP 22.12.2026: die rote Einblendung „ZIMMER.“ wirkte am Übergang fehl am Platz). Kein Endtext. Danach Schnitt zurück aufs Startbild (Loop).
 
 **Referenzen für Muse:** @Image1 Tim master, @Image2 Tim sheet, @Image3 Berger master, @Image4 Berger sheet, @Image5 WG-Wohnzimmer, @Image6 Klemmbrett, @Image7 Schlüsselbund, @Image8 Schild WG-CASTING · @Audio1 Tim, @Audio2 Berger
 

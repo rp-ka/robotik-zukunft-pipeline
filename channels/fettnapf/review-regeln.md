@@ -93,4 +93,5 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 22.12.2026 | F007 Clip 4 | Rote Einblendung „ZIMMER.“ wirkt am Clip-Übergang merkwürdig | Rote Wort-Einblendung nur einmal pro Folge, nur für das Twist-Wort |
 | 22.12.2026 | F010 Clip 4 | Sophie hat eine Hand zu viel (Handy in einer Hand, Finger am Schalter) | C3: höchstens eine Handaufgabe pro Figur und Clip |
