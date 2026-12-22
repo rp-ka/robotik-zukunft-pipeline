@@ -27,7 +27,7 @@ Startbild: Standbild aus Clip 1, Tim auf einem Knie, hält Jonas' Hände, Jonas 
 | 5 | Tim | (versteht, breites Zahnlücken-Grinsen) … Safe. | … Safe. |
 | 5b | Jonas | (zieht die Jacke aus, hebt eine Orange vom Boden auf) Krass. Feierabend. | Krass. Feierabend. |
 
-**Render-Einblendungen:** nach Clip 3 Standbild 2 s „Was würdest du jetzt sagen?“ · in Clip 4 bei „Für euch beide.“ kurz „FÜR EUCH BEIDE.“ in Napf-Rot · in 5b Sticker „KRASS.“ mit Pop-Sound · Endtext „Hättest du dichtgehalten?“ · darunter Teilen-Einladung (RP 22.12.2026, nur Render, keine Muse-Kosten): „Schick das deinem Mitbewohner.“ mit kleinem Pfeil-Icon, 2 s, letzte Sekunde auch im Loop-Übergang
+**Render-Einblendungen:** nach Clip 3 Standbild 2 s „Was würdest du jetzt sagen?“ · in Clip 4 bei „Für euch beide.“ kurz „FÜR EUCH BEIDE.“ in Napf-Rot · in 5b Sticker „KRASS.“ mit Pop-Sound · Endtext = Teilen-Einladung (RP 22.12.2026, nur Render, keine Muse-Kosten): „Schick das deinem Mitbewohner.“ mit kleinem Pfeil-Icon, 2 s. Nur eine Aufforderung am Ende; die Frage „Hättest du dichtgehalten?“ kommt in den angepinnten Kommentar
 
 Sprechweise (in jeden Prompt): Tim speaks with the voice from his @Audio reference, fast, with a strong, clearly audible Berlin German dialect. Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. Jonas speaks with the voice from his @Audio reference, standard German without any dialect, sleepy, drawn-out and mumbling, chewing. All pronounce every line exactly as spelled. All dialogue is in German.
 
