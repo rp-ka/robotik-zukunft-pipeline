@@ -1,6 +1,6 @@
 # F008 Drehbuch: Die Generalprobe
 
-Stand 22.12.2026 · Status `idee` (wartet auf RPs Freigabe) · Terminvorschlag Mo., 28.12.2026, 18:00
+Stand 22.12.2026 · Status `idee`, Dreh freigegeben · Termin Mo., 28.12.2026, 18:00 (RP bestätigt)
 
 > **Bestätigte Ausnahme (RP 22.12.2026):** Der Twist ähnelt F009 (Sophie hat heimlich dasselbe getan wie Tim). Das ist so gewollt, F008 läuft am 28.12., F009 am 31.12.
 
