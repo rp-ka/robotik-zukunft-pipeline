@@ -110,9 +110,9 @@ Sound: light switch click, muffled party chatter. No music. No on-screen text, n
 Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio reference, with a strong, clearly audible Cologne (Kölsch) German sing-song. Tim speaks with the voice from his @Audio reference, with a strong, clearly audible Berlin German dialect. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 
-### Clip 4 (4 s): Sophie hat alles
+### Clip 4 (4 s): Runde zwei
 
-**Was man sieht:** Sophie allein am Lichtschalter rechts, der rechte Zeigefinger noch am Schalter, das Handy in der linken Hand hochgehalten, Bildschirm zu ihr gedreht. Sie schaut über das Handy hinweg nach links zu Tim, der in diesem Bild nicht zu sehen ist, beißt sich vor Lachen auf die Lippe und fragt zuckersüß.
+**Was man sieht:** Sophie allein am Lichtschalter neben der offenen Flurtür, ohne Handy (RP 22.12.2026: der Lichtschalter ist entscheidend). Ihre rechte Hand liegt am Lichtschalter, die linke hängt locker herunter. Takt 1 (0 bis 2,5 s): Sie schaut nach links zu Tim, der nicht im Bild ist, beißt sich vor Lachen auf die Lippe und fragt zuckersüß. Takt 2 (2,5 bis 4 s): Sie drückt den Schalter, das Licht geht aus. Der dunkle Schluss führt zurück ins Startbild.
 
 | Figur | Gesprochen | Untertitel |
 | --- | --- | --- |
@@ -126,12 +126,14 @@ Tante Gabi speaks loudly and warmly with the voice and accent from her @Audio re
 Vertical 9:16 photorealistic sitcom scene, New Year's Eve, warm party lighting, handheld camera feel.
 Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open), wearing a small glittery party hat.
 Location: the corner of Gabi's living room from @Image3; Sophie stands next to the light switch beside the open hallway door. No projector and no projection screen are in frame.
-Sophie, her right index finger still on the light switch, holds her phone up in her left hand, the screen facing her, and looks over the phone toward someone off-screen left, biting her lip to hold back laughter. She asks her line sweetly. Only Sophie is in this shot; the man she talks to is off-screen left and not visible.
+She has no phone. Her right hand rests on the light switch; her left arm hangs relaxed at her side, empty; she has exactly two hands and two arms.
+Beat 1 (first 2.5 seconds): she looks toward someone off-screen left, biting her lip to hold back laughter, and asks her line sweetly.
+Beat 2 (last 1.5 seconds): she presses the light switch with her right hand; the room light goes off, only the warm stripe of hallway light remains. Only Sophie is in this shot; the man she talks to is off-screen left and not visible.
 Dialogue:
 Sophie (Bavarian accent, sweet, barely holding back laughter): "Runde zwei, Schatz?"
 VOICES
 Camera: static medium close-up on Sophie.
-Sound: muffled party chatter. No music. No on-screen text, no subtitles, no logos, no readable writing on the phone screen.
+Sound: muffled party chatter, then the click of the light switch. No music. No on-screen text, no subtitles, no logos, no readable writing.
 Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. All pronounce every line exactly as spelled. All dialogue is in German.
 ```
 

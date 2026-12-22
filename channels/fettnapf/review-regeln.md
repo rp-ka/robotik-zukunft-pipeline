@@ -36,7 +36,7 @@ Der Prompt ist das Einzige, was das Videomodell sieht. Jeder Clip wird einzeln e
 | --- | --- | --- | --- |
 | C1 | B | Jeder Prompt ist vollständig. Kein Verweis auf andere Clips, Fassungen oder den deutschen Text. | F006: „Keine Querverweise“ |
 | C2 | B | Deutsche Beschreibung, Dialogtabelle und englischer Prompt sagen dasselbe. | F006: „Steht das auch so in der Drehanweisung?“ |
-| C3 | B | Wer steht wo, schaut wohin, hält was in welcher Hand: im Prompt festgelegt. Gibt es ein Gerät oder Schlüsselobjekt, steht dort, wie viele es gibt und wer es hält. | F006 Clip 3 |
+| C3 | B | Wer steht wo, schaut wohin, hält was in welcher Hand: im Prompt festgelegt. Gibt es ein Gerät oder Schlüsselobjekt, steht dort, wie viele es gibt und wer es hält. Höchstens eine Handaufgabe pro Figur und Clip; zwei Hände an zwei Orten (Handy und Schalter, Glas und Tür) nur mit „exactly two hands“ und eigenem Takt. | F006 Clip 3, F010 Clip 4 |
 | C4 | B | Höchstens zwei Figuren pro Clip. Wer erwähnt wird, aber nicht im Bild ist, ist ausdrücklich ausgeschlossen. | `prompts.md` |
 | C5 | H | Eine Handlung pro Clip, höchstens ein Positionswechsel. Mehr als zwei Schritte sind in Takte mit Sekunden geteilt und passen in die Länge. | F005 Clip 3, F006 |
 | C6 | H | Gefühle sind als sichtbare Handlung beschrieben („Grinsen verschwindet, Augen werden groß“), nicht nur als Adjektiv. | Prompt-Praxis |
@@ -93,3 +93,4 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 22.12.2026 | F010 Clip 4 | Sophie hat eine Hand zu viel (Handy in einer Hand, Finger am Schalter) | C3: höchstens eine Handaufgabe pro Figur und Clip |
