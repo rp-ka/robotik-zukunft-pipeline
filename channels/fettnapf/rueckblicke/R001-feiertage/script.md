@@ -4,14 +4,14 @@ Stand 22.12.2026, Status `skript-entwurf`, wartet auf Freigabe 2 (RP). Terminvor
 
 - **Idee:** Seit der Sache mit dem Teamchat (F004) muss Tim regelmäßig einen Bericht über seine Fettnäpfchen abgeben. Seine Folien reden alles schön, Sophie erzählt aus dem Off, wie es wirklich war.
 - **Format:** Querformat 16:9, 1920×1080. Die hochkanten Shorts laufen groß auf der Folie, daneben Tims Notizen.
-- **Länge:** rund 8 Minuten mit allen sieben Folgen, davon etwa die Hälfte neu. Dazu kommt eine exklusive neue Szene (Teil 8). Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
+- **Länge:** rund 9 Minuten mit allen acht Folgen, davon etwa die Hälfte neu. Dazu kommt eine exklusive neue Szene (Teil 9). Welche Folgen drin sind, entscheidet sich am 02.01. (siehe „Bausteine“).
 - **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr acht Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
 - **Tim und Jonas** sprechen nur über vorhandene Töne aus den Shorts: „Safe.“ (F001) und „Krass.“ (F002). Das kostet nichts und wird zum Running Gag.
 - **Quelle:** Frei erfunden, nur eigenes Material.
 
 ## Ablauf
 
-Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschneiden, sonst wirkt es wie eine Playlist. F006 und F008 haben nach den Regeln vom 22.12. nur noch Hook-Text über der ersten Szene. Dafür den Render ohne Hook-Text nehmen, weil Tims Folie die Einleitung übernimmt.
+Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschneiden, sonst wirkt es wie eine Playlist. F006, F008 und F010 haben nach den Regeln vom 22.12. nur noch Hook-Text über der ersten Szene. Dafür den Render ohne Hook-Text nehmen, weil Tims Folie die Einleitung übernimmt.
 
 ### 0. Einstieg (ca. 15 s)
 
@@ -111,13 +111,24 @@ Bei F001, F002, F004 und F005 Titelkarte, Standbildfrage und Endtext herausschne
 
 > Ja. I hab auch geübt. Wer von uns zwei zuerst angfangen hat, weiß nur der Jonas. Nächste Folie.
 
-### 8. Folie 8: „Technik: läuft“ (ca. 90 s) *(exklusive neue Szene, nur wenn F008 online ist)*
+### 8. Folie 8: „Fortbildung“ (ca. 20 s), dann F010 *(nur wenn F010 online ist)*
+
+**Bild:** Teilnahmeurkunde „Mitternachtskuss-Training“. Teilnehmer: T. Okafor. Bestanden: ☐. Darunter ein Lippenstift-Stempel.
+
+> Silvester bei der Tante Gabi. Viertel vor elf. Der Tim möcht den Kuss um Mitternacht vorher trainieren.
+> I hab gfilmt und des Licht ausgmacht. Mehr hab i net gmacht. Ehrlich.
+
+**Clip:** F010 (ca. 21 s)
+
+> Zwei Leut haben an dem Abend was glernt. Einer davon war die Tante Gabi.
+
+### 9. Folie 9: „Technik: läuft“ (ca. 90 s) *(exklusive neue Szene, nur wenn F008 online ist)*
 
 Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026). Sophie erzählt den Aufbau, gedreht werden nur die sechs Einstellungen, in denen man etwas sehen muss. Prompts: `szene-beamer.md`.
 
 **Bild:** Ein USB-Stick mit Glücksschwein, daneben zwei Dateien: „countdown.mp4“ und „fuer_sophie.mp4“. Beide sind mit „WICHTIG“ beschriftet. Der Mauszeiger wandert unsicher hin und her.
 
-> Silvester bei der Tante Gabi. Vierzig Leut, ein Beamer, und der Tim hat gsagt, er kümmert sich um die Technik.
+> Gleicher Abend, gleiche Wohnung. Vierzig Leut, ein Beamer, und der Tim hat gsagt, er kümmert sich um die Technik.
 > Er hat genau eine Aufgabe ghabt: um zwölf den Countdown starten. Auf dem Stick waren aber zwei Dateien.
 > Die zweite hat er kurz vorher im Bad aufgnommen. Nur für mich. Da macht er die ganze Verwandtschaft nach.
 > Es wird also zwölf. Alle schaun auf die Leinwand. Und der Tim klickt.
@@ -134,11 +145,11 @@ Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026
 
 > Den Countdown hat keiner gsehn. Die Tante Gabi will des jetzt jedes Jahr so.
 
-### 9. Folie 81: „Fragen?“ (ca. 30 s)
+### 10. Folie 81: „Fragen?“ (ca. 30 s)
 
 **Bild:** Leere weiße Folie, nur „Fragen?“ und riesig „81“ in Napf-Rot. Danach die Abstimmung mit einem Bild pro Folge.
 
-> Und des war die letzte Folie. Nummer einundachtzig. Es waren neun. I hab nachgfragt. Er hat gsagt, einundachtzig wirkt professioneller.
+> Und des war die letzte Folie. Nummer einundachtzig. Es waren zehn. I hab nachgfragt. Er hat gsagt, einundachtzig wirkt professioneller.
 > Jetzt seid ihr dran: Was war der Fettnapf des Monats? Schreibt's die Nummer in die Kommentare. Der Sieger kommt nächste Woche auf Folie eins.
 > Und falls euch einer eingfallen is, dem des auch passiert wär: Ihr wisst's, was zu tun is. Aber schaut's vorher, in welchem Chat ihr seid.
 
@@ -146,24 +157,20 @@ Aus F009 „Der Beamer um Mitternacht“, das als Short entfällt (RP 22.12.2026
 
 ## Bausteine
 
-F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. Teil 8 ist kein Short, setzt aber F008 voraus, weil Tim und Sophie dort zusammenkommen. Das neue kurze Silvester-Special kann als weiterer Baustein vor Teil 8 dazukommen, sobald es freigegeben ist.
+F001, F005, F004 und F002 sind fest. Teil 6, 7 und 8 kommen nur rein, wenn die jeweilige Folge bis zum 02.01. online ist. Teil 9 ist kein Short, setzt aber F008 voraus, weil Tim und Sophie dort zusammenkommen. F010 (22:45 Uhr) spielt am selben Abend vor Teil 9 (Mitternacht).
 
-**Anschluss an das Silvester-Special:** Alle drei Ideen spielen am selben Abend vor Mitternacht, Teil 8 beginnt um zwölf. Wird es Idee A (Tim zählt schon um 23 Uhr runter und küsst Sophie), endet Teil 8 stattdessen so:
-
-> Den echten Countdown hat dann keiner gsehn. Den Kuss um zwölf hat's auch net geben. Aber den hatten wir ja um elf schon geübt.
-
-
-- **Zahl der Folien:** In Teil 9 sagt Sophie die tatsächliche Zahl: neun mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
+- **Ohne F010:** Teil 9 beginnt mit „Silvester bei der Tante Gabi. Vierzig Leut, …“ statt „Gleicher Abend, gleiche Wohnung. …“.
+- **Zahl der Folien:** In Teil 9 sagt Sophie die tatsächliche Zahl: zehn mit allen Folgen, für jede fehlende Folge eine weniger. Foliennummern und Abstimmung entsprechend anpassen.
 - **Nur die vier festen Folgen:** knapp 6 Minuten, Sophie sagt „Es waren sechs.“
 
 ## Produktion
 
 | Posten | Menge | Kosten (Listenpreis) |
 | --- | --- | --- |
-| Neue Muse-Clips (nur Teil 8) | 34 s, mit Neudrehs höchstens 44 s | 3,52 $, bis Silvester mit Rabatt 1,76 $ |
+| Neue Muse-Clips (nur Teil 9) | 34 s, mit Neudrehs höchstens 44 s | 3,52 $, bis Silvester mit Rabatt 1,76 $ |
 | Folien und Diagramme | komplett im Render | 0 $ |
 | Bilder für Folien und zwei Orte (Muse Image 2) | höchstens 7 | 0,07 $ |
-| Sophies Stimme | rund 3.900 Zeichen, mit Wiederholungen rund 5.100 | im ElevenLabs-Abo |
+| Sophies Stimme | rund 4.200 Zeichen, mit Wiederholungen rund 5.400 | im ElevenLabs-Abo |
 
 Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 81 in F004. Sie bewegen sich ständig leicht: Zoom, Pfeile, Häkchen, Mauszeiger. Kein Standbild länger als 4 Sekunden.
 
@@ -171,7 +178,7 @@ Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 
 
 - **Titel:** „Tims Fettnäpfchen im Dezember: Er hat Folien gemacht. 😬“
 - **Thumbnail-Idee:** Tims eingefrorenes Grinsen neben dem Tortendiagramm „Wer war schuld?“, Text „ICH NICHT.“
-- **Angepinnter Kommentar:** „Fettnapf des Monats? 1 Zug, 2 Duschgel, 3 Teamchat, 4 Umzug, 5 Joghurt, 6 Generalprobe, 7 Beamer“ (nur die Folgen, die drin sind)
+- **Angepinnter Kommentar:** „Fettnapf des Monats? 1 Zug, 2 Duschgel, 3 Teamchat, 4 Umzug, 5 Joghurt, 6 Generalprobe, 7 Kuss im Dunkeln, 8 Beamer“ (nur die Folgen, die drin sind)
 - **Beschreibung:** Kapitelmarken je Folge, dann „Frei erfundene Geschichten. Video, Stimmen und Figuren mit KI erstellt.“
 - **KI-Kennzeichnung:** `contains_synthetic_media: true`
 
@@ -179,7 +186,7 @@ Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 
 
 | Check | Ergebnis |
 | --- | --- |
-| Eigenanteil | Etwa die Hälfte neu (rund 4:38 Sprechzeit und die Beamer-Szene): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
+| Eigenanteil | Etwa die Hälfte neu (rund 4:58 Sprechzeit und die Beamer-Szene): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
 | Leitplanken | In der Beamer-Szene werden nur Marotten nachgemacht, nie der Dialekt als Witz, und am Ende lachen alle mit. Niemand wird bloßgestellt. Sophie zieht Tim auf und mag ihn hörbar. Kein Witz über Dialekt oder Herkunft. |
-| Anschluss | Reihenfolge F006, F008, Beamer-Szene: erst neu in der WG, dann ein Paar, dann Silvester. |
+| Anschluss | Reihenfolge F006, F008, F010, Beamer-Szene: erst neu in der WG, dann ein Paar, dann Silvester. |
 | Verständlich ohne Vorwissen | Jede Folge wird in zwei Sätzen eingeführt, der Twist aber nicht verraten. |
