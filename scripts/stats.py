@@ -23,7 +23,6 @@ import argparse
 import datetime
 import json
 import os
-import pathlib
 import sys
 
 import publish
@@ -62,8 +61,8 @@ def clients(allow_login):
     if not creds or not creds.valid:
         if not allow_login:
             raise SystemExit("Kein gültiger Lesezugriff. Einmal mit --auth-only anmelden.")
-        secrets = pathlib.Path(os.environ.get("YOUTUBE_CLIENT_SECRETS",
-                                              publish.ROOT / "secrets" / "client_secret.json"))
+        # Relativer Pfad aus .env gilt ab Repo-Ordner, egal von wo das Skript startet.
+        secrets = publish.ROOT / os.environ.get("YOUTUBE_CLIENT_SECRETS", "secrets/client_secret.json")
         if not secrets.exists():
             raise SystemExit(f"OAuth-Client fehlt: {secrets} (siehe Kopf von publish.py).")
         creds = InstalledAppFlow.from_client_secrets_file(str(secrets), SCOPES).run_local_server(port=0)
