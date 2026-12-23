@@ -28,7 +28,8 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 | Wer ist hier das Problem? | 18–25 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung im Wochenrückblick |
 | Chatverlauf | 18–25 Sek. | Animierte Textnachrichten, gern mit kurzem Reaktionsclip, Twist in der letzten Nachricht |
 | Jonas erzählt's anders | 18–25 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
-| Tims Wochenbericht | ca. 6–7 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neu (Erzählung und Folien), alle gedrehten Clips stammen aus Shorts |
+| Typisch deutsch | 18–25 Sek. | Dienstags, ab 05.01.2027 (RP 23.12.2026): eine Alltagsregel, die jeder kennt, und wie ernst sie alle nehmen. Der Witz ist die Regel, nie eine Herkunft. Reihenname steht klein über dem Hook. Ideen: `ideen/longlist.md`, Nr. 13 bis 22 |
+| Tims Wochenbericht | ca. 6–7 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neu (Erzählung und Folien), alle gedrehten Clips stammen aus Shorts. Aufbau, Titel und Messwerte: `langvideos.md` |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.
 

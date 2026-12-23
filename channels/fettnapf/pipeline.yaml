@@ -12,6 +12,7 @@ channel:
     full_muse_shorts_per_week: 3       # je höchstens 25 erzeugte Sekunden inkl. Neudrehs
     hybrid_chat_shorts_per_week: 2     # Chat mit einem Reaktionsclip, je höchstens 10 Sekunden Muse
     no_muse_shorts_per_week: 2         # Streitfall und Jonas erzählt's anders
+    typisch_deutsch: tuesday           # feste Reihe ab 05.01.2027 (RP 23.12.2026), zählt in die Shorts oben hinein
     weekly_recap: 1                    # Tims Wochenbericht, 16:9, rund 6 bis 7 Minuten, sonntags 16 Uhr
 
 budget:

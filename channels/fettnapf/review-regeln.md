@@ -86,6 +86,8 @@ A, B, D2, D6, D8, E und F gelten genauso. C entfällt, weil nichts neu gedreht w
 | R1 | B | Mindestens die Hälfte ist neues Material. | `bible.md` |
 | R2 | B | Die Erzählung passt zu dem, was in den eingespielten Folgen wirklich passiert, und verrät deren Twist nicht vorher. | R001 |
 | R3 | B | Fällt eine optionale Folge weg, stimmen Zahlen, Übergänge und Verweise weiter. | R001 |
+| R4 | B | Die ersten 30 Sekunden lösen den Titel ein und öffnen eine Frage, die erst im letzten Fünftel beantwortet wird. | `langvideos.md` |
+| R5 | H | Jeder Teil löst den nächsten aus, kein Übergang wie „nächste Folie“. Nach der letzten Pointe höchstens 20 Sekunden. | `langvideos.md` |
 
 ## Durchgerutscht
 

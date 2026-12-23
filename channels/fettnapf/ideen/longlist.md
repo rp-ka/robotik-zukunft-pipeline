@@ -1,6 +1,6 @@
 # Longlist: Ideen für weitere Shorts
 
-Stand 22.12.2026. Alle Ideen sind Status `idee` und noch nicht freigegeben. F-Nummern gibt es erst, wenn RP eine Idee auswählt.
+Stand 22.12.2026. Alle Ideen sind Status `idee` und noch nicht freigegeben, außer Nr. 13 (eingeplant als F011). F-Nummern gibt es erst, wenn RP eine Idee auswählt.
 
 **Maßstab (RP):** in 20 Sekunden ohne Vorwissen verständlich, eine Situation, eine Pointe. Dazu höchstens zwei Figuren pro Clip und 18 bis 25 Sekunden Muse, also rund 1,50 bis 2 $ Listenpreis pro Folge. Aus Communitys stammt nur die Grundsituation, nie der Text (`bible.md`, Quellenregeln).
 
@@ -126,8 +126,9 @@ Eine Frau winkt wild, Tim ignoriert sie stolz und steigt ins Taxi. Sie rennt hin
 Der Witz ist immer die Regel und wie ernst sie alle nehmen, nie eine Herkunft. Jede Folge funktioniert mit genau einer Regel, die in Deutschland, Österreich und der Schweiz jeder kennt.
 
 ### 13. Zusammen oder getrennt?
+- **Eingeplant (RP 23.12.2026):** F011, Start der Reihe „Typisch deutsch“, Di., 05.01.2027, 18:00. Das Drehbuch schreibt der Shorts-Thread.
 - **Hook-Text:** „Die schlimmste Frage beim **Date**.“
-- **Ablauf:** Tim und Sophie im Restaurant. Kellner aus dem Off: „Zusammen oder getrennt?“ Tim wird rot, nimmt Sophies Hand, feierlich: „Zusammen. Seit fünf Tagen.“
+- **Ablauf:** Tim und Sophie im Restaurant. Kellner aus dem Off: „Zusammen oder getrennt?“ Tim wird rot, nimmt Sophies Hand, feierlich: „Zusammen. Seit acht Tagen.“
 - **Pointe:** Sophie: „Tim. Er meint die Rechnung.“ Pause. Tim: „… Getrennt.“
 - **Loop:** Sophie zieht die Hand weg, der Kellner: „Also getrennt?“
 - **Inspiration:** Getrennt zahlen ist normal, sogar beim Date ([Deutschland Decoded](https://deutschlanddecoded.com/2026/11/24/culture-shock-in-germany/)).
@@ -201,6 +202,6 @@ Der Witz ist immer die Regel und wie ernst sie alle nehmen, nie eine Herkunft. J
 - **Nie direkt hintereinander:** 7, 10, 11, 14, 20, 21 und 22 (Tim gegen Berger), 4 und 9 (Gabis Essen), 15 und 18 (Besuch bei Gabi).
 - **Auto innen** nur einmal bauen und für 3 und 11 nutzen.
 - **Ohne neue Bilder drehbar:** 1, 2, 7, 10, 15, 17, 18, 20, 21 und 22, sobald die WG-Orte aus F006 und F008 da sind.
-- **„Typisch deutsch“ als feste Rubrik:** eine Folge pro Woche, immer am selben Tag. Im Hook steht klein „Typisch deutsch“ als Reihenname.
+- **„Typisch deutsch“ als feste Rubrik (RP 23.12.2026):** jeden Dienstag eine Folge, Start am 05.01.2027 mit Nr. 13. Im Hook steht klein „Typisch deutsch“ als Reihenname.
 - **Leitplanken geprüft:** kein Witz über Körper, Herkunft, Krankheit oder Dialekt, niemand kommt zu Schaden.
 - **Aussortiert:** Geschichten über Unfälle auf der Toilette, Nacktheit, Trauer, Krankheit und Behinderung. Davon gab es viele, sie passen nicht zum Kanal.
