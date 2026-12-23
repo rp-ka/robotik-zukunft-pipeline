@@ -23,7 +23,7 @@ Maßstab ist jemand, der den Kanal nicht kennt, einmal schaut und nicht zurücks
 | --- | --- | --- | --- |
 | B1 | B | Für jede Figur ist klar, **woher** sie weiß, was sie weiß, und warum sie Zugang hat (Handy, Kamera, Schlüssel, Raum). | F006: „Hat er auch Zugriff auf die Kamera?“ |
 | B2 | B | Zeiten, Wochentage, Mengen und Dauern passen zueinander, in Dialog, Einblendung und Überblick. | F006, F009 |
-| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. | Continuity-Praxis |
+| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. Jedes Requisit ist in jedem Clip, in dem es vorkommt, wortgleich beschrieben (Farbe, Form, Verpackung); nach dem Dreh zusätzlich Abgleich der fertigen Clips laut README. | Continuity-Praxis, F005 |
 | B4 | B | Figuren reagieren auf das, was gerade passiert ist, und jede Handlung hat einen erkennbaren Grund. | F005 |
 | B5 | B | Anschluss an andere Folgen: Beziehungsstand und Wohnsituation passen zum geplanten Sendetermin. | F006 bis F009 |
 | B6 | H | Eine Figur spielt nie plötzlich eine andere Rolle als in früheren Folgen. | F002: Gabi als Sophies Mutter |
@@ -93,5 +93,7 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 23.12.2026 | F001, F005 | Untertitel verraten die Pointe zu früh | README Regel 1: Untertitel erst zum gesprochenen Wort |
+| 23.12.2026 | F005 | Duschgel und Karte sehen am Ende anders aus | B3 geschärft, README Regel 2: Abgleich der fertigen Clips |
 | 22.12.2026 | F007 Clip 4 | Rote Einblendung „ZIMMER.“ wirkt am Clip-Übergang merkwürdig | Rote Wort-Einblendung nur einmal pro Folge, nur für das Twist-Wort |
 | 22.12.2026 | F010 Clip 4 | Sophie hat eine Hand zu viel (Handy in einer Hand, Finger am Schalter) | C3: höchstens eine Handaufgabe pro Figur und Clip |

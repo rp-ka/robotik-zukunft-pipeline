@@ -37,4 +37,10 @@ Dieser Ordner nutzt dieselben Skripte unter `scripts/` wie Kanal 1 (Stimme, Zeit
 
 Kein Drehbuch (`muse.md` oder `script.md`) und kein Wochenrückblick geht ohne Review zu RP, auch wenn Idee und Drehbuch zusammen freigegeben werden. Ändert sich das Drehbuch danach, wird vor dem Dreh noch einmal geprüft (`python3 scripts/script_lint.py --gate <Ordner>`).
 
+## Feste Regeln für Dreh und Render (RP 23.12.2026)
+
+1. **Untertitel und Einblendungen erst zum gesprochenen Wort.** Untertitel erscheinen satzweise ab dem Wort, mit dem der Satz gesprochen beginnt (Zeit aus Whisper, nicht aus dem Drehbuch). Eine Pointe steht nie vorher im Bild, auch nicht als Teil eines längeren Untertitelblocks: Pointensätze bekommen einen eigenen Block. Vor dem Render die Zeiten aller Blöcke gegen Whisper prüfen, Abweichung höchstens 0,2 s. Beleg: F001 „Sie sind eingestellt“ rund 3 s zu früh, F005 „2023“ rund 2 s zu früh.
+2. **Requisiten und Kleidung über alle fertigen Clips vergleichen.** Nach dem Dreh und vor dem Render von jedem Clip ein Standbild am Anfang und am Ende nebeneinanderlegen und Requisiten, Kleidung, Hände und Positionen abgleichen. Weicht etwas ab, wird geschnitten, zugeschnitten oder nachgedreht, bevor gerendert wird. Ergebnis kurz in `approvals.md` vermerken. Beleg: F005, die blauen Flaschen werden zur türkis-orangen Schachtel, die Karte wechselt ihr Muster.
+3. **Stimmen angleichen.** Spricht eine Figur in mehreren Clips, gehen ihre Sätze durch ElevenLabs Speech-to-Speech mit der festen Stimme der Figur (`make_sts.py`), damit sie überall gleich klingt (RP 22.12.2026, F007). Vorher an jedem Clip-Übergang prüfen, ob Muse Wortreste erzeugt hat.
+
 Claude setzt niemals einen Freigabe-Status selbst. Gearbeitet wird im Wochenstapel: Ideen, Skripte und Videos jeweils gesammelt freigeben.
