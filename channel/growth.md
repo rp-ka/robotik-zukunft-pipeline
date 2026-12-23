@@ -24,6 +24,8 @@ Was wir bewusst nicht übernehmen: Werbung für Animations-Tools aus dem Transkr
 
 Nach 7 Tagen pro Video in `channel/hooks.md` (Protokoll) eintragen, aus YouTube Studio:
 
+Aufrufe, Wiedergabedauer und Bindung liefert `python scripts/stats.py` (Kanal 2 mit `--channel fettnapf`). Klickrate und „Weggewischt“ gibt es nur in Studio.
+
 - **Aufrufe nach 7 Tagen**
 - **Klickrate (CTR)** der Impressionen
 - **Ø angesehene Dauer in Prozent**
