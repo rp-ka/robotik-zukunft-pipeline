@@ -1,0 +1,70 @@
+{
+ "tag": "[light Bavarian German accent] [warm, dry humor]",
+ "blocks": [
+  {"id": "n0", "saetze": [
+   ["Des is der Tim.", "Das ist der Tim."],
+   ["Und i bin net die, vor der er da kniet.", "Und ich bin nicht die, vor der er da kniet."],
+   ["Des is der Jonas, sein Mitbewohner.", "Das ist Jonas, sein Mitbewohner."],
+   ["I bin die Sophie.", "Ich bin die Sophie."],
+   ["Der Tim übt nämlich alles vorher.", "Tim übt nämlich alles vorher."],
+   ["Immer mit den Falschen.", "Immer mit den Falschen."],
+   ["Seit dem Abend sind wir trotzdem zusammen.", "Seit dem Abend sind wir trotzdem zusammen."],
+   ["Aber i frag mi die ganze Zeit: Komm i da auch amal dran?", "Aber ich frag mich die ganze Zeit: Komm ich da auch mal dran?"],
+   ["Aber von vorn.", "Aber von vorn."]]},
+  {"id": "n1", "saetze": [
+   ["Angfangen hat's in der Arbeit.", "Angefangen hat's in der Arbeit."],
+   ["Der Tim is mein Kollege.", "Tim ist mein Kollege."],
+   ["Nett.", "Nett."],
+   ["Bissl laut.", "Bisschen laut."],
+   ["I hab ihm in der Kaffeeküche eine ganz normale Frage gstellt.", "Ich hab ihm in der Kaffeeküche eine ganz normale Frage gestellt."]]},
+  {"id": "n2", "saetze": [
+   ["Der Jonas hat gwusst, dass's ein Umzug is.", "Jonas hat gewusst, dass es ein Umzug ist."],
+   ["Gsagt hat er nix.", "Gesagt hat er nichts."],
+   ["Und der Tim hat sogar vor dem Spiegel geübt.", "Und Tim hat sogar vor dem Spiegel geübt."],
+   ["Aber dann hat er vierunddreißig Kistn tragen.", "Aber dann hat er 34 Kisten getragen."],
+   ["Im guten Hemd.", "Im guten Hemd."],
+   ["Und hat sich net einmal beschwert.", "Und hat sich nicht einmal beschwert."],
+   ["Da hab i des erste Mal denkt: Mei.", "Da hab ich das erste Mal gedacht: Mei."],
+   ["Der is ja süß.", "Der ist ja süß."]]},
+  {"id": "n3", "saetze": [
+   ["An meinem freien Samstag regnet's dann in der neuen Wohnung durchs Dach.", "An meinem freien Samstag regnet's dann in der neuen Wohnung durchs Dach."],
+   ["Statt Date sagt der Tim: Zieh doch zu uns.", "Statt Date sagt Tim: Zieh doch zu uns."],
+   ["„Uns“ heißt: er und der Jonas.", "„Uns“ heißt: er und Jonas."],
+   ["Drei Leut, ein Kühlschrank.", "Drei Leute, ein Kühlschrank."],
+   ["Und dann verschwindet jeden Tag ein Joghurt.", "Und dann verschwindet jeden Tag ein Joghurt."]]},
+  {"id": "n4", "saetze": [
+   ["Der Jonas hat's mir natürlich sofort erzählt.", "Jonas hat's mir natürlich sofort erzählt."],
+   ["Und i denk mir: Wenn i mit dem zusammen bin, brauch ma ein Schloss am Kühlschrank.", "Und ich denk mir: Wenn ich mit dem zusammen bin, brauchen wir ein Schloss am Kühlschrank."],
+   ["Moment.", "Moment."],
+   ["„Wenn i mit dem zusammen bin“?", "„Wenn ich mit dem zusammen bin“?"]]},
+  {"id": "n5", "saetze": [
+   ["Ja.", "Ja."],
+   ["I war verknallt.", "Ich war verknallt."],
+   ["Und gsagt hab i natürlich nix.", "Und gesagt hab ich natürlich nichts."],
+   ["Der Tim hat auch nix gsagt.", "Tim hat auch nichts gesagt."],
+   ["Der hat lieber geübt.", "Der hat lieber geübt."],
+   ["Diesmal mit dem Jonas.", "Diesmal mit Jonas."],
+   ["Des is die Szene vom Anfang.", "Das ist die Szene vom Anfang."],
+   ["Aber da war sie noch net vorbei.", "Aber da war sie noch nicht vorbei."]]},
+  {"id": "n6", "saetze": [
+   ["Also ja.", "Also ja."],
+   ["I hab am selben Tag auch geübt.", "Ich hab am selben Tag auch geübt."],
+   ["Bei mir hat der Jonas den Tim gspielt.", "Bei mir hat Jonas den Tim gespielt."],
+   ["Des war weniger Aufwand.", "Das war weniger Aufwand."],
+   ["Und so sind wir zusammenkommen.", "Und so sind wir zusammengekommen."],
+   ["Jetzt könnt des a schönes Ende sein.", "Jetzt könnte das ein schönes Ende sein."],
+   ["Aber dann war Silvester.", "Aber dann war Silvester."],
+   ["Bei seiner Familie.", "Bei seiner Familie."],
+   ["Und der Tim will den Kuss um Mitternacht vorher üben.", "Und Tim will den Kuss um Mitternacht vorher üben."]]},
+  {"id": "n7", "saetze": [
+   ["Der Spiegel.", "Der Spiegel."],
+   ["Der Jonas.", "Der Jonas."],
+   ["Die Tante Gabi.", "Die Tante Gabi."],
+   ["Auf der Liste fehlt eigentlich nur eine.", "Auf der Liste fehlt eigentlich nur eine."]]},
+  {"id": "n8", "saetze": [
+   ["Habt's ihr's peinlicher gschafft?", "Habt ihr's peinlicher geschafft?"],
+   ["Dann schreibt's mir, wie ihr zusammenkommen seid.", "Dann schreibt mir, wie ihr zusammengekommen seid."],
+   ["Und jetzt will jemand bei uns einziehen.", "Und jetzt will jemand bei uns einziehen."],
+   ["Seine Chefin.", "Seine Chefin."]]}
+ ]
+}

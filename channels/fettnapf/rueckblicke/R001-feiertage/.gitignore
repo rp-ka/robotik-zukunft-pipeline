@@ -1,0 +1,4 @@
+render_tmp/
+voice/
+*.mp4
+__pycache__/
