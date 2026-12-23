@@ -39,6 +39,7 @@ Der Prompt ist das Einzige, was das Videomodell sieht. Jeder Clip wird einzeln e
 | C3 | B | Wer steht wo, schaut wohin, hält was in welcher Hand: im Prompt festgelegt. Gibt es ein Gerät oder Schlüsselobjekt, steht dort, wie viele es gibt und wer es hält. Höchstens eine Handaufgabe pro Figur und Clip; zwei Hände an zwei Orten (Handy und Schalter, Glas und Tür) nur mit „exactly two hands“ und eigenem Takt. | F006 Clip 3, F010 Clip 4 |
 | C4 | B | Höchstens zwei Figuren pro Clip. Wer erwähnt wird, aber nicht im Bild ist, ist ausdrücklich ausgeschlossen. | `prompts.md` |
 | C5 | H | Eine Handlung pro Clip, höchstens ein Positionswechsel. Mehr als zwei Schritte sind in Takte mit Sekunden geteilt und passen in die Länge. | F005 Clip 3, F006 |
+| C11 | B | Zwei Clips direkt hintereinander haben nie dieselbe Kameraeinstellung: entweder ein Take am Stück (bis 12 s) oder ein sichtbarer Wechsel der Einstellung am Schnitt. | RP 23.12., F011 |
 | C6 | H | Gefühle sind als sichtbare Handlung beschrieben („Grinsen verschwindet, Augen werden groß“), nicht nur als Adjektiv. | Prompt-Praxis |
 | C7 | B | Kein lesbarer Text im Prompt verlangt. Schrift, Zettel, Displays und Uhrzeiten kommen aus dem Render. | `prompts.md` |
 | C8 | H | Licht passt zur Tageszeit der Zeitangabe. | Continuity-Praxis |
@@ -93,6 +94,7 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 23.12.2026 | F011 | Vier Clips mit identischer Einstellung, Sprünge vorprogrammiert | C11 neu, README Regel 4 |
 | 23.12.2026 | F001, F005 | Untertitel verraten die Pointe zu früh | README Regel 1: Untertitel erst zum gesprochenen Wort |
 | 23.12.2026 | F005 | Duschgel und Karte sehen am Ende anders aus | B3 geschärft, README Regel 2: Abgleich der fertigen Clips |
 | 22.12.2026 | F007 Clip 4 | Rote Einblendung „ZIMMER.“ wirkt am Clip-Übergang merkwürdig | Rote Wort-Einblendung nur einmal pro Folge, nur für das Twist-Wort |
