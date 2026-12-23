@@ -189,12 +189,15 @@ E = {
     "alsich": lambda p: (p.person("jonas", 300, 430, 1.1), p.text(300, 870, "„Tim“", 64, RED)),
     "herz6": lambda p: p.heart(945, 420, 75),
     "huete": lambda p: (hat(p, 775, 330), hat(p, 1115, 330)), "konf": confetti,
-    "uhr": lambda p: (p.oval(1610, 480, 150, 150, fill="white", w=9), p.line([(1610, 480), (1610, 380)], w=10), p.line([(1610, 480), (1612, 412)], RED, 10), p.oval(1610, 480, 9, 9, fill=INK), p.text(1610, 700, "Übungskuss?", 66, RED, rot=4)),
+    "uhr": lambda p: (p.oval(1610, 480, 150, 150, fill="white", w=9), p.line([(1610, 480), (1610, 380)], w=10), p.line([(1610, 480), (1612, 412)], RED, 10), p.oval(1610, 480, 9, 9, fill=INK), p.text(1610, 700, "Probe 3", 84, RED, rot=4)),
     "t7": title("Mit wem Tim schon geübt hat"),
     "l0": liste(0, "Spiegel", 1), "l1": liste(1, "Jonas", 1), "l2": liste(2, "Tante Gabi", 1), "l3": liste(3, "Sophie", 0),
     "t8": lambda p: p.text(960, 115, "Und ihr?", 120),
     "komm": lambda p: (p.bubble(540, 420, 400, 180, 330, 700), p.text(540, 380, "Wie seid ihr", 74), p.text(540, 465, "zusammengekommen?", 74)),
     "tuer": lambda p: (p.rect(1180, 215, 480, 640, "#e9dcc3", w=10), p.oval(1615, 560, 14, 14, fill=YEL)),
+    "t9": title("Nächste Folge"),
+    "abo": lambda p: (p.rect(250, 420, 640, 190, RED, w=10), p.text(570, 512, "ABONNIEREN", 112, "white"), p.line([(905, 700), (840, 625)], w=12), p.line([(838, 668), (836, 622), (884, 628)], w=12)),
+    "chefn": lambda p: p.text(1420, 915, "Tims Chefin", 60),
     "ding": lambda p: p.text(1050, 235, "Ding dong!", 76, BLUE, rot=10), "chef": chefin,
 }
 

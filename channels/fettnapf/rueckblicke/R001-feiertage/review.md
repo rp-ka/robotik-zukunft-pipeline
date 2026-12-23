@@ -1,7 +1,7 @@
 # Review R001
 
-- **Fassung:** `d7052b476383`
-- **Datum:** 23.12.2026 · **Runden:** 2
+- **Fassung:** `cc057beb6d96`
+- **Datum:** 23.12.2026 · **Runden:** 4 (zwei vor Freigabe 2, je eine für Schluss und Einstieg nach RPs Rückmeldung)
 - **Ergebnis:** bereit für RP
 
 ## Behoben
@@ -13,11 +13,16 @@
 | D2 | vor F010 | Tante Gabi vorab genannt | „Bei seiner Familie“, Namensschild erst bei Licht |
 | B1 | nach F006 | unklar, woher Sophie es weiß | Jonas hat es ihr erzählt |
 | A3, A5, D8, E2 | Bildangaben | Lücken im Bild, Zeitangabe F008, Schlusspointe nur als Ton | ergänzt |
+| R4 | Einstieg (RP) | Versprechen unklar | „Drei Proben, drei Katastrophen. Und trotzdem sind wir heut ein Paar.“, Proben-Zähler im ganzen Video |
+| R7 | Schluss (RP) | Chefin ohne Zusammenhang | als „nächste Folge“ mit Abo-Hinweis |
+| D6 | Einstieg | „wart's ab“ nah an „Wartet bis zum Ende“ | gestrichen |
+| R5, R6 | Teil 2 und 4 | Joghurt wirkte wie eine zweite Geschichte | „Geübt hat er da ausnahmsweise nix“, „Und jetzt kommt Probe drei“ |
+| D8, R3 | Schluss | „Sophie“ zu früh lesbar, Ausfall von F007 offen | erst auf „nur eine“, Ersatzsatz ergänzt |
 
 ## Abgelehnt oder offen
 keine
 
-Der Blocker aus Runde 2 (R4) ist mit dem vorgeschlagenen Satz behoben. Eine dritte Runde gab es laut Skill nicht.
+Runde 3 und 4 ohne Blocker, die Hinweise aus Runde 4 sind danach eingearbeitet.
 
 ## Entscheidungen für RP
 keine

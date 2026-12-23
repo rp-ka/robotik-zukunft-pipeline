@@ -86,9 +86,10 @@ A, B, D2, D6, D8, E und F gelten genauso. C entfällt, weil nichts neu gedreht w
 | R1 | B | Mindestens die Hälfte ist neues Material. | `bible.md` |
 | R2 | B | Die Erzählung passt zu dem, was in den eingespielten Folgen wirklich passiert, und verrät deren Twist nicht vorher. | R001 |
 | R3 | B | Fällt eine optionale Folge weg, stimmen Zahlen, Übergänge und Verweise weiter. | R001 |
-| R4 | B | Die ersten 30 Sekunden lösen den Titel ein und öffnen eine Frage, die erst im letzten Fünftel beantwortet wird. | `langvideos.md` |
+| R4 | B | Die ersten 30 Sekunden lösen den Titel ein, sprechen das Versprechen des Videos in einem Satz aus und öffnen eine Frage, die erst im letzten Fünftel beantwortet wird. | `langvideos.md` |
 | R5 | H | Jeder Teil löst den nächsten aus, kein Übergang wie „nächste Folie“. Nach der letzten Pointe höchstens 20 Sekunden. | `langvideos.md` |
 | R6 | B | Die Geschichte passt in einen Satz und hat eine Ebene. Höchstens drei Hauptfiguren, jede wird beim ersten Auftritt vorgestellt. Wer keinen Short kennt, versteht alles. | R001: „wirkt noch kompliziert“ |
+| R7 | H | Ein Ausblick am Ende ist klar als nächste Folge erkennbar, erklärt neue Figuren und mündet in den Abo-Hinweis. | R001: Chefin am Schluss |
 
 ## Durchgerutscht
 
@@ -96,4 +97,6 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 23.12.2026 | R001 | Versprechen im Einstieg unklar | R4 geschärft |
+| 23.12.2026 | R001 | „Warum kommt am Ende das noch mit der Chefin?“ Teaser ohne Zusammenhang | R7 neu |
 | 23.12.2026 | R001 | Zu kompliziert, setzt Figuren und Shorts voraus | R6 neu |

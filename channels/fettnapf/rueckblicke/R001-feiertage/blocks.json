@@ -2,15 +2,17 @@
  "tag": "[light Bavarian German accent] [warm, dry humor]",
  "blocks": [
   {"id": "n0", "saetze": [
-   ["Des is der Tim.", "Das ist der Tim."],
-   ["Und i bin net die, vor der er da kniet.", "Und ich bin nicht die, vor der er da kniet."],
-   ["Des is der Jonas, sein Mitbewohner.", "Das ist Jonas, sein Mitbewohner."],
-   ["I bin die Sophie.", "Ich bin die Sophie."],
-   ["Der Tim übt nämlich alles vorher.", "Tim übt nämlich alles vorher."],
+   ["Schön, gell?", "Schön, oder?"],
+   ["Nur: I bin die Sophie.", "Nur: Ich bin die Sophie."],
+   ["Des da is der Jonas, sein Mitbewohner.", "Das da ist Jonas, sein Mitbewohner."],
+   ["Mein Freund, der Tim, übt nämlich alles vorher.", "Mein Freund Tim übt nämlich alles vorher."],
+   ["Des Date.", "Das Date."],
+   ["Des Liebesgeständnis.", "Das Liebesgeständnis."],
+   ["Den Kuss an Silvester.", "Den Kuss an Silvester."],
    ["Immer mit den Falschen.", "Immer mit den Falschen."],
-   ["Seit dem Abend sind wir trotzdem zusammen.", "Seit dem Abend sind wir trotzdem zusammen."],
-   ["Aber i frag mi die ganze Zeit: Komm i da auch amal dran?", "Aber ich frag mich die ganze Zeit: Komm ich da auch mal dran?"],
-   ["Aber von vorn.", "Aber von vorn."]]},
+   ["Drei Proben, drei Katastrophen.", "Drei Proben, drei Katastrophen."],
+   ["Und trotzdem sind wir heut ein Paar.", "Und trotzdem sind wir heute ein Paar."],
+   ["Und die dritte Probe war die schlimmste.", "Und die dritte Probe war die schlimmste."]]},
   {"id": "n1", "saetze": [
    ["Angfangen hat's in der Arbeit.", "Angefangen hat's in der Arbeit."],
    ["Der Tim is mein Kollege.", "Tim ist mein Kollege."],
@@ -31,7 +33,8 @@
    ["Statt Date sagt der Tim: Zieh doch zu uns.", "Statt Date sagt Tim: Zieh doch zu uns."],
    ["„Uns“ heißt: er und der Jonas.", "„Uns“ heißt: er und Jonas."],
    ["Drei Leut, ein Kühlschrank.", "Drei Leute, ein Kühlschrank."],
-   ["Und dann verschwindet jeden Tag ein Joghurt.", "Und dann verschwindet jeden Tag ein Joghurt."]]},
+   ["Geübt hat er da ausnahmsweise nix.", "Geübt hat er da ausnahmsweise nichts."],
+   ["Dafür verschwindet jeden Tag ein Joghurt.", "Dafür verschwindet jeden Tag ein Joghurt."]]},
   {"id": "n4", "saetze": [
    ["Der Jonas hat's mir natürlich sofort erzählt.", "Jonas hat's mir natürlich sofort erzählt."],
    ["Und i denk mir: Wenn i mit dem zusammen bin, brauch ma ein Schloss am Kühlschrank.", "Und ich denk mir: Wenn ich mit dem zusammen bin, brauchen wir ein Schloss am Kühlschrank."],
@@ -55,7 +58,7 @@
    ["Jetzt könnt des a schönes Ende sein.", "Jetzt könnte das ein schönes Ende sein."],
    ["Aber dann war Silvester.", "Aber dann war Silvester."],
    ["Bei seiner Familie.", "Bei seiner Familie."],
-   ["Und der Tim will den Kuss um Mitternacht vorher üben.", "Und Tim will den Kuss um Mitternacht vorher üben."]]},
+   ["Und jetzt kommt Probe drei.", "Und jetzt kommt Probe drei."]]},
   {"id": "n7", "saetze": [
    ["Der Spiegel.", "Der Spiegel."],
    ["Der Jonas.", "Der Jonas."],
@@ -64,7 +67,8 @@
   {"id": "n8", "saetze": [
    ["Habt's ihr's peinlicher gschafft?", "Habt ihr's peinlicher geschafft?"],
    ["Dann schreibt's mir, wie ihr zusammenkommen seid.", "Dann schreibt mir, wie ihr zusammengekommen seid."],
-   ["Und jetzt will jemand bei uns einziehen.", "Und jetzt will jemand bei uns einziehen."],
-   ["Seine Chefin.", "Seine Chefin."]]}
+   ["Und in der nächsten Folge will dem Tim seine Chefin bei uns einziehen.", "Und in der nächsten Folge will Tims Chefin bei uns einziehen."],
+   ["Ja. Wirklich.", "Ja. Wirklich."],
+   ["Abonniert's den Kanal, dann verpasst's des net.", "Abonniert den Kanal, dann verpasst ihr das nicht."]]}
  ]
 }

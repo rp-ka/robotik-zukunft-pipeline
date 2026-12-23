@@ -37,6 +37,7 @@ Stand 23.12.2026. Gilt für den Wochenrückblick und jedes andere Querformat-Vid
 - Eine Geschichte, die in einen Satz passt. Keine zweite Ebene, keine Rätsel nebenbei.
 - Höchstens drei Hauptfiguren. Jede wird beim ersten Auftritt mit einem halben Satz vorgestellt.
 - Nur Folgen, die zur Geschichte gehören, in zeitlicher Reihenfolge. Übrige Folgen kommen in ein späteres Langvideo.
+- Am Schluss steht ein Ausblick nur als „nächste Folge“ mit Abo-Hinweis, nie als neue Handlung.
 - Lieber vier Szenen, die zusammengehören, als acht aus derselben Woche.
 
 ### 1. Verpackung vor Drehbuch
