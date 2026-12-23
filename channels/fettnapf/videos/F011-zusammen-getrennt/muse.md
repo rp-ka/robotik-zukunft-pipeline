@@ -100,5 +100,5 @@ Tim speaks with the voice from his @Audio reference, with a strong, clearly audi
 - Tim und Sophie wie Referenz, Tim links, Sophie rechts, Dreiviertelprofil; Kellner nie im Bild, Blicke zum Kellner knapp an der Kamera vorbei. „Seit acht Tagen“ gilt nur beim Termin 5.1.
 - Hände: Tims rechte hält Sophies linke von Clip 1, Takt 2 bis Clip 2, Takt 3, dann zieht Sophie sie weg; jede Figur hat genau zwei Hände.
 - Requisiten über alle Clips gleich: Kerze in der Flasche, roter Napf mit Brötchen (README Regel 2).
-- Untertitel und Kellnerstimme erst zum gesprochenen Wort (README Regel 1). Tims und Sophies Stimmen über alle Clips angleichen (README Regel 4).
+- Untertitel und Kellnerstimme erst zum gesprochenen Wort (README Regel 1). Tims und Sophies Stimmen über alle Clips angleichen (README Regel 3).
 - Leitplanke: harmloses Missverständnis, kein echter Streit, Sophie ist amüsiert, nicht verletzt.
