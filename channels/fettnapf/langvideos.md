@@ -1,6 +1,6 @@
 # Best Practices für Langvideos (Fettnapf)
 
-Stand 23.12.2026. Gilt für „Tims Wochenbericht“ und jedes andere Querformat-Video über drei Minuten. Für Shorts gelten `bible.md` und die Erkenntnisse aus der Auswertung.
+Stand 23.12.2026. Gilt für den Wochenrückblick und jedes andere Querformat-Video über drei Minuten. Für Shorts gelten `bible.md` und die Erkenntnisse aus der Auswertung.
 
 **Kennzeichen:** **Belegt** = YouTube selbst oder eigene Messwerte. **Hinweis** = Daten Dritter, nur als Richtung brauchbar. **Annahme** = unser Schluss daraus, wird am Piloten geprüft.
 
@@ -32,6 +32,13 @@ Stand 23.12.2026. Gilt für „Tims Wochenbericht“ und jedes andere Querformat
 
 ## Regeln für unsere Longs
 
+### 0. Fremden-Regel (RP 23.12.2026)
+- Wer keinen Short gesehen hat und keine Figur kennt, versteht alles beim ersten Schauen.
+- Eine Geschichte, die in einen Satz passt. Keine zweite Ebene, keine Rätsel nebenbei.
+- Höchstens drei Hauptfiguren. Jede wird beim ersten Auftritt mit einem halben Satz vorgestellt.
+- Nur Folgen, die zur Geschichte gehören, in zeitlicher Reihenfolge. Übrige Folgen kommen in ein späteres Langvideo.
+- Lieber vier Szenen, die zusammengehören, als acht aus derselben Woche.
+
 ### 1. Verpackung vor Drehbuch
 - Zuerst Titel, Thumbnail und Versprechen festlegen. Wer den Kanal nicht kennt, muss sie verstehen.
 - Der Titel verspricht eine Geschichte, keinen Rückblick. „Wochenbericht“ und Nummern stehen höchstens am Ende.
@@ -45,7 +52,7 @@ Stand 23.12.2026. Gilt für „Tims Wochenbericht“ und jedes andere Querformat
 
 ### 3. Eine Geschichte
 - Jeder Teil endet mit einem Grund für den nächsten („weil“, „deshalb“, „aber“), nie mit „und die nächste Folie“.
-- Ein sichtbares Element läuft durch und verändert sich, damit man den Fortschritt spürt.
+- Ein einfacher Gedanke läuft durch (Langvideo 1: „Er übt alles vorher“) und wird am Ende eingelöst.
 - Um Minute 3 und kurz vor dem Finale kommt etwas, das anders aussieht als vorher.
 - Die stärkste Auflösung liegt im letzten Fünftel und beantwortet die Frage vom Anfang.
 
@@ -59,7 +66,7 @@ Stand 23.12.2026. Gilt für „Tims Wochenbericht“ und jedes andere Querformat
 ### 5. Tempo
 - Kein Bild steht länger als 3 Sekunden still, keine Stille über 1 Sekunde, außer direkt vor einer Pointe.
 - Kein Erzählblock ist länger als 20 Sekunden ohne Clip, Ton oder neues Bild.
-- Zielänge für den Start: 6 bis 7 Minuten. Länger erst, wenn die Bindung über 40 % liegt.
+- Ziellänge für den Start: 3:30 bis 5 Minuten, so lang wie die Geschichte trägt. Länger erst, wenn die Bindung über 40 % liegt.
 
 ### 6. Ende
 - Kein „Das war's“ vor der letzten Pointe.
@@ -68,7 +75,7 @@ Stand 23.12.2026. Gilt für „Tims Wochenbericht“ und jedes andere Querformat
 ### 7. Verbreitung
 - In jedem Short, der vorkommt, das Langvideo als „Ähnliches Video“ verlinken, sobald es öffentlich ist ([YouTube-Hilfe](https://support.google.com/youtube/answer/14075157), braucht erweiterte Funktionen).
 - Den angepinnten Kommentar der Shorts um einen Satz mit Titel und Link ergänzen.
-- Playlist „Tims Wochenbericht“ anlegen, Endkarte auf Playlist oder nächste Folge.
+- Playlist für die Langvideos anlegen, Endkarte auf Playlist oder nächste Folge.
 - Von Shorts allein kommen kaum Zuschauer. Das Langvideo muss über Startseite und Vorschläge funktionieren.
 
 ## Woran wir den Piloten messen

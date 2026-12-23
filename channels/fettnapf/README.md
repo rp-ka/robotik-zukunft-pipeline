@@ -1,6 +1,6 @@
 # Kanal 2: Fettnapf (Arbeitstitel)
 
-Realistische Kurzfilme (18 bis 25 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat („Tims Wochenbericht“, `rueckblicke/`).
+Realistische Kurzfilme (18 bis 25 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat (`rueckblicke/`).
 
 Konzept mit Begründungen: Projektdokument „Konzept: Reddit-Storys-Kanal (Fettnäppchen & Plot-Twists)".
 

@@ -1,26 +1,23 @@
 # Review R001
 
-- **Fassung:** `4473bd35b3e0`
+- **Fassung:** `d7052b476383`
 - **Datum:** 23.12.2026 · **Runden:** 2
 - **Ergebnis:** bereit für RP
 
 ## Behoben
 | Regel | Stelle | Vorher | Jetzt |
 | --- | --- | --- | --- |
-| A1, A4 | Teil 7 | Perücke und Kniefall ohne Erklärung | Sophie sagt, dass Tim ein Geständnis übt und Jonas sie spielt |
-| B2 | Teile 5 bis 8 | Wochentage und „drei Tag später“ passten nicht | ohne Wochentage, „Kurz drauf“ |
-| R2 | Teil 4 | „Mehr hab i net gsagt“ widersprach dem Clip | gestrichen |
-| B1 | Teil 9 | unklar, woher die Kopie kommt | Sophie fotografiert die Folie ab, Datei ist mit Berger geteilt |
-| R2 | Teile 2, 6, 7 | Teamchat verraten, Reaktionen passten nicht zum Clip | angepasst |
-| R3 | Abhängigkeiten | Ausfall einer Folge zu grob geregelt | F004, F008 und F009 sind Pflicht |
-| A3, A5 | Clips | Zeitangaben und Namensschilder offen | einzeln festgelegt |
+| R6 | ganz | Geschichte setzte Figuren und Shorts voraus | eine Geschichte, vier Szenen, drei Hauptfiguren |
+| R4 | Einstieg | Offene Frage war schon in Teil 3 beantwortet, danach zu früh verraten | „Komm i da auch amal dran?“, Antwort erst auf der letzten Folie |
+| B4, R2 | Teil 1 zu 2 | verabredeter Samstag aus F002 blieb offen | „An meinem freien Samstag regnet's dann …“ |
+| D2 | vor F010 | Tante Gabi vorab genannt | „Bei seiner Familie“, Namensschild erst bei Licht |
+| B1 | nach F006 | unklar, woher Sophie es weiß | Jonas hat es ihr erzählt |
+| A3, A5, D8, E2 | Bildangaben | Lücken im Bild, Zeitangabe F008, Schlusspointe nur als Ton | ergänzt |
 
 ## Abgelehnt oder offen
-| Regel | Befund | Begründung |
-| --- | --- | --- |
-| – | Kuchen fehlte in Teil 7 und 8 | läuft jetzt im Bild weiter |
+keine
 
-Die Hinweise aus Runde 2 sind nach der Prüfung eingearbeitet, eine dritte Runde gab es laut Skill nicht.
+Der Blocker aus Runde 2 (R4) ist mit dem vorgeschlagenen Satz behoben. Eine dritte Runde gab es laut Skill nicht.
 
 ## Entscheidungen für RP
 keine
