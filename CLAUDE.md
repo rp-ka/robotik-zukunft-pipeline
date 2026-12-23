@@ -49,3 +49,13 @@ Alle Kanalinhalte auf Deutsch, Du-Form, Sätze zum Sprechen geschrieben (kurz, a
 ## Kanal 2: Fettnapf (Arbeitstitel)
 
 Alles unter `channels/fettnapf/` gilt für Kanal 2 und ersetzt dort `channel/` (Bibel, Hooks, Prompts, Budget). Vor jeder Aufgabe für Kanal 2 zuerst `channels/fettnapf/README.md` und `channels/fettnapf/bible.md` lesen. Die Quellenregeln dort sind verbindlich: Reddit liefert Ideen, nie Text.
+
+**Review vor Freigabe 2:** Bevor RP ein Drehbuch oder einen Wochenrückblick zur Freigabe bekommt, immer den Skill `script-review` ausführen. Findet RP danach noch einen Fehler, gehört eine Zeile in `channels/fettnapf/review-regeln.md` zur Korrektur.
+
+## Arbeitsrechner
+
+**Aktuell: PC** (`DESKTOP-JMV3VIL`). Dreh, Stimmen, Uploads, Browser-Posts und Analyse laufen nur auf dem Arbeitsrechner, auch wenn ein zweites Gerät online ist. Sonst geht ein Beitrag doppelt raus. Diese Zeile auf „Raspberry Pi“ ändern darf Claude erst nach RPs Zustimmung. Einrichtung und Ablauf: `pi/README.md`.
+
+**Gerendert wird immer am PC** (RP 23.12.2026), dazu gehören Titelkarten, Thumbnails und `distribute/upload.mp4`. Ist der Pi Arbeitsrechner, holt der PC vorher die Clips und bringt danach das Ergebnis zurück (`pi/abgleich.py`).
+
+Auf dem Pi läuft auch das Smarthome. Dessen Dienste nie anfassen. Chrome nur für die Arbeit im Browser starten und danach beenden: `systemctl --user start contentpipeline-chrome`, dann `… stop …`.
