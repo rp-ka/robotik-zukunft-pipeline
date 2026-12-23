@@ -23,7 +23,7 @@ F.FONT = str(find("PatrickHand.ttf")); BOLD = str(find("Arimo-Bold.ttf"))
 FOLDER = {"F002": "F002-samstag-einladung", "F006": "F006-wg-joghurt", "F008": "F008-wg-generalprobe", "F010": "F010-silvester-kuss"}
 ENC = ["-c:v", "libx264", "-crf", "17", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), "-video_track_timescale", "15360"]
 VOR, NACH = 0.2, 0.4   # Luft vor und nach jedem Erzählblock
-MITTE = 656            # linke Kante des 608 breiten Hochkant-Clips
+MITTE = 420            # linke Kante des quadratischen Clip-Fensters (1080×1080)
 
 
 def run(cmd): subprocess.run([str(c) for c in cmd], check=True)
@@ -85,9 +85,9 @@ def wrap(words, d, f, mw):
     return [" ".join(x) for x in L]
 
 
-def sub_png(t, mw=1500, size=54):
+def sub_png(t, mw=1700, size=54):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(BOLD, size)
-    L = wrap(t.split(), d, f, mw); y = 1040 - len(L) * 66
+    n = d.textlength(t, font=f); L = wrap(t.split(), d, f, mw if n <= mw else n * .58); y = 1040 - len(L) * 66
     for l in L: d.text((W / 2, y), l, font=f, fill="white", stroke_width=6, stroke_fill="black", anchor="ma"); y += 66
     return im
 
@@ -105,17 +105,17 @@ def box(t):
 
 
 def cam():
-    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(BOLD, 28); g = ImageFont.truetype(BOLD, 60); a, b = MITTE + 26, MITTE + 582
+    im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(BOLD, 38); g = ImageFont.truetype(BOLD, 76); a, b = MITTE + 26, MITTE + 1054
     for x, y, sx, sy in ((a, 26, 1, 1), (b, 26, -1, 1), (a, 1054, 1, -1), (b, 1054, -1, -1)):
         d.line((x, y, x + 50 * sx, y), fill="white", width=4); d.line((x, y, x, y + 50 * sy), fill="white", width=4)
-    d.ellipse((a + 24, 74, a + 46, 96), fill=RED); d.text((a + 56, 70), "REC", font=f, fill="white"); d.text((b - 20, 70), "Kühlschrank-Cam", font=f, fill="white", anchor="ra")
+    d.ellipse((a + 24, 74, a + 54, 104), fill=RED); d.text((a + 66, 68), "REC", font=f, fill="white"); d.text((b - 20, 68), "Kühlschrank-Cam", font=f, fill="white", anchor="ra")
     d.text((W / 2, 820), "03:12", font=g, fill=RED, stroke_width=5, stroke_fill="black", anchor="ma"); return im
 
 
 def zettel():
     im = Image.new("RGBA", (300, 130), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(F.FONT, 44)
     d.rectangle((6, 6, 292, 122), fill=(255, 228, 80, 250), outline=(120, 100, 0), width=2); d.text((24, 14), "Für heute", font=f, fill="#282828"); d.text((24, 62), "Nacht. S.", font=f, fill="#282828")
-    im = im.rotate(-6, expand=True, resample=Image.BICUBIC); o = Image.new("RGBA", (W, H), (0, 0, 0, 0)); o.alpha_composite(im, (MITTE + 60, 480)); return o
+    im = im.rotate(-6, expand=True, resample=Image.BICUBIC); o = Image.new("RGBA", (W, H), (0, 0, 0, 0)); o.alpha_composite(im, (MITTE + 110, 620)); return o
 
 
 # ---------------------------------------------------------------- Abschnitte
@@ -129,9 +129,13 @@ def add(**k):
     k["dur"] = round(k["dur"] * FPS) / FPS; k["start"] = NOW; NOW += k["dur"]; TL.append(k); return k
 
 
+YS = {"F002clip1a": 130, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 90, "F002clip4": 80, "F006clip1": 250, "F006clip2": 80, "F006clip3": 220, "F006clip4": 20,
+      "F008clip1": 330, "F008clip2": "110+440*clip((t-1.55)/0.5,0,1)", "F008clip3": 50, "F008clip4": 85, "F010clip1": 180, "F010clip2_v2": 90, "F010clip3": 40, "F010clip4": 60}  # Oberkante des 720×720-Ausschnitts
+
+
 def shot(fol, clip, ss, dur, crop=None, ov=(), extra="", ton=True, tempo=1.0):
-    """Clip-Ausschnitt. crop=(x, y, w, h) im 720×1280-Bild, sonst Hochkant ganz. ov=[(Bild, von, bis)] ab Abschnittsbeginn."""
-    s = add(kind="clip", src=CL / FOLDER[fol] / "clips" / clip, ss=ss, dur=dur, crop=crop, ov=list(ov), extra=extra, tempo=tempo)
+    """Clip-Ausschnitt. crop=(x, y, w, h) im 720×1280-Bild, sonst quadratisch nach YS. ov=[(Bild, von, bis)] ab Abschnittsbeginn."""
+    s = add(kind="clip", src=CL / FOLDER[fol] / "clips" / clip, ss=ss, dur=dur, crop=crop, y=YS[fol + clip[:-4]], ov=list(ov), extra=extra, tempo=tempo)
     if ton: s["ton"] = (fol, clip, ss)
     return s
 
@@ -164,7 +168,7 @@ d, o = teil(0, 2); shot("F008", "clip1.mp4", 3.05, d, WIDE, o + [(tag_png("Tim",
 d, o = teil(2, 3); shot("F008", "clip1.mp4", 4.4, d, JON, o + [(tag_png("Jonas", "Tims Mitbewohner", y=60), .1, d)], ton=False)
 d, o = teil(3, 4); shot("F002", "clip1a.mp4", 3.0, d, (100, 90, 600, 450), o + [(tag_png("Sophie", "erzählt das hier", y=60), .1, d)], ton=False)
 d, o = teil(4, 6); shot("F008", "clip1.mp4", 0.2, d, TIM, o, ton=False, tempo=min(1, 6.5 / d))
-d, o = teil(6, 7); shot("F002", "clip1b.mp4", 2.4, d, (60, 60, 660, 495), o, ton=False, tempo=min(1, 2.5 / d))
+d, o = teil(6, 7); shot("F002", "clip1b.mp4", 2.4, d, None, o, ton=False, tempo=min(1, 2.5 / d))
 d, o = teil(7, 8); shot("F002", "clip1a.mp4", 0.2, d, (60, 60, 660, 495), o, ton=False, tempo=min(1, 4.7 / d))
 s = NOW - t0; slide(v.dur + NACH - s, [("t1", .1, None)], [(S[8][0] - s, S[8][1] - s, S[8][2])])
 
@@ -181,13 +185,13 @@ def folie(bid, els, musik_bis=None, extra=0.0):
 
 
 # 1 Umzug
-folie("n1", [("t1", None), ("tim1", 1), ("nett", 2), ("laut", 3), ("ich1", 4), ("frage", 4, "ganznormale")], (4, "ganznormale"))
+folie("n1", [("t1", None), ("kaffee", 0, "arbeit", 4), ("tim1", 1), ("nett", 2), ("laut", 3), ("ich1", 4), ("frage", 4, "ganznormale")], (4, "ganznormale"))
 shot("F002", "clip1a.mp4", 0, 5.0, ov=[(tag_png("Sophie", "erzählt das hier"), .1, 2.2)] + ep([(0, 2.2, "Du, hast du Samstag Zeit?"), (2.38, 3.5, "Ich bräuchte dich."), (3.54, 5, "Zieh was Bequemes an.")]))
 shot("F002", "clip1b.mp4", 2.25, 2.75, ov=ep([(0, 1.05, "Ganz ehrlich?"), (1.6, 2.75, "… Safe.")]))
 shot("F002", "clip2.mp4", 2.9, 5.0, ov=[(box("Samstag, 10:00"), 0, 1.5)] + ep([(.26, 2.7, "Bequem heißt: Sie will's entspannt."), (2.88, 4.8, "Hemd geht immer, wa?")]))
 shot("F002", "clip3.mp4", 1.0, 9.0, ov=[(tag_png("Jonas"), 5.2, 5.95)] + ep([(1.14, 2.0, "… Mei."), (2.1, 2.92, "Sind die Blumen …"), (2.94, 4.6, "… für die Umzugskisten?"), (6.0, 7.5, "… Digga."), (7.54, 8.9, "Im Hemd.")]))
 shot("F002", "clip4.mp4", 2.9, 5.1, ov=[(box("Samstagabend"), 0, 1.5)] + ep([(.55, 2.66, "Nächsten Samstag hab ich übrigens frei."), (2.68, 4.3, "Ohne Kisten."), (4.45, 5.1, "… Safe.")]))
-folie("n2", [("t2", None), ("helfer", 0), ("spiegel", 2, "spiegel", 3), ("kisten", 3, "vierunddreißig"), ("stapel", 3, "kistn"), ("hemd", 4), ("suess", 7, "süß")], (6, "mei"))
+folie("n2", [("t2", None), ("helfer", 0), ("stumm", 0, None, 2), ("spiegel", 2, "tim", 3), ("kisten", 3, "vierunddreißig"), ("stapel", 3, "kistn"), ("hemd", 4), ("suess", 7, "süß")], (6, "mei"))
 
 # 2 Joghurt
 folie("n3", [("t2", None, None, 1), ("helfer", None, None, 1), ("kisten", None, None, 1), ("hemd", None, None, 1), ("suess", None, None, 1), ("tropf1", 0, "regnets"), ("tropf2", 0, "neuen", 1), ("tropf3", 0, "durchs", 1),
@@ -196,11 +200,11 @@ shot("F006", "clip1.mp4", 0, 6.0, ov=[(box("16:00"), 0, 1.5)] + ep([(.7, 3.0, "S
 shot("F006", "clip3.mp4", 0, 1.6, ov=[(box("Am nächsten Morgen"), 0, 1.6)] + ep([(0, 1.6, "Guck mal. Der Dieb.")]))
 shot("F006", "clip2.mp4", 0, 5.0, extra=NIGHT, ov=[(cam(), 0, 5), (sub_png("Tim schläft. Zzz …"), 1, 5)])
 shot("F006", "clip3.mp4", 1.6, 5.4, ov=ep([(2.6, 4.0, "Krass. Du hast den Deckel abgeleckt.")]))
-shot("F006", "clip4.mp4", 0, 4.0, ov=[(box("Abends"), 0, 1.5), (zettel(), .6, 1.7)] + ep([(0, 2.6, "Vertrau mir.")]))
+shot("F006", "clip4.mp4", 0, 2.9, ov=[(box("Abends"), 0, 1.5), (zettel(), .6, 1.7)] + ep([(0, 2.6, "Vertrau mir.")]))
 folie("n4", [("tropf1", None), ("kuehl4", None), ("auge", 0, "sofort"), ("schloss", 1, "schloss"), ("moment", 3)], (2, None))
 
 # 3 Geständnis
-folie("n5", [("t5", None), ("bar0", 2), ("geuebt", 4), ("perueck", 5)], (7, None))
+folie("n5", [("t5", None), ("herz5", 1, None, 2), ("bar0", 2), ("geuebt", 4), ("perueck", 5)], (7, None))
 shot("F008", "clip1.mp4", 0, 7.0, ov=[(box("Ein paar Tage später"), 0, 1.8)] + ep([(0, 2.9, "Sophie … ich bin in dich verknallt."), (3.4, 7, "Digga. Zum zweiten Mal heute.")]))
 shot("F008", "clip2.mp4", 0, 4.0, ov=ep([(0, 1.3, "… Oh.")]))
 shot("F008", "clip3.mp4", 0, 7.0, ov=ep([(.6, 3.0, "Jonas! Du übst doch mit mir!"), (4.3, 7, "Digga. Ich üb mit euch beiden.")]))
@@ -219,6 +223,7 @@ folie("n7", LISTE, (3, None), extra=.3)
 p = slide(1.7, [(n, 0, None) for n, *_ in LISTE], [(.15, 1.7, "… Safe.")]); p["foto"] = (CL / FOLDER["F008"] / "clips" / "clip4.mp4", 2.3)
 SND.append((p["start"], "F008", ("clip4.mp4", 2.3, 1.7)))
 folie("n8", [("t8", None), ("komm", 1), ("tuer", 2), ("ding", 2, "einziehen"), ("chef", 3)], (3, None), extra=3.0)
+MUS.append((NOW - 3.2, NOW - .3))  # Musik unter der Endkarte
 TOTAL = NOW
 
 
@@ -227,7 +232,7 @@ def clip_seg(k, out):
     src, tempo = k["src"], k["tempo"]; ins = ["-ss", k["ss"], "-i", src]; T = f"setpts=PTS/{tempo:.4f}," if tempo < .999 else ""
     if k["crop"]:
         x, y, w, h = k["crop"]; z = f"{T}crop={w}:{h}:{x}:{y},scale=1440:1080:flags=lanczos{k['extra']}"
-    else: z = f"{T}null{k['extra']},scale=608:1080:flags=lanczos"
+    else: z = f"{T}null{k['extra']},crop=720:720:0:'{k['y']}',scale=1080:1080:flags=lanczos"
     fc = [f"[0:v]split[a][b];[a]{T}null{k['extra']},scale=96:170,crop=96:54,gblur=sigma=5,scale={W}:{H}:flags=bicubic,eq=brightness=-0.12:saturation=0.8[bg];[b]{z}[fg];[bg][fg]overlay=(W-w)/2:0,fps={FPS},tpad=stop_mode=clone:stop_duration=2,format=yuv420p,setsar=1[v0]"]
     for i, (im, a, b) in enumerate(k["ov"], 1):
         p = TMP / f"{out.stem}_{i}.png"; im.save(p); ins += ["-loop", "1", "-framerate", FPS, "-t", k["dur"] + .1, "-i", p]; fc.append(f"[v{i-1}][{i}:v]overlay=0:0:enable='gte(t,{a:.3f})*lt(t,{b:.3f})'[v{i}]")

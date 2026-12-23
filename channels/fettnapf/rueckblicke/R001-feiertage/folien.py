@@ -154,6 +154,9 @@ def chefin(p):
 # Folie → Element → Zeichenfunktion
 E = {
     "t1": title("Wie ich zu meinem Freund kam"),
+    "kaffee": lambda p: (p.rect(880, 560, 170, 250, "#c9ced3"), p.rect(905, 590, 120, 60, "#5b6670", w=5), p.mug(935, 750), [p.line([(945 + i * 18, 735), (940 + i * 18, 712), (950 + i * 18, 690)], GREY, 5) for i in range(2)], p.text(965, 900, "Kaffeeküche", 60)),
+    "stumm": lambda p: (p.person("jonas", 1475, 440, 1.15), p.rect(1540, 560, 130, 110, "#9aa7b0"), p.bubble(1650, 330, 95, 62, 1545, 420), p.text(1650, 322, ". . .", 80), p.text(1475, 890, "weiß Bescheid", 58)),
+    "herz5": lambda p: (p.person("sophie", 960, 470, 1.25), p.heart(1130, 330, 62), p.heart(800, 300, 40), p.heart(1200, 480, 32)),
     "tim1": lambda p: (p.person("tim", 620, 430, 1.35), p.mug(745, 610), p.text(620, 900, "Tim (Kollege)", 60)),
     "nett": lambda p: (p.text(330, 400, "nett", 84, GREEN, rot=8), p.check(330, 480, .8)),
     "laut": lambda p: (p.text(330, 640, "LAUT", 120, RED, rot=-7), [p.oval(560, 480, 90 + i * 32, 90 + i * 32, RED, 6, a0=140, a1=215) for i in range(1, 3)]),
