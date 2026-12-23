@@ -1,12 +1,13 @@
 """Kopiert den Arbeitsstand vom PC auf den Raspberry Pi. Läuft auf dem PC, ändert dort nichts.
 
 Aufruf im Repo-Ordner (PowerShell), Benutzer und Name des Pi anpassen:
-  python pi/umzug.py --pi pi@raspberrypi.local --nur-zeigen    zeigt nur, was kopiert würde
-  python pi/umzug.py --pi pi@raspberrypi.local                 kopiert und startet die Einrichtung
+  python pi/umzug.py --pi rp@smarthome-pi --nur-zeigen    zeigt nur, was kopiert würde
+  python pi/umzug.py --pi rp@smarthome-pi                 kopiert und startet die Einrichtung
 
 Übertragen wird direkt über das Heimnetz per SSH:
   - alle Branches, auch nicht gepushte Commits (auf dem Pi unter refs/pc/)
   - alles, was nicht in Git liegt: Clips, Render, Stimmen, .env und secrets/
+    Folgen mit Status „verteilt“ bleiben auf dem PC (--alles nimmt sie mit).
     Gibt es eine Datei in mehreren Arbeitsordnern (Worktrees), gewinnt die neueste.
 Nicht übertragen: geänderte, aber nicht committete Dateien. Das Skript listet sie auf.
 
@@ -59,7 +60,16 @@ def is_secret(path):
     return path == ".env" or path.startswith("secrets/")
 
 
-def collect(trees):
+def finished(tree, path):
+    """Gehört die Datei zu einer Folge, die schon überall veröffentlicht ist?"""
+    parts = path.split("/")
+    if "videos" not in parts[:-2]:
+        return False
+    status = tree.joinpath(*parts[:parts.index("videos") + 2], "status")
+    return status.exists() and status.read_text(encoding="utf-8").strip() == "verteilt"
+
+
+def collect(trees, everything=True):
     """{Pfad im Repo: Quelldatei} für alles, was nicht in Git liegt."""
     known, chosen = tracked_anywhere(), {}
     for tree in trees:
@@ -68,6 +78,8 @@ def collect(trees):
                 continue
             source = tree / path
             if not source.is_file():       # verschachtelte Worktrees erscheinen als Ordner
+                continue
+            if not everything and finished(tree, path):
                 continue
             old = chosen.get(path)
             if old and (is_secret(path) or source.stat().st_mtime <= old.stat().st_mtime):
@@ -89,13 +101,14 @@ def warn_left_behind(trees):
             print(f"\nCommit ohne Branch in {tree} (bleibt auf dem PC). Vorher einen Branch anlegen.")
 
 
-def send(host, files, bundle):
-    def add(tar, source, name, mode):
-        info = tar.gettarinfo(str(source), arcname=name)
-        info.mode, info.uname, info.gname = mode, "", ""
-        with open(source, "rb") as fh:
-            tar.addfile(info, fh)
+def add(tar, source, name, mode=0o644):
+    info = tar.gettarinfo(str(source), arcname=name)
+    info.mode, info.uname, info.gname = mode, "", ""
+    with open(source, "rb") as fh:
+        tar.addfile(info, fh)
 
+
+def send(host, files, bundle):
     remote = f"rm -rf {STAGE} && mkdir -p {STAGE} && tar -xf - -C {STAGE} && bash {STAGE}/empfangen.sh"
     ssh = subprocess.Popen(["ssh", host, remote], stdin=subprocess.PIPE)
     try:
@@ -112,23 +125,28 @@ def send(host, files, bundle):
         raise SystemExit("Übertragung nicht vollständig, siehe Meldung oben. Auf dem PC ist nichts verändert.")
 
 
+def check_host(host):
+    if not re.fullmatch(r"\w[\w.-]*@[\w.:-]+", host, re.A):
+        raise SystemExit("--pi braucht die Form benutzer@name, z. B. rp@smarthome-pi")
+
+
 def main():
     for stream in (sys.stdout, sys.stderr):    # Windows-Konsole (cp1252)
         stream.reconfigure(encoding="utf-8", errors="replace")
     ap = argparse.ArgumentParser(description="Arbeitsstand vom PC auf den Raspberry Pi kopieren")
-    ap.add_argument("--pi", required=True, help="Benutzer und Name, z. B. pi@raspberrypi.local")
+    ap.add_argument("--pi", required=True, help="Benutzer und Name, z. B. rp@smarthome-pi")
     ap.add_argument("--nur-zeigen", action="store_true", help="nichts übertragen")
     ap.add_argument("--ohne-setup", action="store_true", help="nur kopieren, Einrichtung nicht starten")
+    ap.add_argument("--alles", action="store_true", help="auch Folgen mit Status verteilt")
     args = ap.parse_args()
-    if not re.fullmatch(r"[\w.-]+@[\w.:-]+", args.pi, re.A) or args.pi.startswith("-"):
-        raise SystemExit("--pi braucht die Form benutzer@name, z. B. pi@raspberrypi.local")
+    check_host(args.pi)
 
     if subprocess.run(["git", "fetch", "-q", "origin"], cwd=ROOT, check=False).returncode != 0:
         print("Hinweis: GitHub nicht erreichbar, es gilt der letzte bekannte Stand.")
     if git("rev-parse", "--is-shallow-repository").strip() == "true":
         git("fetch", "-q", "--unshallow", "origin")   # sonst fehlt dem Bundle die Vorgeschichte
     trees = worktrees()
-    files = collect(trees)
+    files = collect(trees, args.alles)
     size = sum(f.stat().st_size for f in files.values())
     print(f"Arbeitsordner: {len(trees)}")
     print(f"Dateien außerhalb von Git: {len(files)}, zusammen {size / 1e9:.2f} GB")
@@ -139,7 +157,11 @@ def main():
     with tempfile.TemporaryDirectory() as td:
         bundle = pathlib.Path(td) / "repo.bundle"
         git("bundle", "create", str(bundle), "--all")
-        print(f"\nÜbertrage an {args.pi} (SSH fragt nach dem Passwort des Pi) …", flush=True)
+        # Vorab, weil sudo während der Übertragung nicht nach dem Passwort fragen kann
+        prepare = "command -v git >/dev/null || { sudo apt-get update -q && sudo apt-get install -y -q git; }"
+        if subprocess.run(["ssh", "-t", args.pi, prepare], check=False).returncode != 0:
+            raise SystemExit(f"Keine Verbindung zu {args.pi}, oder git ließ sich nicht installieren.")
+        print(f"\nÜbertrage an {args.pi} (ohne SSH-Schlüssel fragt SSH jedes Mal nach dem Passwort) …", flush=True)
         send(args.pi, files, bundle)
     print("Kopie fertig.")
     if not args.ohne_setup:

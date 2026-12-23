@@ -42,4 +42,4 @@ Pilotvideo: `videos/001-roboterhaende/`, Status `skript-entwurf`.
 2. Claude Code im Repo starten: `claude`
 3. Beispiel: „Führe den Skill `research` für videos/002-… aus."
 
-Raspberry Pi als Arbeitsrechner statt PC: siehe `pi/README.md`.
+Raspberry Pi als Arbeitsrechner (alles außer Rendern): siehe `pi/README.md`.

@@ -1,0 +1,15 @@
+# Läuft nur bei Bedarf, denn der Pi hat 4 GB RAM und trägt auch das Smarthome:
+#   systemctl --user start contentpipeline-chrome      vor der Arbeit im Browser
+#   systemctl --user stop contentpipeline-chrome       danach
+[Unit]
+Description=Contentpipeline: Chrome
+Requires=contentpipeline-bildschirm.service
+After=contentpipeline-bildschirm.service
+
+[Service]
+ExecStart=/usr/bin/env bash "@ROOT@/pi/bildschirm.sh" chrome
+# Falls das Beenden vergessen wird
+RuntimeMaxSec=3h
+# Wird der Speicher eng, wird zuerst Chrome gebremst oder beendet.
+Nice=10
+OOMScoreAdjust=800

@@ -1,7 +1,6 @@
-"""Prüft, ob der Raspberry Pi alles kann, wofür bisher der PC nötig war.
+"""Prüft, ob der Raspberry Pi alles kann, was er übernehmen soll. Gerendert wird am PC.
 
-  python pi/check.py            schnelle Prüfung
-  python pi/check.py --tempo    zusätzlich: wie lange dauert das Kodieren von 10 s Short?
+  python pi/check.py
 
 Zeigt nie Inhalte von .env oder secrets/, nur ob etwas vorhanden ist. Rückgabe 1 bei Fehlern.
 """
@@ -12,13 +11,11 @@ import platform
 import shutil
 import subprocess
 import sys
-import tempfile
-import time
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-FONTS = {"arial.ttf": "Arial", "arialbd.ttf": "Arial", "impact.ttf": "Impact", "comicbd.ttf": "Comic Sans MS"}
 KEYS = {"FAL_KEY": "Dreh mit Muse", "ELEVENLABS_API_KEY": "Stimmen"}
 SECRETS = {"client_secret.json": "YouTube-App", "youtube_token_fettnapf.json": "YouTube Fettnapf",
+           "youtube_stats_token_fettnapf.json": "YouTube-Zahlen Fettnapf",
            "instagram_token_fettnapf.json": "Instagram Fettnapf"}
 failed = []
 
@@ -52,32 +49,10 @@ def check_system():
 
 
 def check_tools():
-    encoders = output("ffmpeg", "-hide_banner", "-encoders") or ""
-    report("libx264" in encoders, "ffmpeg mit H.264", "sudo apt install ffmpeg")
+    report(shutil.which("ffmpeg") is not None, "ffmpeg", "sudo apt install ffmpeg")
     for module in ("PIL", "numpy", "googleapiclient", "google_auth_oauthlib", "faster_whisper"):
         report(importlib.util.find_spec(module) is not None, f"Python-Paket {module}",
                "bash pi/setup.sh, danach mit .venv/bin/python prüfen")
-
-
-def check_fonts():
-    if importlib.util.find_spec("PIL") is None:
-        return
-    from PIL import Image, ImageDraw, ImageFont
-    for name, family in FONTS.items():
-        try:  # derselbe Pfad wie in den Render-Skripten
-            found = ImageFont.truetype(f"C:/Windows/Fonts/{name}", 40).getname()[0]
-        except OSError:
-            found = None
-        report(found == family, f"Schrift {name}", "python pi/fonts.py")
-    colors = 0
-    try:
-        image = Image.new("RGB", (80, 80), "white")
-        ImageDraw.Draw(image).text((10, 10), "🎂", embedded_color=True,
-                                   font=ImageFont.truetype("C:/Windows/Fonts/seguiemj.ttf", 40))
-        colors = len(image.getcolors(6400))
-    except OSError:
-        pass
-    report(colors > 10, "Farbige Emojis", "python pi/fonts.py")
 
 
 def check_access():
@@ -96,31 +71,17 @@ def check_claude():
     report(shutil.which("claude") is not None, "Claude Code", "bash pi/setup.sh")
     report(output("claude", "auth", "status") is not None, "Bei Claude angemeldet", "claude auth login")
     report(output("gh", "auth", "status") is not None, "Bei GitHub angemeldet", "gh auth login")
-    active = output("systemctl", "--user", "is-active", "claude-pipeline.service") == "active"
-    report(active, "Fernzugriff läuft", "journalctl --user -u claude-pipeline -n 50")
-    if shutil.which("google-chrome-stable"):
-        report(output("pgrep", "-f", "chrome") is not None, "Chrome ist offen", "Chrome auf dem Desktop starten")
-        note("Ob Chrome bei Claude, Instagram und TikTok angemeldet ist, lässt sich hier nicht prüfen.")
-    else:
-        note("Chrome fehlt: TikTok und Instagram über den Browser gehen auf diesem Gerät nicht.")
-
-
-def check_speed():
-    with tempfile.TemporaryDirectory() as td:
-        start = time.monotonic()
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
-                        "testsrc2=s=720x1280:r=30:d=10,noise=alls=12:allf=t", "-vf", "scale=1080:1920:flags=lanczos,format=yuv420p",
-                        "-c:v", "libx264", "-crf", "18", "-preset", "medium", str(pathlib.Path(td) / "t.mp4")], check=True)
-        note(f"10 s Short kodieren: {time.monotonic() - start:.0f} s (ein Render kodiert jede Szene zwei- bis dreimal)")
+    active = output("systemctl", "--user", "is-active", "contentpipeline-claude.service") == "active"
+    report(active, "Fernzugriff läuft", "journalctl --user -u contentpipeline-claude -n 50")
+    for tool in ("google-chrome-stable", "Xtigervnc", "openbox"):
+        report(shutil.which(tool) is not None, tool, "bash pi/setup.sh")
+    note("Ob Chrome bei Claude, Google, Instagram und TikTok angemeldet ist, lässt sich hier nicht prüfen.")
 
 
 if __name__ == "__main__":
     check_system()
     check_tools()
-    check_fonts()
     check_access()
     check_claude()
-    if "--tempo" in sys.argv:
-        check_speed()
     print(f"\n{len(failed)} offen." if failed else "\nAlles bereit.")
     sys.exit(bool(failed))

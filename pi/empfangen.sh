@@ -3,8 +3,6 @@
 set -euo pipefail
 stage="$(cd "$(dirname "$0")" && pwd)"
 repo="$(dirname "$stage")/robotik-zukunft-pipeline"
-command -v git >/dev/null || { echo "git wird installiert"; sudo -n apt-get install -y -q git || {
-  echo "Bitte auf dem Pi einmal 'sudo apt install git' ausführen und erneut starten." >&2; exit 1; }; }
 
 if [ ! -d "$repo/.git" ]; then
   git init -q -b main "$repo"

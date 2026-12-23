@@ -1,48 +1,54 @@
-# Raspberry Pi statt PC
+# Raspberry Pi als Arbeitsrechner
 
-Der Pi übernimmt alles, wofür bisher der PC laufen musste. Er ist immer an, und Claude erreicht ihn wie den PC über Remote Control.
+Der Pi (`smarthome-pi`, Raspberry Pi 4 mit 4 GB, OS Lite 64-bit) übernimmt alles außer dem Rendern. Der PC muss nur noch zum Rendern laufen.
 
-| Aufgabe | Auf dem Pi |
+| Aufgabe | Wo |
 | --- | --- |
-| Dreh (fal.ai), Stimmen (ElevenLabs), YouTube-Upload | gleiche Skripte, gleiche Zugänge |
-| Rendern mit ffmpeg | gleiche Skripte, langsamer als am PC (`python pi/check.py --tempo` misst es) |
-| Untertitel-Zeiten mit Whisper | `scripts/sprechzeiten.py` |
-| Instagram und TikTok im Browser | Google Chrome mit Claude-Erweiterung auf dem Pi-Desktop |
+| Dreh (fal.ai), Stimmen (ElevenLabs), YouTube-Upload, YouTube-Zahlen | Pi, gleiche Skripte und Zugänge |
+| Instagram, TikTok und YouTube Studio im Browser | Pi, Google Chrome auf einem virtuellen Bildschirm |
+| Sprechzeiten mit Whisper (`scripts/sprechzeiten.py`) | Pi |
+| Rendern, Titelkarten, Thumbnails, `upload.mp4` | PC |
 
-Emojis in Einblendungen sehen etwas anders aus: Auf dem Pi zeichnet Twemoji, am PC Segoe UI Emoji. Alle anderen Schriften von Kanal 2 sind dieselben. Die Skripte von Kanal 1 (`render.py`, `thumbnail.py`) nehmen auf dem Pi DejaVu Sans.
-
-## Voraussetzungen
-
-- Raspberry Pi 4 oder 5 mit mindestens 4 GB RAM, für Chrome und Rendern besser 8 GB
-- Raspberry Pi OS **64-bit mit Desktop**
-- genug freier Speicher: Umfang der PC-Daten (zeigt Schritt 2) plus etwa 10 GB
-- SSH eingeschaltet, Desktop meldet sich automatisch an (beides in `sudo raspi-config`)
+Lite hat keinen Desktop. Ein kompletter wird nicht installiert, nur ein unsichtbarer Bildschirm für Chrome. Er läuft zusammen mit Chrome und nur bei Bedarf, damit dem Smarthome genug Speicher bleibt.
 
 ## Einrichten
 
 1. Am PC im Repo-Ordner den neuesten Stand holen: `git pull` auf `main`.
-2. Ansehen, was kopiert wird (Benutzer und Name des Pi anpassen):
-   `python pi/umzug.py --pi pi@raspberrypi.local --nur-zeigen`
+2. Ansehen, was kopiert wird: `python pi/umzug.py --pi rp@smarthome-pi --nur-zeigen`
    Unter „Nicht committet“ stehen Dateien, die nicht mitkommen. Was davon gebraucht wird, vorher committen.
-3. Kopieren und einrichten: `python pi/umzug.py --pi pi@raspberrypi.local`
-   Danach startet die Einrichtung auf dem Pi von selbst. Sie fragt nach der Anmeldung bei Claude und GitHub (jeweils ein Link, der auch am Handy geht) und lässt dich den Fernzugriff einmal bestätigen.
-4. Pi neu starten. Auf seinem Desktop (Bildschirm oder [Raspberry Pi Connect](https://www.raspberrypi.com/documentation/services/connect.html)) in Chrome:
-   - [Claude-Erweiterung](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) installieren und mit demselben Claude-Konto anmelden
-   - bei Instagram (`fettnapf.shorts`) und TikTok (`maschinenmorgen`) anmelden
-5. Prüfen: `cd ~/contentpipeline/robotik-zukunft-pipeline && .venv/bin/python pi/check.py --tempo`
+3. Kopieren und einrichten: `python pi/umzug.py --pi rp@smarthome-pi`
+   Danach startet die Einrichtung auf dem Pi von selbst. Sie fragt nach dem Passwort des Pi (für die Installation) und nach der Anmeldung bei GitHub, und sie lässt dich den Fernzugriff einmal bestätigen.
+4. In Chrome anmelden (einmalig):
+   - Auf dem Pi: `systemctl --user start contentpipeline-chrome`
+   - Am PC in einem Terminal, das offen bleibt:
+     `ssh -N -L 5910:/home/rp/.local/state/contentpipeline/vnc.sock rp@smarthome-pi`
+   - Am PC einen VNC-Viewer öffnen, z. B. [TigerVNC](https://tigervnc.org), und mit `localhost:5910` verbinden.
+   - Dort die [Claude-Erweiterung](https://chromewebstore.google.com/detail/claude/fcoeoabgfenejglbffodgkkbkcdhcgfn) installieren und mit demselben Claude-Konto anmelden. Dann bei Google (YouTube Studio, Kanal Fettnapf), Instagram (`fettnapf.shorts`) und TikTok (`maschinenmorgen`) anmelden.
+   - Danach `systemctl --user stop contentpipeline-chrome`.
+5. Prüfen: `cd ~/contentpipeline/robotik-zukunft-pipeline && .venv/bin/python pi/check.py`
 
-Die Einrichtung lässt sich jederzeit wiederholen (`bash pi/setup.sh`), der Umzug auch: Neuere Dateien auf dem Pi bleiben.
+Einrichtung (`bash pi/setup.sh`) und Umzug lassen sich wiederholen: Neuere Dateien auf dem Pi bleiben.
 
 ## Umschalten
 
-Zugänge liegen danach auf beiden Geräten. Damit nichts doppelt gepostet wird, arbeitet immer nur eines: der **Arbeitsrechner** aus `CLAUDE.md`. Umgestellt wird erst, wenn `pi/check.py` nichts mehr offen meldet, ein Probe-Render auf dem Pi stimmt und RP zustimmt.
+Zugänge liegen danach auf beiden Geräten. Damit nichts doppelt gepostet wird, arbeitet immer nur eines: der **Arbeitsrechner** aus `CLAUDE.md`. Umgestellt wird erst, wenn `pi/check.py` nichts mehr offen meldet, Claude über Chrome auf dem Pi alle drei Seiten angemeldet sieht und RP zustimmt.
+
+## Ablauf pro Folge nach dem Umschalten
+
+1. Pi: Dreh und Stimmen. Texte, `status` und Skripte committen und pushen.
+2. PC: `git pull`, dann `python pi/abgleich.py --pi rp@smarthome-pi holen channels/fettnapf/videos/FNNN-slug`
+3. PC: rendern, Ergebnis ansehen, committen und pushen.
+4. PC: `python pi/abgleich.py --pi rp@smarthome-pi bringen channels/fettnapf/videos/FNNN-slug`
+5. Pi: `git pull`, hochladen und verteilen.
+
+Damit Claude Schritt 2 und 4 selbst ausführen kann, braucht der PC einen SSH-Schlüssel für den Pi.
 
 ## Wenn etwas hängt
 
 | Problem | Lösung |
 | --- | --- |
-| Pi erscheint offline | `systemctl --user restart claude-pipeline`, Meldungen: `journalctl --user -u claude-pipeline -n 50` |
+| Pi erscheint offline | `systemctl --user restart contentpipeline-claude`, Meldungen: `journalctl --user -u contentpipeline-claude -n 50` |
 | `Workspace not trusted` oder keine Bestätigung | `rm ~/.local/state/contentpipeline/rc-bestaetigt`, dann `bash pi/setup.sh` |
 | Claude abgemeldet | `claude auth login`, danach den Dienst neu starten |
-| Claude findet Chrome nicht | Ist Chrome offen? Ist die Erweiterung mit demselben Konto angemeldet? Dann Chrome und den Dienst neu starten |
-| YouTube-Anmeldung abgelaufen | `secrets/youtube_token_fettnapf.json` löschen, dann im Terminal **auf dem Pi-Desktop**: `.venv/bin/python scripts/publish.py channels/fettnapf/videos/F010-silvester-kuss --auth-only` und den Kanal Fettnapf wählen |
+| Claude findet Chrome nicht | Läuft `contentpipeline-chrome`? Ist die Erweiterung mit demselben Konto angemeldet? Dann beide Dienste neu starten |
+| YouTube-Anmeldung abgelaufen | Chrome starten und per VNC öffnen. Auf dem Pi: `export DISPLAY=:10 XAUTHORITY=~/.local/state/contentpipeline/xauth`, dann `.venv/bin/python scripts/stats.py --channel fettnapf --auth-only`. Beim Upload-Zugang vorher `secrets/youtube_token_fettnapf.json` löschen und `scripts/publish.py … --auth-only` nehmen |
