@@ -1,0 +1,19 @@
+[Unit]
+Description=Contentpipeline: Claude Code Remote Control
+# Nach etwa 10 Minuten ohne Netz beendet sich der Server selbst. Ohne Limit wird immer wieder gestartet.
+StartLimitIntervalSec=0
+
+[Service]
+WorkingDirectory=@ROOT@
+# .venv zuerst: dann nutzt "python" in allen Skills die richtige Umgebung.
+Environment="PATH=@ROOT@/.venv/bin:%h/.local/bin:/usr/local/bin:/usr/bin:/bin"
+# Anmeldefenster der Skripte öffnen sich in Chrome auf dem virtuellen Bildschirm.
+Environment=DISPLAY=:10 XAUTHORITY=%h/.local/state/contentpipeline/xauth
+ExecStart=/usr/bin/env claude remote-control --name "Contentpipeline (Pi)" --spawn same-dir --chrome
+Restart=always
+RestartSec=30
+Nice=5
+OOMScoreAdjust=500
+
+[Install]
+WantedBy=default.target

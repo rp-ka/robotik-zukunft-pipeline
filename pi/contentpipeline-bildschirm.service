@@ -1,0 +1,6 @@
+[Unit]
+Description=Contentpipeline: virtueller Bildschirm (startet und endet mit Chrome)
+StopWhenUnneeded=yes
+
+[Service]
+ExecStart=/usr/bin/env bash "@ROOT@/pi/bildschirm.sh" xvnc

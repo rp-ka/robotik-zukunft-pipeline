@@ -41,3 +41,5 @@ Pilotvideo: `videos/001-roboterhaende/`, Status `skript-entwurf`.
    Für den Upload zusätzlich `pip install -r requirements.txt` und den OAuth-Client als `secrets/client_secret.json`.
 2. Claude Code im Repo starten: `claude`
 3. Beispiel: „Führe den Skill `research` für videos/002-… aus."
+
+Raspberry Pi als Arbeitsrechner (alles außer Rendern): siehe `pi/README.md`.
