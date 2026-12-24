@@ -1,9 +1,9 @@
 # Review G003
 
-- **Fassung:** `4a8809a28bd0`
-- **Datum:** 24.12.2026 · **Runden:** 2 (nach RPs Änderungswünschen)
+- **Fassung:** `c07642f7eba0`
+- **Datum:** 24.12.2026 · **Runden:** 3 (zwei nach RPs Änderungswünschen, eine nach dem Wunsch zum Automaten)
 - **Ergebnis:** bereit für RP
-- Runde 2 fand einen Blocker. Er und die Hinweise sind danach nach Vorschlag des Prüfers eingearbeitet, ohne dritte Runde.
+- Runde 3 (Fassung `d324affe65ab`) fand keinen Blocker. Ihre vier Hinweise sind danach nach Vorschlag des Prüfers eingearbeitet, ohne weitere Runde.
 
 ## Behoben
 
@@ -14,6 +14,8 @@
 | C3 | Clip 1 | T-Rex „links“ und „in der Mitte“ | etwas links der Mitte, Autos auf beiden Seiten |
 | B3 | Clip 2 auf 3 | keine Bildreferenz für den Anschluss | letztes Bild des vorigen Clips als Referenz |
 | A2 | Clip 2 und 3 | Kralle am Bildrand, Einblendung ohne Platz | Kralle in der unteren Bildmitte, Einblendung oben |
+| B4 | Clip 3 | unklar, warum er nicht näher geht | er beugt sich schon so weit vor, wie er kann |
+| B3 | Clip 1 und 2 | Berger steht weiter weg als in Clip 3 | überall dicht rechts am Automaten |
 
 ## Abgelehnt oder offen
 
