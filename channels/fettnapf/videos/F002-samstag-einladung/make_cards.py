@@ -42,6 +42,8 @@ if __name__ == "__main__":
     card("titlecard.png", frame("clip2.mp4", 7.2), [("ICH DACHTE,", "white"), ("ES IST EIN DATE.", "white"), ("ICH HATTE", RED), ("BLUMEN DABEI.", RED)], 1040, 120, 170)
     card("thumb_a.png", frame("clip3.mp4", 8.6), [("IM HEMD.", RED)], 1180, 250)
     card("thumb_b.png", frame("clip3.mp4", 4.5), [("DATE?", "white"), ("UMZUG.", RED)], 1080, 230)
+    # RP 24.12.2026: thumb_b verrät „Umzug“; gleiches Bild, Text „Perfektes Date?“
+    card("thumb_d.png", frame("clip3.mp4", 4.5), [("PERFEKTES", "white"), ("DATE?", RED)], 1080, 230)
     top = frame("clip2.mp4", 7.2).crop((0, 150, W, H // 2 + 150)).resize((W, H // 2))
     bot = frame("clip4.mp4", 2.5).crop((0, 250, W, H // 2 + 250)).resize((W, H // 2))
     split = Image.new("RGB", (W, H)); split.paste(top, (0, 0)); split.paste(bot, (0, H // 2))

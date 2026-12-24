@@ -11,11 +11,21 @@ Stand 22.12.2026. 20 kurze Clips à 5 s ohne Dialog, wiederverwendbar in Chat-Sh
 
 ```text
 Vertical 9:16 photorealistic sitcom reaction shot, natural light, handheld camera feel, single character, close-up to medium close-up.
-<FIGUR> is exactly the <man/woman> from @Image1 and @Image2 (<Markenzeichen aus cast.md>).
+<FIGURENZEILE aus der Tabelle unten>
 Location: <Ort> from @Image3, softly out of focus.
 Action: <Reaktion>, one clear beat, readable without sound.
 No dialogue. Sound: quiet room tone only. No music. No on-screen text, no subtitles, no logos.
 ```
+
+## Figurenzeilen (genau so in den Prompt)
+
+| Figur | Zeile |
+| --- | --- |
+| Tim | Tim is exactly the man from @Image1 and @Image2 (platinum-bleached buzzcut, teal windbreaker over a plain white t-shirt, small silver hoop in his left ear, gap between his front teeth). |
+| Sophie | Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open). |
+| Jonas | Jonas is exactly the young man from @Image1 and @Image2 (brown mullet under a dark green knitted beanie, thin wispy moustache, oversized grey hoodie). |
+| Berger | Dr. Berger is exactly the woman from @Image1 and @Image2 (sleek chin-length silver bob, red cat-eye glasses on a thin beaded chain, black turtleneck, small silver alpaca brooch on the collar). |
+| Gabi | Tante Gabi is exactly the woman from @Image1 and @Image2 (huge purple perm, leopard-print blouse, oversized earrings, a glass of sparkling wine in her hand). |
 
 ## Liste
 
@@ -42,4 +52,4 @@ No dialogue. Sound: quiet room tone only. No music. No on-screen text, no subtit
 | 19 | Gabi | Wohnzimmer Weihnachten | entsetzt, Glas sinkt langsam, Mund offen |
 | 20 | Gabi | Wohnzimmer Weihnachten | erhobener Zeigefinger, „früher“-Gesicht, nickt |
 
-Orte: vorhandene Bilder unter `cast/orte/`; WG-Wohnzimmer und WG-Küche entstehen mit F008 und F006 und werden danach wiederverwendet. Clips mit diesen Orten erst danach drehen.
+Orte: Bilder unter `cast/orte/` (Großraumbüro, Büro-Kaffeeküche, Konferenzraum, Tims Flur, Treppenhaus, Wohnzimmer Weihnachten sind vorhanden). WG-Wohnzimmer und WG-Küche werden erst gebaut; Clips mit diesen Orten danach drehen.

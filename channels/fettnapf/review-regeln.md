@@ -23,7 +23,7 @@ Maßstab ist jemand, der den Kanal nicht kennt, einmal schaut und nicht zurücks
 | --- | --- | --- | --- |
 | B1 | B | Für jede Figur ist klar, **woher** sie weiß, was sie weiß, und warum sie Zugang hat (Handy, Kamera, Schlüssel, Raum). | F006: „Hat er auch Zugriff auf die Kamera?“ |
 | B2 | B | Zeiten, Wochentage, Mengen und Dauern passen zueinander, in Dialog, Einblendung und Überblick. | F006, F009 |
-| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. | Continuity-Praxis |
+| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. Jedes Requisit ist in jedem Clip, in dem es vorkommt, wortgleich beschrieben (Farbe, Form, Verpackung); nach dem Dreh zusätzlich Abgleich der fertigen Clips laut README. | Continuity-Praxis, F005 |
 | B4 | B | Figuren reagieren auf das, was gerade passiert ist, und jede Handlung hat einen erkennbaren Grund. | F005 |
 | B5 | B | Anschluss an andere Folgen: Beziehungsstand und Wohnsituation passen zum geplanten Sendetermin. | F006 bis F009 |
 | B6 | H | Eine Figur spielt nie plötzlich eine andere Rolle als in früheren Folgen. | F002: Gabi als Sophies Mutter |
@@ -36,9 +36,10 @@ Der Prompt ist das Einzige, was das Videomodell sieht. Jeder Clip wird einzeln e
 | --- | --- | --- | --- |
 | C1 | B | Jeder Prompt ist vollständig. Kein Verweis auf andere Clips, Fassungen oder den deutschen Text. | F006: „Keine Querverweise“ |
 | C2 | B | Deutsche Beschreibung, Dialogtabelle und englischer Prompt sagen dasselbe. | F006: „Steht das auch so in der Drehanweisung?“ |
-| C3 | B | Wer steht wo, schaut wohin, hält was in welcher Hand: im Prompt festgelegt. Gibt es ein Gerät oder Schlüsselobjekt, steht dort, wie viele es gibt und wer es hält. | F006 Clip 3 |
+| C3 | B | Wer steht wo, schaut wohin, hält was in welcher Hand: im Prompt festgelegt. Gibt es ein Gerät oder Schlüsselobjekt, steht dort, wie viele es gibt und wer es hält. Höchstens eine Handaufgabe pro Figur und Clip; zwei Hände an zwei Orten (Handy und Schalter, Glas und Tür) nur mit „exactly two hands“ und eigenem Takt. | F006 Clip 3, F010 Clip 4 |
 | C4 | B | Höchstens zwei Figuren pro Clip. Wer erwähnt wird, aber nicht im Bild ist, ist ausdrücklich ausgeschlossen. | `prompts.md` |
 | C5 | H | Eine Handlung pro Clip, höchstens ein Positionswechsel. Mehr als zwei Schritte sind in Takte mit Sekunden geteilt und passen in die Länge. | F005 Clip 3, F006 |
+| C11 | B | Zwei Clips direkt hintereinander haben nie dieselbe Kameraeinstellung: entweder ein Take am Stück (bis 12 s) oder ein sichtbarer Wechsel der Einstellung am Schnitt. | RP 23.12., F011 |
 | C6 | H | Gefühle sind als sichtbare Handlung beschrieben („Grinsen verschwindet, Augen werden groß“), nicht nur als Adjektiv. | Prompt-Praxis |
 | C7 | B | Kein lesbarer Text im Prompt verlangt. Schrift, Zettel, Displays und Uhrzeiten kommen aus dem Render. | `prompts.md` |
 | C8 | H | Licht passt zur Tageszeit der Zeitangabe. | Continuity-Praxis |
@@ -93,3 +94,8 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 23.12.2026 | F011 | Vier Clips mit identischer Einstellung, Sprünge vorprogrammiert | C11 neu, README Regel 4 |
+| 23.12.2026 | F001, F005 | Untertitel verraten die Pointe zu früh | README Regel 1: Untertitel erst zum gesprochenen Wort |
+| 23.12.2026 | F005 | Duschgel und Karte sehen am Ende anders aus | B3 geschärft, README Regel 2: Abgleich der fertigen Clips |
+| 22.12.2026 | F007 Clip 4 | Rote Einblendung „ZIMMER.“ wirkt am Clip-Übergang merkwürdig | Rote Wort-Einblendung nur einmal pro Folge, nur für das Twist-Wort |
+| 22.12.2026 | F010 Clip 4 | Sophie hat eine Hand zu viel (Handy in einer Hand, Finger am Schalter) | C3: höchstens eine Handaufgabe pro Figur und Clip |
