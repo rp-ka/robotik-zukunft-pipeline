@@ -15,9 +15,10 @@ LINES = {1: ["Warum geht ihr nicht?", "Es ist rot.", "Wie lange schon?", "Seit z
          2: ["Habt ihr gedrückt?", "… Drücken?"],
          3: ["Vorwärts!", "… Halt.", "Drückst du noch mal?"]}
 KEY = {"rot.", "zweitausend", "gedrückt?", "Drücken?", "Halt.", "noch"}  # ein Schlüsselwort pro Satz in Napf-Rot
-SUB_Y = {1: 1300, 2: 900, 3: 1300}  # Clip 2: über der Brust des Zenturios, nicht auf Kind oder Knopf
+SUB_Y = {1: 1390, 2: 900, 3: 1390}  # Clip 2: über der Brust des Zenturios, nicht auf Kind oder Knopf
 HOOK, HOOK_END = [("Würdest du hier", "white"), ("warten?", RED)], 2.4
 HOOK_X = -80  # Titel nach links, damit das rote Ampelmännchen frei bleibt
+ENG_ZOOM, ENG = 1.22, {1: (4.0, 8.0), 3: (2.4, 4.4)}  # Clip: voll enger bis, zurück auf ganzes Bild ab (Sekunden im Clip)
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
@@ -70,12 +71,22 @@ def to_out(n, t):
     return pos
 
 
+def ausschnitt(n, a, v):
+    """Clip füllt das Bild. Wo Füße auf der Fahrbahn zu sehen wären, enger und oben angelegt, dann weich zurück auf das volle Bild."""
+    if n not in ENG:
+        return f"scale={W}:{H}:flags=lanczos"
+    von, bis = ENG[n]
+    w = f"clip(({a}+t*{v}-{von})/{bis-von},0,1)"; z = f"(1+{ENG_ZOOM-1:.2f}*(1-{w}*{w}*(3-2*{w})))"
+    return (f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame:flags=lanczos,"
+            f"crop={W}:{H}:x='0.6*(iw-{W})':y=0")
+
+
 TOTAL = sum((b - a) / v for n in KEEP for a, b, v in KEEP[n])
 # 1. Grundspur
 fc, tags, k = [], "", 0
 for n in KEEP:
     for a, b, v in KEEP[n]:
-        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1[v{k}]")
+        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},fps=30,{ausschnitt(n, a, v)},format=yuv420p,setsar=1[v{k}]")
         fc.append(f"[{n-1}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v}[a{k}]")
         tags += f"[v{k}][a{k}]"; k += 1
 klick, (g0, g1) = T.get("klick", 0.8), T.get("gruen", [1.5, 3.5])

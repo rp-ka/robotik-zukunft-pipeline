@@ -94,3 +94,4 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
 | 24.12. | G003 | Automat steht im weiten Anfangsbild mitten auf leerem Asphalt | B3: Auch im weitesten Bild steht jedes Objekt dort, wo es im echten Leben stünde (am Rand, am Weg). Das Ortsbild vor dem Dreh darauf prüfen. |
+| 24.12. | G001 | Kind und Zenturio stehen mit den Füßen auf der Fahrbahn, obwohl Rot ist | B3 wie bei G003. Bei Verkehrsszenen steht im Prompt, dass Füße und Bordstein klar auf dem Gehweg sind. |

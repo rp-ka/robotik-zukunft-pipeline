@@ -35,6 +35,6 @@ def thumb(name, img, lines, y, size):
 
 
 if __name__ == "__main__":
-    thumb("thumb_a.png", frame("clip1", 0.1), [("SEIT 2000", "white"), ("JAHREN ROT", RED)], 1400, 215)
+    thumb("thumb_a.png", frame("clip1", 0.1, (0.11, 0.0, 0.82)), [("SEIT 2000", "white"), ("JAHREN ROT", RED)], 1345, 165)
     thumb("thumb_b.png", frame("clip2", 4.5, (0.12, 0.0, 0.86)), [("GEDRÜCKT?", RED)], 1560, 200)
     thumb("thumb_c.png", frame("clip3", 2.5), [("VORWÄRTS!", RED)], 1500, 200)
