@@ -42,3 +42,6 @@
 | F002-samstag-einladung | Fettnapf mit Twist | Dates | Zitat | Falsche Annahme | offen | offen |
 | F004-falscher-chat | Chatverlauf | Job | Zahl | Karma | offen | offen |
 | F005-wichtel-duschgel | Fettnapf mit Twist | Familie und Feiertage | Mitten in der Szene | Doppelter Boden | offen | offen |
+| G001-legion-ampel | Ganz normal in Deutschland | Behörden und Alltag | Frage an dich | Falsche Annahme | offen | offen |
+| G002-krake-pfandautomat | Ganz normal in Deutschland | Behörden und Alltag | Geständnis | Karma | offen | offen |
+| G003-trex-parkplatz | Ganz normal in Deutschland | Behörden und Alltag | Mitten in der Szene | Falsche Annahme | offen | offen |
