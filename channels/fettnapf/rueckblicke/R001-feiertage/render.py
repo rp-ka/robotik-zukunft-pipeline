@@ -163,8 +163,8 @@ v = Voice("n0")
 WIDE, TIM, JON = (0, 390, 720, 540), (228, 420, 480, 360), (0, 400, 440, 330)
 shot("F008", "clip1.mp4", 0, 3.05, WIDE, ep([(0, 2.9, "Sophie … ich bin in dich verknallt.")]))
 # (Beginn, Ende) der beiden Sätze im neuen Clip laut Whisper, dazu die Schnittpunkte
-N1, N2 = (0.0, 3.8), (4.2, 8.0)
-T1, T2, T3 = (0.3, 1.3), (1.6, 3.3), (5.0, 7.4)
+N1, N2 = (0.0, 3.45), (4.5, 7.8)  # dazwischen bewegt sie den Mund ohne Ton
+T1, T2, T3 = (0.44, 1.25), (1.3, 3.05), (4.6, 7.25)
 shot("NEU", "sophie_intro.mp4", N1[0], N1[1] - N1[0], ov=ep([(T1[0], T1[1], "Schön, oder?"), (T2[0], T2[1] + .2, "Nur: Ich bin die Sophie.")]) + [(tag_png("Sophie", y=60), T2[0], N1[1])])
 t0 = NOW + VOR; cues(v, t0); S = v.subs()
 
