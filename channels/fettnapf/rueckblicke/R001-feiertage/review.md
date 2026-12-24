@@ -1,7 +1,7 @@
 # Review R001
 
-- **Fassung:** `cc057beb6d96`
-- **Datum:** 23.12.2026 · **Runden:** 4 (zwei vor Freigabe 2, je eine für Schluss und Einstieg nach RPs Rückmeldung)
+- **Fassung:** `5e9ef7491d9f`
+- **Datum:** 24.12.2026 · **Runden:** 5 (zwei vor Freigabe 2, je eine für den neuen Clip, für Schluss und Einstieg nach RPs Rückmeldung)
 - **Ergebnis:** bereit für RP
 
 ## Behoben
@@ -22,7 +22,7 @@
 ## Abgelehnt oder offen
 keine
 
-Runde 3 und 4 ohne Blocker, die Hinweise aus Runde 4 sind danach eingearbeitet.
+Runde 3 bis 5 ohne Blocker, die Hinweise sind danach eingearbeitet.
 
 ## Entscheidungen für RP
 keine

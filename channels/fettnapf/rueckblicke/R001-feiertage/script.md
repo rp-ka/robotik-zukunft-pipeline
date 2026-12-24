@@ -8,7 +8,7 @@ Stand 23.12.2026, Status `skript-geprueft`, wartet auf Freigabe 2 (RP). Vereinfa
 - **Figuren:** Sophie (erzählt), Tim, Jonas. Am Ende kommt Tante Gabi dazu. Mehr nicht.
 - **Vier Szenen in zeitlicher Reihenfolge:** F002, F006, F008, F010.
 - **Format:** Querformat 16:9, 1920×1080. Hochkant-Clips stehen groß im Bild. Dazwischen zeigt Sophie ihre eigene kleine Präsentation: vier einfache Folien, je ein Witz.
-- **Länge:** rund 3:59 Minuten, davon rund 2:12 Minuten Erzählung. Nichts wird neu gedreht.
+- **Länge:** rund 4:01 Minuten, davon rund 2:06 Minuten Erzählung. Neu gedreht wird nur Sophies Vorstellung (8 s, Wunsch RP 24.12.2026), sie taugt auch für spätere Langvideos.
 - **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichter Akzent. Untertitel in normalem Hochdeutsch.
 - **Quelle:** Frei erfunden, nur eigenes Material.
 
@@ -18,13 +18,14 @@ Neu aus den Einzelclips schneiden, ohne Hook-Text, Mitmach-Standbild und Endtext
 
 | Folge | Verwendet | Länge |
 | --- | --- | --- |
+| Neu | Sophie auf dem Sofa, spricht in die Kamera (Takt 1 und 2) | 8 s |
 | F008 | Einstieg: Tim kniet, sein Satz, dazu stumme Schnitte aus F002, F008 und F010 | 4 s |
 | F002 | Kaffeeküche, Spiegel, Treppenhaus, Abend | 27 s |
 | F006 | ganz | 22 s |
 | F008 | ganz | 22 s |
 | F010 | ganz | 21 s |
 
-**Namensschilder:** Einstieg „Tim“ und „Jonas · Tims Mitbewohner“, F002 „Sophie · erzählt das hier“, außerdem „Jonas“ im Treppenhaus, F010 „Tante Gabi“ erst, wenn das Licht angeht. Sonst keine.
+**Namensschilder:** Einstieg „Tim“ und „Jonas · Tims Mitbewohner“, Sophie im neuen Clip „Sophie“, außerdem „Jonas“ im Treppenhaus, F010 „Tante Gabi“ erst, wenn das Licht angeht. Sonst keine.
 
 **F002 kürzen:** Bleiben müssen Sophies Frage, der Spiegelspruch, „Umzugskistn“, „Im Hemd“, „Nächstn Samstag hob i übrigens frei. Ohne Kistn.“ und „Safe“. Gekürzt werden Pausen, Kragenrichten und Kistenabstellen.
 
@@ -40,19 +41,22 @@ In F006 bleiben „Kühlschrank-Cam“, die Schlaf-Einblendung und der Zettel �
 
 **Clip F008, ab dem ersten Bild mit Ton:** Tim kniet vor Jonas mit blonder Perücke: „Sophie … ick bin in dich verknallt.“
 
-> Schön, gell? Nur: I bin die Sophie. Des da is der Jonas, sein Mitbewohner.
+**Neuer Clip, Takt 1 (4 s):** Harter Schnitt auf dieselbe Stelle auf demselben Sofa. Jetzt sitzt dort Sophie, bei Tageslicht, schaut direkt in die Kamera und spricht selbst: „Schön, gell? Nur: I bin die Sophie.“
 
-**Bild:** Bei „I bin die Sophie“ Schnitt auf Sophie in der Kaffeeküche (F002, ohne Ton), bei „der Jonas“ Zoom auf Jonas mit Perücke.
+> Des da is der Jonas, sein Mitbewohner.
+
+**Bild:** Zurück zu F008, Zoom auf Jonas mit Perücke, ohne Ton.
 
 > Mein Freund, der Tim, übt nämlich alles vorher. Des Date. Des Liebesgeständnis. Den Kuss an Silvester.
 
 **Bild:** Drei schnelle Schnitte genau zum Wort, je mit Einblendung: „Probe 1: das Date“ (Tim vor dem Spiegel), „Probe 2: das Geständnis“ (Tim kniet), „Probe 3: der Kuss“ (Tim mit Partyhut und Kussmund, eng geschnitten, weder Sophie noch Tante Gabi sind zu sehen).
 
+**Bild:** Jonas auf dem Sofa, dann Jonas mit der Hand vorm Gesicht (F002), Tim und Sophie lachend im Treppenhaus (F002). Originalton aus, die Erzählung läuft darüber.
+
 > Immer mit den Falschen.
 > Drei Proben, drei Katastrophen. Und trotzdem sind wir heut ein Paar.
-> Und die dritte Probe war die schlimmste.
 
-**Bild:** Jonas auf dem Sofa, dann Jonas mit der Hand vorm Gesicht (F002), Tim und Sophie lachend im Treppenhaus (F002), zuletzt Sophie (F002). Alles ohne Ton.
+**Neuer Clip, Takt 2 (4 s):** Wieder Sophie auf dem Sofa. Sie beugt sich zur Kamera und sagt leise: „Und die dritte Probe war die schlimmste.“
 
 ### 1. Der Umzug (F002)
 
@@ -130,13 +134,42 @@ In F006 bleiben „Kühlschrank-Cam“, die Schlaf-Einblendung und der Zettel �
 - „In der nächsten Folge“ meint F007 am Montag, 04.01.2027. Läuft F007 nicht als nächste Folge, heißt es „Und bald will dem Tim seine Chefin bei uns einziehen“, auf der Endkarte steht „Demnächst“.
 - F001, F004, F005 und F009 kommen nicht vor. F001, F004, F009 und F007 ergeben zusammen das nächste Langvideo: „Tim und seine Chefin“.
 
+## Neuer Clip: Sophie stellt sich vor (8 s, 16:9)
+
+**Was man sieht:** Sophie allein auf dem grünen WG-Sofa, genau dort, wo in F008 Jonas mit der Perücke saß. Sie trägt wieder ihre eigene Jeansjacke. Tageslicht, der Rahmen bleibt gleich. Takt 1 (0 bis 4 s): Sie schaut in die Kamera, zieht eine Augenbraue hoch, legt eine Hand auf die Brust und stellt sich trocken vor. Takt 2 (4 bis 8 s): Sie beugt sich zur Kamera und verrät leise den zweiten Satz.
+
+| Takt | Figur | Gesprochen | Untertitel |
+| --- | --- | --- | --- |
+| 1 | Sophie | Schön, gell? Nur: I bin die Sophie. | Schön, oder? Nur: Ich bin die Sophie. |
+| 2 | Sophie | Und die dritte Probe war die schlimmste. | Und die dritte Probe war die schlimmste. |
+
+**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 WG-Wohnzimmer, @Image4 Napf · @Audio1 Sophie
+
+```text
+Horizontal 16:9 photorealistic sitcom scene, bright soft daylight from a window, locked-off camera at eye level.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
+Location: the green sofa in the shared-flat living room from @Image3, by day. The small red enamel bowl from @Image4 stands on the wooden coffee table in the lower corner of the frame. Sophie is the only person in this shot.
+Sophie sits upright in the center of the sofa, facing the camera, face fully visible, and talks straight into the lens like a mockumentary interview. Her left hand rests on her knee for the whole shot.
+Beat 1 (seconds 0 to 4): she raises one eyebrow, puts her right hand flat on her chest and introduces herself, deadpan. She closes her mouth and holds the look for half a second.
+Beat 2 (seconds 4 to 8): she lowers her right hand to her knee, leans toward the lens, keeps looking straight into it and says the second line in a low, confidential voice. A small smile stays on her face.
+Dialogue:
+Sophie (seconds 0.3 to 3.3, dry, clearly stressing "I"): "Schön, gell? Nur: I bin die Sophie."
+Sophie (seconds 5 to 7.4, low and confidential): "Und die dritte Probe war die schlimmste."
+@Audio1 is Sophie's voice.
+Camera: medium-wide shot from the knees up, the edge of the coffee table with the bowl visible in the lower corner, eye level, static, no zoom, no cuts.
+Sound: quiet room. No music. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. She pronounces every line exactly as spelled. All dialogue is in German.
+```
+
+**Prüfen nach dem Dreh:** Gesicht, Haare und Jacke wie Referenz, zwei Hände, Lippen passen zum Ton, beide Sätze vollständig und bayerisch. Klingt sie anders als die Erzählung, wird ihre Stimme mit Speech-to-Speech angeglichen.
+
 ## Produktion
 
 | Posten | Menge | Kosten (Listenpreis) |
 | --- | --- | --- |
-| Neue Muse-Clips | keine | 0 $ |
+| Neuer Muse-Clip Sophie | 8 s, ein Take im Querformat | 0,64 $ (bis 01.01.2027 mit Rabatt 0,32 $), mit einem Nachdreh höchstens 1,28 $ |
 | Vier Folien | komplett im Render | 0 $ |
-| Sophies Stimme | rund 1.900 Zeichen, mit Wiederholungen rund 2.400 | im ElevenLabs-Abo |
+| Sophies Stimme | rund 1.800 Zeichen, mit Wiederholungen rund 2.300 | im ElevenLabs-Abo |
 
 - Kein Bild steht länger als 3 Sekunden still. Musik leise unter der Erzählung, sie stoppt kurz vor jeder Pointe.
 
