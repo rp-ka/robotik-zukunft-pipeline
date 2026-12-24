@@ -28,6 +28,7 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 | Wer ist hier das Problem? | 18–25 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung im Wochenrückblick |
 | Chatverlauf | 18–25 Sek. | Animierte Textnachrichten, gern mit kurzem Reaktionsclip, Twist in der letzten Nachricht |
 | Jonas erzählt's anders | 18–25 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
+| Ganz normal in Deutschland | 18–25 Sek. | Etwas Unmögliches steht mitten im deutschen Alltag, wie mit dem Handy gefilmt, und alle behandeln es nach Vorschrift. Ordner `GNNN-slug` |
 | Tims Wochenbericht | ca. 6–7 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neues Material |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.

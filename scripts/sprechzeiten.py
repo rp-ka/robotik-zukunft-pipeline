@@ -8,6 +8,15 @@ Das Modell (small, rund 0,5 GB) wird beim ersten Lauf geladen; genauer, aber lan
 import argparse
 import json
 import pathlib
+import subprocess
+
+
+def ton(clip):
+    """Ton mit ffmpeg lesen (16 kHz, mono), unabhängig von der installierten PyAV-Version."""
+    import numpy as np
+    raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(clip), "-vn", "-ac", "1", "-ar", "16000", "-f", "f32le", "-"],
+                         check=True, capture_output=True).stdout
+    return np.frombuffer(raw, dtype=np.float32)
 
 
 def main():
@@ -18,7 +27,7 @@ def main():
     from faster_whisper import WhisperModel
     model = WhisperModel(args.modell, device="cpu", compute_type="int8")
     for clip in args.clips:
-        segments, _ = model.transcribe(str(clip), language="de", word_timestamps=True)
+        segments, _ = model.transcribe(ton(clip), language="de", word_timestamps=True)
         rows = [{"start": round(s.start, 2), "end": round(s.end, 2), "text": s.text.strip(),
                  "words": [{"word": w.word.strip(), "start": round(w.start, 2), "end": round(w.end, 2)}
                            for w in s.words]} for s in segments]

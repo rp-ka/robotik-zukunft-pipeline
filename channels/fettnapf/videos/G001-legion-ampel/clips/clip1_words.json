@@ -1,0 +1,95 @@
+[
+  {
+    "start": 0.0,
+    "end": 1.76,
+    "text": "Warum geht ihr nicht?",
+    "words": [
+      {
+        "word": "Warum",
+        "start": 0.0,
+        "end": 0.82
+      },
+      {
+        "word": "geht",
+        "start": 0.82,
+        "end": 1.14
+      },
+      {
+        "word": "ihr",
+        "start": 1.14,
+        "end": 1.32
+      },
+      {
+        "word": "nicht?",
+        "start": 1.32,
+        "end": 1.76
+      }
+    ]
+  },
+  {
+    "start": 2.78,
+    "end": 3.92,
+    "text": "Es ist rot.",
+    "words": [
+      {
+        "word": "Es",
+        "start": 2.78,
+        "end": 3.02
+      },
+      {
+        "word": "ist",
+        "start": 3.02,
+        "end": 3.34
+      },
+      {
+        "word": "rot.",
+        "start": 3.34,
+        "end": 3.92
+      }
+    ]
+  },
+  {
+    "start": 5.46,
+    "end": 6.36,
+    "text": "Wie lange schon?",
+    "words": [
+      {
+        "word": "Wie",
+        "start": 5.46,
+        "end": 5.62
+      },
+      {
+        "word": "lange",
+        "start": 5.62,
+        "end": 5.92
+      },
+      {
+        "word": "schon?",
+        "start": 5.92,
+        "end": 6.36
+      }
+    ]
+  },
+  {
+    "start": 6.8,
+    "end": 8.4,
+    "text": "Seit 2000 Jahren.",
+    "words": [
+      {
+        "word": "Seit",
+        "start": 6.8,
+        "end": 7.1
+      },
+      {
+        "word": "2000",
+        "start": 7.1,
+        "end": 7.88
+      },
+      {
+        "word": "Jahren.",
+        "start": 7.88,
+        "end": 8.4
+      }
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "start": 2.38,
+    "end": 3.22,
+    "text": "2.",
+    "words": [
+      {
+        "word": "2.",
+        "start": 2.38,
+        "end": 3.22
+      }
+    ]
+  },
+  {
+    "start": 3.84,
+    "end": 6.98,
+    "text": "Quer auf zwei Plätze und Coyne-Parkschein",
+    "words": [
+      {
+        "word": "Quer",
+        "start": 3.84,
+        "end": 4.12
+      },
+      {
+        "word": "auf",
+        "start": 4.12,
+        "end": 4.44
+      },
+      {
+        "word": "zwei",
+        "start": 4.44,
+        "end": 4.76
+      },
+      {
+        "word": "Plätze",
+        "start": 4.76,
+        "end": 5.48
+      },
+      {
+        "word": "und",
+        "start": 5.48,
+        "end": 6.2
+      },
+      {
+        "word": "Coyne",
+        "start": 6.2,
+        "end": 6.56
+      },
+      {
+        "word": "-Parkschein",
+        "start": 6.56,
+        "end": 6.98
+      }
+    ]
+  }
+]
