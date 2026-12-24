@@ -23,6 +23,7 @@ HOOK, HOOK_END = [("Das wird jetzt", "white"), ("teuer.", RED)], 1.7
 HOOK_X = 0
 SCHILD, SCHILD_Y = "Dr. Berger · Ordnungsamt", 1500
 GAG, GAG_X, GAG_Y = (0.8, 2.5), -290, 330  # „KOMMT NICHT RAN.“ in Clip 3, dreizeilig links auf dem Rumpf, nicht auf dem Kopf
+NAH = (0.55, 1.3, 0.48, 0.58)  # Clip 3: nah bis, aufgezogen ab (Sekunden im ersten Schnittbereich), Mitte des Ausschnitts
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
@@ -89,7 +90,13 @@ for n in KEEP:
         fc.append(f"{q}volume=2.5:enable='between(t,{T['muenze']-0.03},{T['muenze']+0.3})'[mz]"); q = "[mz]"
     fc.append(f"{q}asplit={len(KEEP[n])}" + "".join(f"[t{k+j}]" for j in range(len(KEEP[n]))))
     for a, b, v in KEEP[n]:
-        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1[v{k}]")
+        bild = f"scale={W}:{H}:flags=lanczos"
+        if n == 3 and (a, b, v) == KEEP[n][0]:  # Schnitt auf die Kralle: nah beginnen, dann aufziehen, bis man die Lücke zum Automaten sieht
+            nah, zu, x, y = NAH
+            w = f"clip((t-{nah})/{zu-nah},0,1)"; z = f"(1+0.7*(1-{w}*{w}*(3-2*{w})))"
+            bild = (f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame:flags=lanczos,"
+                    f"crop={W}:{H}:x='clip({x}*iw-{W//2},0,iw-{W})':y='clip({y}*ih-{H//2},0,ih-{H})'")
+        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},fps=30,{bild},format=yuv420p,setsar=1[v{k}]")
         vor = min(VORLAUF.get(n, 0), a) if (a, b, v) == KEEP[n][0] else 0  # Ton früher als Bild
         nach = min(VORLAUF.get(n + 1, 0), KEEP[n + 1][0][0]) if n + 1 in KEEP and (a, b, v) == KEEP[n][-1] else 0
         fc.append(f"[t{k}]atrim={a-vor}:{b-nach*v},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v+vor-nach}[a{k}]")
