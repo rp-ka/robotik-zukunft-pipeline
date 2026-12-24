@@ -29,11 +29,13 @@ NAH = (0.55, 1.3, 0.48, 0.58)  # Clip 3: nah bis, aufgezogen ab (Sekunden im ers
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
 STIMME = sys.argv[sys.argv.index("--stimme") + 1] if "--stimme" in sys.argv else None
 # Neue Stimme: Satz -> (Clip, Mund beginnt, Mund endet); Clip-Ton weg in (von, bis), gefüllt mit Raumton aus (von, bis)
-EINSATZ = [(1, 2.5, 2.95), (1, 3.78, 5.0), (1, 5.8, 6.95), (2, 2.56, 4.16), (3, 2.72, 3.45), (3, 6.66, 7.66), (3, 8.22, 9.45)]
-STILLE = {1: [(2.3, 3.3, 5.2, 5.7), (3.7, 5.18, 5.2, 5.7), (5.74, 7.0, 5.2, 5.7)], 2: [(2.35, 4.4, 4.5, 5.3)], 3: [(2.62, 3.75, 3.8, 4.4), (6.5, 7.8, 3.8, 4.4), (8.1, 10.0, 3.8, 4.4)]}
-if STIMME:  # das überzählige Wort in Clip 1 wird zum „So.“, deshalb dort kaum noch beschleunigt
+EINSATZ = [(1, 2.72, 3.2), (1, 3.78, 5.0), (1, 5.84, 6.98), (2, 2.56, 4.16), (3, 2.72, 3.42), (3, 6.66, 7.66), (3, 8.22, 9.4)]  # am Bild nachgemessen
+PEGEL = [-1, 0, 1, 4, -1, 2, 2]  # dB je Satz: nach dem Brüllen lauter, „Ach sooo“ weicher
+STILLE = {1: [(2.3, 3.3, 5.02, 5.42), (3.7, 5.0, 5.02, 5.42), (5.74, 7.0, 5.02, 5.42)], 2: [(2.35, 4.65, 4.9, 5.3)], 3: [(2.62, 3.75, 3.8, 4.4), (6.5, 7.8, 3.8, 4.4), (8.1, 10.0, 3.8, 4.4)]}
+if STIMME:  # das überzählige Wort in Clip 1 wird zum „So.“; wo die Betonung Zeit braucht, läuft das Bild etwas langsamer statt die Stimme schneller
     LINES[1][0] = "So. " + LINES[1][0]
-    T["schnitt"]["1"] = [[0, 1.0], [1.0, 2.4, 1.6], [2.4, 3.7, 1.35], [3.7, 7.0]]; T["flicken"] = {}
+    T["schnitt"]["1"] = [[0, 1.0], [1.0, 2.4, 1.6], [2.4, 3.7, 1.2], [3.7, 5.1, 0.9], [5.1, 5.7, 1.2], [5.7, 7.0, 0.74]]; T["flicken"] = {}
+    T["schnitt"]["3"] = [[0.3, 1.6], [1.6, 2.6, 1.5], [2.6, 3.45, 0.8], [3.45, 4.3, 2.0], [4.3, 5.75, 1.5], [5.75, 8.1], [8.1, 9.75, 0.9]]
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
 
@@ -120,12 +122,12 @@ if STIMME:
     for i in range(len(EINSATZ)):
         with wave.open(str(HERE / "stimme" / STIMME / f"z{i}.wav")) as w:
             ton.append((np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768, w.getframerate()))
-    alles = np.concatenate([x for x, _ in ton]); laut = 10 ** (-17 / 20) / np.sqrt(np.mean(alles[np.abs(alles) > 0.01] ** 2))
     enden = []
     for i, (n, a, b) in enumerate(EINSATZ):
-        dauer = len(ton[i][0]) / ton[i][1]; tempo = min(1.3, max(0.85, dauer / (b - a)))
-        saetze.append((HERE / "stimme" / STIMME / f"z{i}.wav", to_out(n, a), tempo, laut)); enden.append(a + dauer / tempo)
-        print(f"Satz {i}: {dauer:.2f} s, Mund {b-a:.2f} s, Tempo {tempo:.2f}, endet {a + dauer / tempo:.2f} statt {b:.2f}")
+        dauer = len(ton[i][0]) / ton[i][1]; mund = to_out(n, b) - to_out(n, a); tempo = min(1.2, max(0.9, dauer / mund)); v = (b - a) / mund
+        laut = 10 ** ((-17 + PEGEL[i]) / 20) / np.sqrt(np.mean(ton[i][0][np.abs(ton[i][0]) > 0.01] ** 2))
+        saetze.append((HERE / "stimme" / STIMME / f"z{i}.wav", to_out(n, a), tempo, laut)); enden.append(a + dauer / tempo * v)
+        print(f"Satz {i}: {dauer:.2f} s, Mund {mund:.2f} s, Tempo {tempo:.2f}, endet {dauer / tempo - mund:+.2f} s nach dem Mund")
     T["worte"] = {"1": [[EINSATZ[0][1], enden[1]], [EINSATZ[2][1], enden[2]]], "2": [[EINSATZ[3][1], enden[3]]], "3": [[EINSATZ[i][1], enden[i]] for i in (4, 5, 6)]}
 # 1. Grundspur
 fc, tags, atags, k = [], "", "", 0
@@ -195,4 +197,8 @@ fc.append(f"[h1][{idx+1}:v]overlay={HOOK_X}:150:enable='lt(t,{HOOK_END})'[vout]"
 out = HERE / (f"render_{STIMME}.mp4" if STIMME else "render.mp4")
 run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{TOTAL:.2f}",
      "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
+if STIMME:  # feste Verstärkung auf -14,5 LUFS
+    m = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(out), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True, errors="replace").stderr
+    db = -14.5 - float(m.rsplit("I:", 1)[1].split()[0]); roh = TMP / "ton_roh.mp4"; out.replace(roh)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", roh, "-c:v", "copy", "-af", f"volume={db:.2f}dB,alimiter=limit=0.82:level=false", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
 print("Fertig:", out, f"{TOTAL:.1f} s")
