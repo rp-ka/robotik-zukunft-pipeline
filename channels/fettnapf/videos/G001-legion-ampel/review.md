@@ -1,9 +1,9 @@
 # Review G001
 
-- **Fassung:** `0f49b0893f32`
+- **Fassung:** `28277b58e1bf`
 - **Datum:** 24.12.2026 · **Runden:** 2 (Fassung mit dem Jungen)
 - **Ergebnis:** bereit für RP
-- Runde 2 fand keinen Blocker. Ihre Hinweise sind danach eingearbeitet, ohne dritte Runde.
+- Runde 2 fand keinen Blocker. Ihre Hinweise und die Lage der Ampellichter (Rot oben, Grün unten) sind danach eingearbeitet, ohne dritte Runde.
 
 ## Behoben
 
