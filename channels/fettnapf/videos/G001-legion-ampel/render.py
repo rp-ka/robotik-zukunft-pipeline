@@ -2,7 +2,7 @@
     python scripts/sprechzeiten.py --modell medium <Ordner>/clips/clip1.mp4 clip2.mp4 clip3.mp4     # zuerst
     python channels/fettnapf/videos/G001-legion-ampel/render.py
 zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte": {"3": [[start, ende], ...]}, "klick": 0.8, "gruen": [1.2, 3.5]}
-"schnitt" sind die behaltenen Bereiche eines Clips, "worte" die Zeilen in Reihenfolge, "klick"/"gruen" Sekunden in Clip 3.
+"schnitt" sind die behaltenen Bereiche eines Clips, optional mit Tempo ([1.9, 4.3, 2.2] = 2,2-fach, kürzt Stille ohne Bildsprung), "worte" die Zeilen in Reihenfolge, "klick"/"gruen" Sekunden in Clip 3.
 """
 import json, pathlib, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -17,8 +17,9 @@ LINES = {1: ["Warum geht ihr nicht?", "Es ist rot.", "Wie lange schon?", "Seit z
 KEY = {"rot.", "zweitausend", "gedrückt?", "Drücken?", "Halt.", "noch"}  # ein Schlüsselwort pro Satz in Napf-Rot
 SUB_Y = {1: 1300, 2: 900, 3: 1300}  # Clip 2: über der Brust des Zenturios, nicht auf Kind oder Knopf
 HOOK, HOOK_END = [("Würdest du hier", "white"), ("warten?", RED)], 2.4
+HOOK_X = -80  # Titel nach links, damit das rote Ampelmännchen frei bleibt
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
-KEEP = {n: T.get("schnitt", {}).get(str(n), [[0, LEN[n]]]) for n in LEN}
+KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
 
 def run(cmd):
@@ -26,7 +27,7 @@ def run(cmd):
 
 
 def text_png(name, parts, size, max_w=880):
-    f = ImageFont.truetype(FONT, size); sw = max(4, size // 11)
+    f = ImageFont.truetype(FONT, size); sw = max(4, size // 8)
     d = ImageDraw.Draw(Image.new("RGBA", (1, 1)))
     lines, cur = [], []
     for w, c in [(w, c) for t, c in parts for w in t.split()]:
@@ -59,23 +60,23 @@ def line_times(n):
 
 def to_out(n, t):
     """Zeit in Clip n auf die geschnittene Zeitachse, None wenn weggeschnitten."""
-    pos = sum(b - a for m in range(1, n) for a, b in KEEP[m])
-    for a, b in KEEP[n]:
+    pos = sum((b - a) / v for m in range(1, n) for a, b, v in KEEP[m])
+    for a, b, v in KEEP[n]:
         if t < a:
             return pos
         if t <= b:
-            return pos + t - a
-        pos += b - a
+            return pos + (t - a) / v
+        pos += (b - a) / v
     return pos
 
 
-TOTAL = sum(b - a for n in KEEP for a, b in KEEP[n])
+TOTAL = sum((b - a) / v for n in KEEP for a, b, v in KEEP[n])
 # 1. Grundspur
 fc, tags, k = [], "", 0
 for n in KEEP:
-    for a, b in KEEP[n]:
-        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=PTS-STARTPTS,scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1[v{k}]")
-        fc.append(f"[{n-1}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{b-a}[a{k}]")
+    for a, b, v in KEEP[n]:
+        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1[v{k}]")
+        fc.append(f"[{n-1}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v}[a{k}]")
         tags += f"[v{k}][a{k}]"; k += 1
 klick, (g0, g1) = T.get("klick", 0.8), T.get("gruen", [1.5, 3.5])
 kl, ga, gb = to_out(3, klick), to_out(3, g0), to_out(3, g1)
@@ -100,8 +101,8 @@ inputs += ["-loop", "1", "-framerate", "30", "-t", "3", "-i", text_png("hook", H
            "-loop", "1", "-framerate", "30", "-t", "3", "-i", text_png("reihe", [("Ganz normal in Deutschland", "white")], 44)]
 # Zoom-Punch: 12 % größer in den ersten 0,25 s, steht ab dem allerersten Bild
 fc.append(f"[{idx}:v]scale=w='trunc({W}*(1+0.12*max(0,1-t/0.25))/2)*2':h=-2:eval=frame[hk]")
-fc.append(f"{last}[hk]overlay=x='(W-w)/2':y=230:eval=frame:enable='lt(t,{HOOK_END})'[h1]")
-fc.append(f"[h1][{idx+1}:v]overlay=0:150:enable='lt(t,{HOOK_END})'[vout]")
+fc.append(f"{last}[hk]overlay=x='(W-w)/2{HOOK_X:+d}':y=230:eval=frame:enable='lt(t,{HOOK_END})'[h1]")
+fc.append(f"[h1][{idx+1}:v]overlay={HOOK_X}:150:enable='lt(t,{HOOK_END})'[vout]")
 out = HERE / "render.mp4"
 run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{TOTAL:.2f}",
      "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
