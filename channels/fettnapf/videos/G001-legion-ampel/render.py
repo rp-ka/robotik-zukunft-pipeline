@@ -1,4 +1,4 @@
-"""G001 render: drei Clips, bewegte Titelkarte über Clip 1, Untertitel zum gesprochenen Wort, Klick und Ampelton.
+"""G001 render: drei Clips, bewegte Titelkarte über Clip 1, Untertitel zum gesprochenen Wort, Klick beim Drücken. Den Ampelton bringt Clip 3 selbst mit.
     python scripts/sprechzeiten.py --modell medium <Ordner>/clips/clip1.mp4 clip2.mp4 clip3.mp4     # zuerst
     python channels/fettnapf/videos/G001-legion-ampel/render.py
 zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte": {"3": [[start, ende], ...]}, "klick": 0.8, "gruen": [1.2, 3.5]}
@@ -82,8 +82,7 @@ klick, (g0, g1) = T.get("klick", 0.8), T.get("gruen", [1.5, 3.5])
 kl, ga, gb = to_out(3, klick), to_out(3, g0), to_out(3, g1)
 fc.append(tags + f"concat=n={k}:v=1:a=1[base][mix0]")
 fc.append(f"aevalsrc='0.5*sin(2*PI*1700*t)*exp(-90*t)':d=0.08:s=48000,aformat=channel_layouts=stereo,adelay={int(kl*1000)}:all=1[klick]")
-fc.append(f"aevalsrc='0.10*sin(2*PI*880*t)*lt(mod(t,0.25),0.06)':d={gb-ga:.2f}:s=48000,aformat=channel_layouts=stereo,adelay={int(ga*1000)}:all=1[ton]")
-fc.append("[mix0][klick][ton]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
+fc.append("[mix0][klick]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
 # 2. Einblendungen: (png, y, start, ende)
 subs = []
 for n, lines in LINES.items():
