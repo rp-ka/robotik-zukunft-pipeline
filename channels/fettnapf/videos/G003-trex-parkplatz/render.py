@@ -7,7 +7,7 @@ zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte"
 "winseln" [von, bis] aus Clip 3 erklingt zusätzlich, etwas tiefer, als Tonbrücke über den Schnitt 2 auf 3.
 """
 import json, pathlib, subprocess
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 C = HERE / "clips"; TMP = HERE / "render_tmp"; TMP.mkdir(exist_ok=True)
 W, H, RED = 1080, 1920, (0xE8, 0x41, 0x2C)
@@ -50,6 +50,34 @@ def text_png(name, parts, size, max_w=880):
     p = TMP / f"{name}.png"; img.save(p); return p
 
 
+# Mitte und Unterkante des Napfs in Clip 1 je Bild (24 B/s, 1080x1920) ab Bild 23, gemessen; davor steht die Kamera
+NAPF = [(789, 1124), (788, 1125), (785, 1128), (782, 1132), (777, 1137), (771, 1144), (764, 1151), (756, 1161), (747, 1171), (739, 1182),
+        (729, 1193), (719, 1205), (709, 1218), (697, 1230), (686, 1244), (674, 1257), (661, 1270), (648, 1286), (638, 1300), (625, 1314),
+        (612, 1328), (602, 1341), (589, 1355), (578, 1369), (568, 1382), (554, 1395), (544, 1406), (535, 1417), (528, 1428), (520, 1438),
+        (511, 1448), (502, 1456), (496, 1464), (490, 1471), (487, 1476), (483, 1481), (481, 1484), (479, 1486), (478, 1487)]
+HECKE_OBEN = 161  # Oberkante der Hecke unter dem Napf im weiten Bild: Münzschlitz frei, Fuß des Automaten (249) verdeckt
+
+
+def hecke():
+    """Hecke im Vordergrund für den weiten Anfang (RP: Automat stand sonst mitten auf der Fahrbahn). Wächst mit dem Zoom und gleitet unten hinaus."""
+    q = Image.open(HERE.parents[1] / "cast/orte/hecke.png").convert("RGB")
+    alpha = q.convert("L").point(lambda v: max(0, min(255, (225 - v) * 5))).filter(ImageFilter.MinFilter(3))
+    top = round(q.height * 0.322); alpha.paste(255, (0, top + 50, q.width, q.height))
+    q = ImageEnhance.Brightness(ImageEnhance.Color(q).enhance(0.55)).enhance(1.15); q.putalpha(alpha)
+    q = q.crop((0, top - 20, q.width, q.height))
+    for i in range(63):
+        cx, unten = NAPF[min(max(0, i - 23), len(NAPF) - 1)]
+        z = 1 + 2.2 * (789 - cx) / 311; y = round(unten + HECKE_OBEN * z) - round(20 * z)
+        img = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+        if y < H:
+            g = q.resize((round(W * 1.1 * z), round(q.height * W * 1.1 / q.width * z)), Image.LANCZOS)
+            x = round(cx - 789 * z - 0.05 * W * z)  # derselbe Fluchtpunkt wie das Bild
+            x = max(W - g.width, min(0, x)); img.paste(g.crop((0, 0, g.width, min(g.height, H - y + 40))), (x, y))
+            img = img.convert("RGBa").filter(ImageFilter.GaussianBlur(3 + 2.5 * (z - 1))).convert("RGBA")
+        img.save(TMP / f"hecke_{i:03d}.png", compress_level=1)
+    return TMP / "hecke_%03d.png"
+
+
 def line_times(n):
     """Start und Ende je Zeile in Clip n: von Hand, sonst aus den Whisper-Wörtern der Reihe nach."""
     if str(n) in T.get("worte", {}):
@@ -79,6 +107,7 @@ def to_out(n, t):
 TOTAL = sum((b - a) / v for n in KEEP for a, b, v in KEEP[n])
 # 1. Grundspur
 fc, tags, atags, k = [], "", "", 0
+fc.append(f"[0:v]scale={W}:{H}:flags=lanczos[c1];[c1][{len(KEEP)}:v]overlay=eof_action=pass,split={len(KEEP[1])}" + "".join(f"[h{j}]" for j in range(len(KEEP[1]))))
 for n in KEEP:
     q = f"[{n-1}:a]"
     for j, (a, b, von) in enumerate(T.get("flicken", {}).get(str(n), [])):
@@ -96,7 +125,8 @@ for n in KEEP:
             w = f"clip((t-{nah})/{zu-nah},0,1)"; z = f"(1+0.7*(1-{w}*{w}*(3-2*{w})))"
             bild = (f"scale=w='trunc({W}*{z}/2)*2':h='trunc({H}*{z}/2)*2':eval=frame:flags=lanczos,"
                     f"crop={W}:{H}:x='clip({x}*iw-{W//2},0,iw-{W})':y='clip({y}*ih-{H//2},0,ih-{H})'")
-        fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},fps=30,{bild},format=yuv420p,setsar=1[v{k}]")
+        quelle = f"h{k}" if n == 1 else f"{n-1}:v"
+        fc.append(f"[{quelle}]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},fps=30,{bild},format=yuv420p,setsar=1[v{k}]")
         vor = min(VORLAUF.get(n, 0), a) if (a, b, v) == KEEP[n][0] else 0  # Ton früher als Bild
         nach = min(VORLAUF.get(n + 1, 0), KEEP[n + 1][0][0]) if n + 1 in KEEP and (a, b, v) == KEEP[n][-1] else 0
         fc.append(f"[t{k}]atrim={a-vor}:{b-nach*v},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v+vor-nach}[a{k}]")
@@ -119,8 +149,8 @@ for n, lines in LINES.items():
         subs.append((text_png(f"sub{n}{i}", parts, 76, 760 if n == 3 else 880), SUB_Y[n], to_out(n, s), to_out(n, min(e + 0.4, nxt - 0.03, LEN[n]))))
 subs.append((text_png("schild", [(SCHILD, "white")], 46), SCHILD_Y, HOOK_END, to_out(1, LEN[1])))
 subs.append((text_png("gag", [("KOMMT NICHT RAN.", RED)], 100, 420), GAG_Y, to_out(3, GAG[0]), to_out(3, GAG[1])))
-inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")]
-last, idx = "[base]", len(KEEP)
+inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")] + ["-framerate", "24", "-i", hecke()]
+last, idx = "[base]", len(KEEP) + 1
 for i, (p, y, a, b) in enumerate(subs):
     x = GAG_X if p.stem == "gag" else 0
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{TOTAL:.2f}", "-i", p]
