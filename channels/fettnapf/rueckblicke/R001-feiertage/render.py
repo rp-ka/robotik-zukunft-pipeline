@@ -52,6 +52,9 @@ def ansatz(a, s, e):
     return best
 
 
+ATEM = {("n6", 4): .3}  # Atmer vor dem Satz, den ansatz() für Sprache hält (Block, Satz): Sekunden
+
+
 class Voice:
     def __init__(self, bid):
         self.id, self.s = bid, BL[bid]["saetze"]
@@ -69,7 +72,7 @@ class Voice:
             n = re.sub(r"[\W_]", "", sp).lower(); k = plain.find(n, pos)
             assert k >= 0, (bid, sp)
             self.off.append(k); self.t.append((st[keep[k]], en[keep[k + len(n) - 1]])); pos = k + len(n)
-        a = pcm(VO / f"{bid}.mp3"); self.t = [(ansatz(a, s, e), e) for s, e in self.t]; lead = max(0.0, self.t[0][0] - 0.08); end = min(len(a) / SR, self.t[-1][1] + 0.35)
+        a = pcm(VO / f"{bid}.mp3"); self.t = [(ansatz(a, s, e) + ATEM.get((bid, i), 0), e) for i, (s, e) in enumerate(self.t)]; lead = max(0.0, self.t[0][0] - 0.08); end = min(len(a) / SR, self.t[-1][1] + 0.35)
         self.lead, self.dur = lead, end - lead; self.audio = a[int(lead * SR):int(end * SR)]
         n = int(.12 * SR); self.audio[-n:] *= np.linspace(1, 0, n)[:, None]
 
@@ -118,9 +121,9 @@ def box(t):
     d.rounded_rectangle((MITTE + 28, 28, MITTE + 28 + w + 36, 96), 14, fill=(0, 0, 0, 165)); d.text((MITTE + 46, 38), t, font=f, fill="white"); return im
 
 
-def zaehler(n, t, gross=False):
+def zaehler(n, t, gross=False, oben=820):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(BOLD, 66 if gross else 46); t = f"PROBE {n}: {t}"
-    w = d.textlength(t, font=f); h = 108 if gross else 78; x, y = ((W - w) / 2 - 34, 820) if gross else (MITTE + 28, 28)
+    w = d.textlength(t, font=f); h = 108 if gross else 78; x, y = ((W - w) / 2 - 34, oben) if gross else (MITTE + 28, 28)
     d.rounded_rectangle((x, y, x + w + 68, y + h), 18, fill=RED, outline="white", width=5); d.text((x + 34, y + h / 2), t, font=f, fill="white", anchor="lm"); return im
 
 
@@ -149,7 +152,7 @@ def add(**k):
     k["dur"] = round(k["dur"] * FPS) / FPS; k["start"] = NOW; NOW += k["dur"]; TL.append(k); return k
 
 
-YS = {"F002clip1a": 85, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 65, "F002clip4": 80, "F006clip1": 250, "F006clip2": 80, "F006clip3": 220, "F006clip4": 20,
+YS = {"F002clip1a": 40, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 65, "F002clip4": 80, "F006clip1": 250, "F006clip2": 80, "F006clip3": 220, "F006clip4": 20,
       "F008clip1": 330, "F008clip2": "110+440*clip((t-1.55)/0.5,0,1)", "F008clip3": 25, "F008clip4": 85, "F010clip1": 180, "F010clip2_v2": 90, "F010clip3": 40, "F010clip4": 60}  # Oberkante des 720×720-Ausschnitts
 
 
@@ -197,7 +200,7 @@ stumm(0, "F008", "clip1.mp4", 4.4, JON, [tag_png("Jonas", "Tims Mitbewohner", y=
 stumm(1, "F008", "clip1.mp4", 0.2, TIM, [tag_png("Tim", y=60)], 6.5)
 stumm(2, "F002", "clip2.mp4", 5.6, ov=[zaehler(1, "das Date", True)], rest=2.3)
 stumm(3, "F008", "clip1.mp4", 0.4, WIDE, [zaehler(2, "das Geständnis", True)])
-stumm(4, "F010", "clip1.mp4", 3.0, (0, 180, 380, 285), [zaehler(3, "der Kuss", True)], 1.6)
+stumm(4, "F010", "clip1.mp4", 3.0, (0, 180, 380, 285), [zaehler(3, "der Kuss", True, 44)], 1.6)
 stumm(5, "F008", "clip1.mp4", 4.9, JON, rest=2)
 stumm(6, "F002", "clip3.mp4", 7.7, rest=2.2)
 stumm(7, "F002", "clip4.mp4", 5.6, rest=2.3)
