@@ -1,0 +1,59 @@
+[
+  {
+    "start": 2.22,
+    "end": 9.58,
+    "text": "Ach so, und jetzt nochmal, sind ja immerhin zwei Plätze.",
+    "words": [
+      {
+        "word": "Ach",
+        "start": 2.22,
+        "end": 3.02
+      },
+      {
+        "word": "so,",
+        "start": 3.02,
+        "end": 3.72
+      },
+      {
+        "word": "und",
+        "start": 6.68,
+        "end": 6.86
+      },
+      {
+        "word": "jetzt",
+        "start": 6.86,
+        "end": 7.18
+      },
+      {
+        "word": "nochmal,",
+        "start": 7.18,
+        "end": 7.7
+      },
+      {
+        "word": "sind",
+        "start": 8.28,
+        "end": 8.38
+      },
+      {
+        "word": "ja",
+        "start": 8.38,
+        "end": 8.52
+      },
+      {
+        "word": "immerhin",
+        "start": 8.52,
+        "end": 8.92
+      },
+      {
+        "word": "zwei",
+        "start": 8.92,
+        "end": 9.24
+      },
+      {
+        "word": "Plätze.",
+        "start": 9.24,
+        "end": 9.58
+      }
+    ]
+  }
+]

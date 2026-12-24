@@ -34,7 +34,7 @@ if __name__ == "__main__":
     show = "--show" in sys.argv
     last = [] if n == 1 else [OUT / f"clip{n-1}_last.png" if show else last_frame(n - 1)]
     refs, audio = FIG + last, [BERGER]
-    p = blocks[n - 1].strip()
+    p = blocks[n - 1].strip().replace("VOICES", "Voices: @Audio1 is Dr. Berger's voice.")
     if show:
         print(p, [x.name for x in refs + audio], sep="\n"); sys.exit()
     fehlt = [str(x) for x in refs + audio if not x.exists()]

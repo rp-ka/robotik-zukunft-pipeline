@@ -1,8 +1,10 @@
-"""G003 render: drei Clips mit Ton-Vorlauf an den Schnitten, bewegte Titelkarte, Namensschild, Untertitel zum gesprochenen Wort, Münzklappern.
+"""G003 render: drei Clips mit Ton-Vorlauf an den Schnitten, bewegte Titelkarte, Namensschild, Untertitel zum gesprochenen Wort.
     python scripts/sprechzeiten.py --modell medium <Ordner>/clips/clip1.mp4 clip2.mp4 clip3.mp4     # zuerst
     python channels/fettnapf/videos/G003-trex-parkplatz/render.py
 zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte": {"3": [[start, ende], ...]}, "muenze": 6.5}
-"schnitt" sind die behaltenen Bereiche eines Clips, optional mit Tempo ([1.9, 4.3, 2.2] = 2,2-fach, kürzt Stille ohne Bildsprung), "worte" die Zeilen in Reihenfolge, "muenze" Sekunde des Einwurfs in Clip 3.
+"schnitt" sind die behaltenen Bereiche eines Clips, optional mit Tempo ([1.9, 4.3, 2.2] = 2,2-fach, kürzt Stille ohne Bildsprung), "worte" die Zeilen in Reihenfolge, "muenze" Sekunde des Einwurfs in Clip 3 (das Klappern aus dem Clip wird dort angehoben).
+"flicken" ersetzt Ton: {"1": [[von, bis, quelle]]} legt ab "quelle" gleich langen Raumton über von..bis (Clip 1: überzähliges „Zwei“).
+"winseln" [von, bis] aus Clip 3 erklingt zusätzlich, etwas tiefer, als Tonbrücke über den Schnitt 2 auf 3.
 """
 import json, pathlib, subprocess
 from PIL import Image, ImageDraw, ImageFont
@@ -15,12 +17,12 @@ LINES = {1: ["Quer auf zwei Plätzen.", "Und kein Parkschein."],
          2: ["Davon wird's auch nicht billiger."],
          3: ["Ach so.", "Und jetzt noch mal.", "Sind ja immerhin zwei Plätze."]}
 KEY = {"zwei", "billiger.", "immerhin"}  # Schlüsselwörter in Napf-Rot
-SUB_Y = {1: 1270, 2: 1300, 3: 1300}  # nach dem Dreh prüfen: nie auf Gesicht, Kralle oder Münzschlitz
+SUB_Y = {1: 1270, 2: 1300, 3: 1490}  # nach dem Dreh prüfen: nie auf Gesicht, Kralle oder Münzschlitz
 VORLAUF = {2: 0.2, 3: 0.3}  # Ton von Clip n beginnt so viel vor dem Bild, soweit in Clip n davor Material ist
-HOOK, HOOK_END = [("Das wird jetzt", "white"), ("teuer.", RED)], 2.3
+HOOK, HOOK_END = [("Das wird jetzt", "white"), ("teuer.", RED)], 1.7
 HOOK_X = 0
 SCHILD, SCHILD_Y = "Dr. Berger · Ordnungsamt", 1500
-GAG, GAG_Y = (0.8, 2.3), 260  # „KOMMT NICHT RAN.“ in Clip 3
+GAG, GAG_X, GAG_Y = (0.8, 2.5), -290, 330  # „KOMMT NICHT RAN.“ in Clip 3, dreizeilig links auf dem Rumpf, nicht auf dem Kopf
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
@@ -77,17 +79,29 @@ TOTAL = sum((b - a) / v for n in KEEP for a, b, v in KEEP[n])
 # 1. Grundspur
 fc, tags, atags, k = [], "", "", 0
 for n in KEEP:
+    q = f"[{n-1}:a]"
+    for j, (a, b, von) in enumerate(T.get("flicken", {}).get(str(n), [])):
+        fc.append(f"{q}asplit[p{n}{j}][r{n}{j}]")
+        fc.append(f"[p{n}{j}]volume=0:enable='between(t,{a},{b})'[pm{n}{j}]")
+        fc.append(f"[r{n}{j}]atrim={von}:{von+b-a},asetpts=PTS-STARTPTS,adelay={int(a*1000)}:all=1[rd{n}{j}]")
+        fc.append(f"[pm{n}{j}][rd{n}{j}]amix=inputs=2:duration=first:normalize=0[f{n}{j}]"); q = f"[f{n}{j}]"
+    if n == 3 and "muenze" in T:
+        fc.append(f"{q}volume=2.5:enable='between(t,{T['muenze']-0.03},{T['muenze']+0.3})'[mz]"); q = "[mz]"
+    fc.append(f"{q}asplit={len(KEEP[n])}" + "".join(f"[t{k+j}]" for j in range(len(KEEP[n]))))
     for a, b, v in KEEP[n]:
         fc.append(f"[{n-1}:v]trim={a}:{b},setpts=(PTS-STARTPTS)/{v},scale={W}:{H}:flags=lanczos,fps=30,format=yuv420p,setsar=1[v{k}]")
         vor = min(VORLAUF.get(n, 0), a) if (a, b, v) == KEEP[n][0] else 0  # Ton früher als Bild
         nach = min(VORLAUF.get(n + 1, 0), KEEP[n + 1][0][0]) if n + 1 in KEEP and (a, b, v) == KEEP[n][-1] else 0
-        fc.append(f"[{n-1}:a]atrim={a-vor}:{b-nach*v},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v+vor-nach}[a{k}]")
+        fc.append(f"[t{k}]atrim={a-vor}:{b-nach*v},asetpts=PTS-STARTPTS,atempo={v},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{(b-a)/v+vor-nach}[a{k}]")
         tags += f"[v{k}]"; atags += f"[a{k}]"; k += 1
-mz = to_out(3, T.get("muenze", 6.5))
 fc.append(tags + f"concat=n={k}:v=1:a=0[base]")
 fc.append(atags + f"concat=n={k}:v=0:a=1[mix0]")
-fc.append(f"aevalsrc='(0.16*sin(2*PI*3100*t)+0.12*sin(2*PI*4700*t))*(exp(-28*t)+0.7*gte(t,0.12)*exp(-34*(t-0.12))+0.4*gte(t,0.21)*exp(-40*(t-0.21)))':d=0.5:s=48000,aformat=channel_layouts=stereo,adelay={int(mz*1000)}:all=1[muenze]")
-fc.append("[mix0][muenze]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
+# Leiser Raumton unter allem: verdeckt die tonlose Stelle in Clip 2 und die Schnitte
+fc.append(f"anoisesrc=c=brown:a=0.03:r=48000:d={TOTAL},lowpass=f=900,aformat=channel_layouts=stereo[raum]")
+wa, wb = T.get("winseln", [0, 0.05])
+wt = int((sum((b - a) / v for n in (1, 2) for a, b, v in KEEP[n]) - 0.25) * 1000)
+fc.append(f"[2:a]atrim={wa}:{wb},asetpts=PTS-STARTPTS,aresample=48000,asetrate=43200,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.05,volume=2,adelay={wt}:all=1[wins]")
+fc.append("[mix0][raum][wins]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
 # 2. Einblendungen: (png, y, start, ende)
 subs = []
 for n, lines in LINES.items():
@@ -95,14 +109,15 @@ for n, lines in LINES.items():
     for i, ((s, e), line) in enumerate(zip(times, lines)):
         nxt = times[i + 1][0] if i + 1 < len(times) else LEN[n]
         parts = [(w, RED if w in KEY else "white") for w in line.split()]
-        subs.append((text_png(f"sub{n}{i}", parts, 76), SUB_Y[n], to_out(n, s), to_out(n, min(e + 0.4, nxt - 0.03, LEN[n]))))
+        subs.append((text_png(f"sub{n}{i}", parts, 76, 760 if n == 3 else 880), SUB_Y[n], to_out(n, s), to_out(n, min(e + 0.4, nxt - 0.03, LEN[n]))))
 subs.append((text_png("schild", [(SCHILD, "white")], 46), SCHILD_Y, HOOK_END, to_out(1, LEN[1])))
-subs.append((text_png("gag", [("KOMMT NICHT RAN.", RED)], 100), GAG_Y, to_out(3, GAG[0]), to_out(3, GAG[1])))
+subs.append((text_png("gag", [("KOMMT NICHT RAN.", RED)], 100, 420), GAG_Y, to_out(3, GAG[0]), to_out(3, GAG[1])))
 inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")]
 last, idx = "[base]", len(KEEP)
 for i, (p, y, a, b) in enumerate(subs):
+    x = GAG_X if p.stem == "gag" else 0
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{TOTAL:.2f}", "-i", p]
-    fc.append(f"{last}[{idx}:v]overlay=0:{y}:enable='between(t,{a:.2f},{b:.2f})'[o{i}]"); last = f"[o{i}]"; idx += 1
+    fc.append(f"{last}[{idx}:v]overlay={x}:{y}:enable='between(t,{a:.2f},{b:.2f})'[o{i}]"); last = f"[o{i}]"; idx += 1
 inputs += ["-loop", "1", "-framerate", "30", "-t", "3", "-i", text_png("hook", HOOK, 118),
            "-loop", "1", "-framerate", "30", "-t", "3", "-i", text_png("reihe", [("Ganz normal in Deutschland", "white")], 44)]
 # Zoom-Punch: 12 % größer in den ersten 0,25 s, steht ab dem allerersten Bild
