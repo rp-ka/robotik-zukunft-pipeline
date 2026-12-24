@@ -39,6 +39,19 @@ def pcm(path, ss=0, dur=None, af=""):
     return np.frombuffer(subprocess.run([str(x) for x in c], check=True, capture_output=True).stdout, np.float32).reshape(-1, 2).copy()
 
 
+def ansatz(a, s, e):
+    """Hörbarer Beginn eines Satzes: ElevenLabs rechnet die Sprechpause davor zum Satz. Endet kurz nach s eine Stille (ab 0,1 s), gilt ihr Ende."""
+    n = SR // 100; o = max(0, int((s - .15) * 100)); w = np.abs(a[o * n:int(min(s + 1.5, e) * 100) * n]).max(1); w = w[:len(w) // n * n].reshape(-1, n).max(1)
+    leise = w < .035 * np.abs(a).max(); i, best = 0, s
+    while i < len(leise):
+        if not leise[i]: i += 1; continue
+        j = i
+        while j < len(leise) and leise[j]: j += 1
+        if j - i >= 10 and j < len(leise) and (o + i) / 100 <= max(s, best) + .15: best = max(best, (o + j) / 100)
+        i = j
+    return best
+
+
 class Voice:
     def __init__(self, bid):
         self.id, self.s = bid, BL[bid]["saetze"]
@@ -56,14 +69,14 @@ class Voice:
             n = re.sub(r"[\W_]", "", sp).lower(); k = plain.find(n, pos)
             assert k >= 0, (bid, sp)
             self.off.append(k); self.t.append((st[keep[k]], en[keep[k + len(n) - 1]])); pos = k + len(n)
-        a = pcm(VO / f"{bid}.mp3"); lead = max(0.0, self.t[0][0] - 0.08); end = min(len(a) / SR, self.t[-1][1] + 0.35)
+        a = pcm(VO / f"{bid}.mp3"); self.t = [(ansatz(a, s, e), e) for s, e in self.t]; lead = max(0.0, self.t[0][0] - 0.08); end = min(len(a) / SR, self.t[-1][1] + 0.35)
         self.lead, self.dur = lead, end - lead; self.audio = a[int(lead * SR):int(end * SR)]
         n = int(.12 * SR); self.audio[-n:] *= np.linspace(1, 0, n)[:, None]
 
     def at(self, i, word=None):
         """Beginn von Satz i (oder eines Worts darin), Sekunden ab Blockanfang."""
         if word:
-            n = re.sub(r"[\W_]", "", word).lower(); k = self.plain.index(n, self.off[i]); return self.st[self.keep[k]] - self.lead
+            n = re.sub(r"[\W_]", "", word).lower(); k = self.plain.index(n, self.off[i]); return max(self.st[self.keep[k]], self.t[i][0]) - self.lead
         return self.t[i][0] - self.lead
 
     def subs(self):
@@ -107,7 +120,7 @@ def box(t):
 
 def zaehler(n, t, gross=False):
     im = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(im); f = ImageFont.truetype(BOLD, 66 if gross else 46); t = f"PROBE {n}: {t}"
-    w = d.textlength(t, font=f); h = 108 if gross else 78; x, y = ((W - w) / 2 - 34, 44) if gross else (MITTE + 28, 28)
+    w = d.textlength(t, font=f); h = 108 if gross else 78; x, y = ((W - w) / 2 - 34, 820) if gross else (MITTE + 28, 28)
     d.rounded_rectangle((x, y, x + w + 68, y + h), 18, fill=RED, outline="white", width=5); d.text((x + 34, y + h / 2), t, font=f, fill="white", anchor="lm"); return im
 
 
@@ -136,8 +149,8 @@ def add(**k):
     k["dur"] = round(k["dur"] * FPS) / FPS; k["start"] = NOW; NOW += k["dur"]; TL.append(k); return k
 
 
-YS = {"F002clip1a": 130, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 90, "F002clip4": 80, "F006clip1": 250, "F006clip2": 80, "F006clip3": 220, "F006clip4": 20,
-      "F008clip1": 330, "F008clip2": "110+440*clip((t-1.55)/0.5,0,1)", "F008clip3": 50, "F008clip4": 85, "F010clip1": 180, "F010clip2_v2": 90, "F010clip3": 40, "F010clip4": 60}  # Oberkante des 720×720-Ausschnitts
+YS = {"F002clip1a": 85, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 65, "F002clip4": 80, "F006clip1": 250, "F006clip2": 80, "F006clip3": 220, "F006clip4": 20,
+      "F008clip1": 330, "F008clip2": "110+440*clip((t-1.55)/0.5,0,1)", "F008clip3": 25, "F008clip4": 85, "F010clip1": 180, "F010clip2_v2": 90, "F010clip3": 40, "F010clip4": 60}  # Oberkante des 720×720-Ausschnitts
 
 
 def shot(fol, clip, ss, dur, crop=None, ov=(), extra="", ton=True, tempo=1.0):
@@ -161,11 +174,11 @@ def ep(rows): return [(sub_png(t), s, e) for s, e, t in rows]
 # 0 Einstieg
 v = Voice("n0")
 WIDE, TIM, JON = (0, 390, 720, 540), (228, 420, 480, 360), (0, 400, 440, 330)
-shot("F008", "clip1.mp4", 0, 3.05, WIDE, ep([(0, 2.9, "Sophie … ich bin in dich verknallt.")]))
+shot("F008", "clip1.mp4", 0, 3.05, WIDE, ep([(.3, 2.9, "Sophie … ich bin in dich verknallt.")]))
 # (Beginn, Ende) der beiden Sätze im neuen Clip laut Whisper, dazu die Schnittpunkte
 N1, N2 = (0.0, 3.45), (4.5, 7.8)  # dazwischen bewegt sie den Mund ohne Ton
 T1, T2, T3 = (0.44, 1.25), (1.3, 3.05), (4.6, 7.25)
-shot("NEU", "sophie_intro.mp4", N1[0], N1[1] - N1[0], ov=ep([(T1[0], T1[1], "Schön, oder?"), (T2[0], T2[1] + .2, "Nur: Ich bin die Sophie.")]) + [(tag_png("Sophie", y=60), T2[0], N1[1])])
+shot("NEU", "sophie_intro.mp4", N1[0], N1[1] - N1[0], ov=ep([(T1[0], T1[1], "Schön, oder?"), (T2[0], T2[1] + .2, "Nur: Ich bin die Sophie.")]) + [(tag_png("Sophie", x=1500, y=60), T2[0], N1[1])])
 t0 = NOW + VOR; cues(v, t0); S = v.subs()
 
 
@@ -184,7 +197,7 @@ stumm(0, "F008", "clip1.mp4", 4.4, JON, [tag_png("Jonas", "Tims Mitbewohner", y=
 stumm(1, "F008", "clip1.mp4", 0.2, TIM, [tag_png("Tim", y=60)], 6.5)
 stumm(2, "F002", "clip2.mp4", 5.6, ov=[zaehler(1, "das Date", True)], rest=2.3)
 stumm(3, "F008", "clip1.mp4", 0.4, WIDE, [zaehler(2, "das Geständnis", True)])
-stumm(4, "F010", "clip1.mp4", 3.0, (0, 165, 420, 315), [zaehler(3, "der Kuss", True)], 1.6)
+stumm(4, "F010", "clip1.mp4", 3.0, (0, 180, 380, 285), [zaehler(3, "der Kuss", True)], 1.6)
 stumm(5, "F008", "clip1.mp4", 4.9, JON, rest=2)
 stumm(6, "F002", "clip3.mp4", 7.7, rest=2.2)
 stumm(7, "F002", "clip4.mp4", 5.6, rest=2.3)
@@ -223,7 +236,7 @@ folie("n4", [("tropf1", None), ("kuehl4", None), ("auge", 0, "sofort"), ("schlos
 
 # 3 Geständnis
 folie("n5", [("t5", None), ("herz5", 1, None, 2), ("bar0", 2), ("geuebt", 4), ("perueck", 5)], (7, None))
-shot("F008", "clip1.mp4", 0, 7.0, ov=[(box("Ein paar Tage später"), 0, 1.5), (zaehler(2, "das Geständnis"), 1.5, 3.5)] + ep([(0, 2.9, "Sophie … ich bin in dich verknallt."), (3.4, 7, "Digga. Zum zweiten Mal heute.")]))
+shot("F008", "clip1.mp4", 0, 7.0, ov=[(box("Ein paar Tage später"), 0, 1.5), (zaehler(2, "das Geständnis"), 1.5, 3.5)] + ep([(.3, 2.9, "Sophie … ich bin in dich verknallt."), (3.4, 7, "Digga. Zum zweiten Mal heute.")]))
 shot("F008", "clip2.mp4", 0, 4.0, ov=ep([(0, 1.3, "… Oh.")]))
 shot("F008", "clip3.mp4", 0, 7.0, ov=ep([(.6, 3.0, "Jonas! Du übst doch mit mir!"), (4.3, 7, "Digga. Ich üb mit euch beiden.")]))
 shot("F008", "clip4.mp4", 0, 3.6, ov=ep([(0, 2.3, "Ich bin auch in dich verknallt."), (2.45, 3.6, "Safe.")]))

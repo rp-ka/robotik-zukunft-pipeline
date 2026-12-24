@@ -113,7 +113,7 @@ def bars(p, tim, sophie):
 
 
 def hat(p, x, y):
-    p.poly([(x - 62, y), (x + 62, y), (x, y - 135)], YEL); p.line([(x - 38, y - 48), (x + 42, y - 36)], RED, 9); p.oval(x, y - 140, 14, 14, fill=RED, w=4)
+    p.poly([(x - 62, y), (x + 62, y), (x, y - 105)], YEL); p.line([(x - 38, y - 40), (x + 42, y - 30)], RED, 9); p.oval(x, y - 108, 13, 13, fill=RED, w=4)
 
 
 def confetti(p, seed=3):
@@ -198,7 +198,7 @@ E = {
     "t9": title("Nächste Folge"),
     "abo": lambda p: (p.rect(250, 420, 640, 190, RED, w=10), p.text(570, 512, "ABONNIEREN", 112, "white"), p.line([(905, 700), (840, 625)], w=12), p.line([(838, 668), (836, 622), (884, 628)], w=12)),
     "chefn": lambda p: p.text(1420, 915, "Tims Chefin", 60),
-    "ding": lambda p: p.text(1050, 235, "Ding dong!", 76, BLUE, rot=10), "chef": chefin,
+    "ding": lambda p: p.text(985, 260, "Ding dong!", 76, BLUE, rot=10), "chef": chefin,
 }
 
 
