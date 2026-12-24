@@ -23,7 +23,7 @@ Maßstab ist jemand, der den Kanal nicht kennt, einmal schaut und nicht zurücks
 | --- | --- | --- | --- |
 | B1 | B | Für jede Figur ist klar, **woher** sie weiß, was sie weiß, und warum sie Zugang hat (Handy, Kamera, Schlüssel, Raum). | F006: „Hat er auch Zugriff auf die Kamera?“ |
 | B2 | B | Zeiten, Wochentage, Mengen und Dauern passen zueinander, in Dialog, Einblendung und Überblick. | F006, F009 |
-| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. | Continuity-Praxis |
+| B3 | B | Requisiten, Kleidung und Positionen passen von Clip zu Clip. Jede Änderung ist gezeigt oder erklärt. Blickrichtungen stimmen über den Schnitt. Jedes Objekt steht dort, wo es im echten Leben stünde, auch im weitesten Bild (Ortsbild vor dem Dreh prüfen). | Continuity-Praxis |
 | B4 | B | Figuren reagieren auf das, was gerade passiert ist, und jede Handlung hat einen erkennbaren Grund. | F005 |
 | B5 | B | Anschluss an andere Folgen: Beziehungsstand und Wohnsituation passen zum geplanten Sendetermin. | F006 bis F009 |
 | B6 | H | Eine Figur spielt nie plötzlich eine andere Rolle als in früheren Folgen. | F002: Gabi als Sophies Mutter |
@@ -93,3 +93,4 @@ Findet RP nach dem Review noch einen Fehler, kommt er hier hinein, und eine Rege
 
 | Datum | Folge | Was RP gefunden hat | Regel ergänzt oder geändert |
 | --- | --- | --- | --- |
+| 24.12. | G003 | Automat steht im weiten Anfangsbild mitten auf leerem Asphalt | B3: Auch im weitesten Bild steht jedes Objekt dort, wo es im echten Leben stünde (am Rand, am Weg). Das Ortsbild vor dem Dreh darauf prüfen. |

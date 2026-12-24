@@ -7,7 +7,7 @@ zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte"
 "winseln" [von, bis] aus Clip 3 erklingt zusätzlich, etwas tiefer, als Tonbrücke über den Schnitt 2 auf 3.
 """
 import json, pathlib, subprocess
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 C = HERE / "clips"; TMP = HERE / "render_tmp"; TMP.mkdir(exist_ok=True)
 W, H, RED = 1080, 1920, (0xE8, 0x41, 0x2C)
@@ -24,6 +24,8 @@ HOOK_X = 0
 SCHILD, SCHILD_Y = "Dr. Berger · Ordnungsamt", 1500
 GAG, GAG_X, GAG_Y = (0.8, 2.5), -290, 330  # „KOMMT NICHT RAN.“ in Clip 3, dreizeilig links auf dem Rumpf, nicht auf dem Kopf
 NAH = (0.55, 1.3, 0.48, 0.58)  # Clip 3: nah bis, aufgezogen ab (Sekunden im ersten Schnittbereich), Mitte des Ausschnitts
+# Hecke im Vordergrund: (Sekunde, Oberkante in Bildhöhe, Größe). Verdeckt Asphalt und Fuß des Automaten, bis der Zoom vorbei ist
+HECKE = [(0, .655, 1), (1.05, .655, 1), (1.1, .68, 1.12), (1.17, .7, 1.3), (1.23, .722, 1.45), (1.3, .762, 1.65), (1.37, .79, 1.85), (1.43, .815, 2.0), (1.5, .86, 2.25), (1.57, .9, 2.5), (1.63, .95, 2.7), (1.7, 1.03, 2.9)]
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
@@ -109,6 +111,31 @@ wa, wb = T.get("winseln", [0, 0.05])
 wt = int((sum((b - a) / v for n in (1, 2) for a, b, v in KEEP[n]) - 0.25) * 1000)
 fc.append(f"[2:a]atrim={wa}:{wb},asetpts=PTS-STARTPTS,aresample=48000,asetrate=43200,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.05,volume=2,adelay={wt}:all=1[wins]")
 fc.append("[mix0][raum][wins]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
+
+
+def hecke_bilder():
+    """Bildfolge der Hecke mit 30 Bildern pro Sekunde, leicht unscharf, beim Zoom mit Bewegungsunschärfe."""
+    img = Image.open(HERE.parents[1] / "cast/requisiten/hecke.png")
+    ts, ys, gs = zip(*HECKE)
+
+    def bei(werte, t):
+        i = max(j for j, x in enumerate(ts) if x <= t) if t > 0 else 0
+        return werte[-1] if i == len(ts) - 1 else werte[i] + (werte[i + 1] - werte[i]) * (t - ts[i]) / (ts[i + 1] - ts[i])
+
+    fertig, ordner = {}, TMP / "hecke"; ordner.mkdir(exist_ok=True)
+    for nr in range(int(ts[-1] * 30) + 1):
+        t = nr / 30; y, g = int(bei(ys, t) * H), round(bei(gs, t), 3)
+        tempo = abs(bei(ys, t + 1 / 30) - bei(ys, t)) * H
+        if (y, g, tempo) not in fertig:
+            b = int(1300 * g); teil = img.resize((b, int(img.height * b / img.width)), Image.LANCZOS)
+            bild = Image.new("RGBA", (W, H), (24, 32, 20, 0)); bild.paste(teil, ((W - b) // 2, y))
+            if y + teil.height < H:
+                bild.paste(teil.crop((0, teil.height // 2, b, teil.height)).resize((b, H - y - teil.height + 4)), ((W - b) // 2, y + teil.height - 4))
+            fertig[(y, g, tempo)] = bild.filter(ImageFilter.GaussianBlur(3 + tempo / 9))
+        fertig[(y, g, tempo)].save(ordner / f"{nr:03d}.png", compress_level=1)
+    return ordner / "%03d.png"
+
+
 # 2. Einblendungen: (png, y, start, ende)
 subs = []
 for n, lines in LINES.items():
@@ -121,6 +148,9 @@ subs.append((text_png("schild", [(SCHILD, "white")], 46), SCHILD_Y, HOOK_END, to
 subs.append((text_png("gag", [("KOMMT NICHT RAN.", RED)], 100, 420), GAG_Y, to_out(3, GAG[0]), to_out(3, GAG[1])))
 inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")]
 last, idx = "[base]", len(KEEP)
+hecke = hecke_bilder()
+inputs += ["-framerate", "30", "-i", hecke]
+fc.append(f"{last}[{idx}:v]overlay=0:0:eof_action=pass[mit_hecke]"); last = "[mit_hecke]"; idx += 1
 for i, (p, y, a, b) in enumerate(subs):
     x = GAG_X if p.stem == "gag" else 0
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{TOTAL:.2f}", "-i", p]
