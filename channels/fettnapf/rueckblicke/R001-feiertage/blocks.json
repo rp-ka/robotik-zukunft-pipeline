@@ -2,8 +2,6 @@
  "tag": "[light Bavarian German accent] [warm, dry humor]",
  "blocks": [
   {"id": "n0", "saetze": [
-   ["Schön, gell?", "Schön, oder?"],
-   ["Nur: I bin die Sophie.", "Nur: Ich bin die Sophie."],
    ["Des da is der Jonas, sein Mitbewohner.", "Das da ist Jonas, sein Mitbewohner."],
    ["Mein Freund, der Tim, übt nämlich alles vorher.", "Mein Freund Tim übt nämlich alles vorher."],
    ["Des Date.", "Das Date."],
@@ -11,8 +9,7 @@
    ["Den Kuss an Silvester.", "Den Kuss an Silvester."],
    ["Immer mit den Falschen.", "Immer mit den Falschen."],
    ["Drei Proben, drei Katastrophen.", "Drei Proben, drei Katastrophen."],
-   ["Und trotzdem sind wir heut ein Paar.", "Und trotzdem sind wir heute ein Paar."],
-   ["Und die dritte Probe war die schlimmste.", "Und die dritte Probe war die schlimmste."]]},
+   ["Und trotzdem sind wir heut ein Paar.", "Und trotzdem sind wir heute ein Paar."]]},
   {"id": "n1", "saetze": [
    ["Angfangen hat's in der Arbeit.", "Angefangen hat's in der Arbeit."],
    ["Der Tim is mein Kollege.", "Tim ist mein Kollege."],

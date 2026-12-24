@@ -14,13 +14,14 @@ import folien as F
 HERE = pathlib.Path(__file__).resolve().parent
 ap = argparse.ArgumentParser()
 ap.add_argument("--clips", required=True); ap.add_argument("--voice", default="voice"); ap.add_argument("--out", default="render.mp4")
-ap.add_argument("--tmp", default="render_tmp"); ap.add_argument("--teil"); ap.add_argument("--mix", action="store_true"); ap.add_argument("--plan", action="store_true")
+ap.add_argument("--tmp", default="render_tmp"); ap.add_argument("--neu", default="sophie_intro.mp4"); ap.add_argument("--teil"); ap.add_argument("--mix", action="store_true"); ap.add_argument("--plan", action="store_true")
 A = ap.parse_args()
 CL, VO, TMP = pathlib.Path(A.clips), pathlib.Path(A.voice), pathlib.Path(A.tmp); TMP.mkdir(exist_ok=True)
 W, H, FPS, SR, RED = 1920, 1080, 30, 48000, "#E8412C"
 find = lambda n: next(p for d in (HERE / "fonts", HERE) for p in [d / n] if p.exists())
 F.FONT = str(find("PatrickHand.ttf")); BOLD = str(find("Arimo-Bold.ttf"))
-FOLDER = {"F002": "F002-samstag-einladung", "F006": "F006-wg-joghurt", "F008": "F008-wg-generalprobe", "F010": "F010-silvester-kuss"}
+FOLDER = {"F002": "F002-samstag-einladung", "F006": "F006-wg-joghurt", "F008": "F008-wg-generalprobe", "F010": "F010-silvester-kuss", "NEU": ""}
+QUELLE = lambda fol, clip: pathlib.Path(A.neu) if fol == "NEU" else CL / FOLDER[fol] / "clips" / clip
 ENC = ["-c:v", "libx264", "-crf", "17", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", str(FPS), "-video_track_timescale", "15360"]
 VOR, NACH = 0.2, 0.4   # Luft vor und nach jedem Erzählblock
 MITTE = 420            # linke Kante des quadratischen Clip-Fensters (1080×1080)
@@ -141,7 +142,7 @@ YS = {"F002clip1a": 130, "F002clip1b": 40, "F002clip2": 110, "F002clip3": 90, "F
 
 def shot(fol, clip, ss, dur, crop=None, ov=(), extra="", ton=True, tempo=1.0):
     """Clip-Ausschnitt. crop=(x, y, w, h) im 720×1280-Bild, sonst quadratisch nach YS. ov=[(Bild, von, bis)] ab Abschnittsbeginn."""
-    s = add(kind="clip", src=CL / FOLDER[fol] / "clips" / clip, ss=ss, dur=dur, crop=crop, y=YS[fol + clip[:-4]], ov=list(ov), extra=extra, tempo=tempo)
+    s = add(kind="clip", src=QUELLE(fol, clip), ss=ss, dur=dur, crop=crop, y=YS.get(fol + clip[:-4], 0), voll=fol == "NEU", ov=list(ov), extra=extra, tempo=tempo)
     if ton: s["ton"] = (fol, clip, ss)
     return s
 
@@ -161,7 +162,11 @@ def ep(rows): return [(sub_png(t), s, e) for s, e, t in rows]
 v = Voice("n0")
 WIDE, TIM, JON = (0, 390, 720, 540), (228, 420, 480, 360), (0, 400, 440, 330)
 shot("F008", "clip1.mp4", 0, 3.05, WIDE, ep([(0, 2.9, "Sophie … ich bin in dich verknallt.")]))
-t0 = NOW + VOR; cues(v, t0, (10, None)); S = v.subs()
+# (Beginn, Ende) der beiden Sätze im neuen Clip laut Whisper, dazu die Schnittpunkte
+N1, N2 = (0.0, 3.8), (4.2, 8.0)
+T1, T2, T3 = (0.3, 1.3), (1.6, 3.3), (5.0, 7.4)
+shot("NEU", "sophie_intro.mp4", N1[0], N1[1] - N1[0], ov=ep([(T1[0], T1[1], "Schön, oder?"), (T2[0], T2[1] + .2, "Nur: Ich bin die Sophie.")]) + [(tag_png("Sophie", y=60), T2[0], N1[1])])
+t0 = NOW + VOR; cues(v, t0); S = v.subs()
 
 
 def teil(a, b):
@@ -175,17 +180,15 @@ def stumm(i, fol, clip, ss, crop=None, ov=(), rest=9):
     d, o = teil(i, i + 1); shot(fol, clip, ss, d, crop, o + [(im, .05, d) for im in ov], ton=False, tempo=min(1, rest / d))
 
 
-stumm(0, "F008", "clip1.mp4", 3.05, WIDE, rest=3.9)
-stumm(1, "F002", "clip1a.mp4", 3.0, (100, 90, 600, 450), [tag_png("Sophie", "erzählt das hier", y=60)], 2)
-stumm(2, "F008", "clip1.mp4", 4.4, JON, [tag_png("Jonas", "Tims Mitbewohner", y=60)], 2.6)
-stumm(3, "F008", "clip1.mp4", 0.2, TIM, [tag_png("Tim", y=60)], 6.5)
-stumm(4, "F002", "clip2.mp4", 5.6, ov=[zaehler(1, "das Date", True)], rest=2.3)
-stumm(5, "F008", "clip1.mp4", 0.4, WIDE, [zaehler(2, "das Geständnis", True)])
-stumm(6, "F010", "clip1.mp4", 3.0, (0, 165, 420, 315), [zaehler(3, "der Kuss", True)], 1.6)
-stumm(7, "F008", "clip1.mp4", 4.9, JON, rest=2)
-stumm(8, "F002", "clip3.mp4", 7.7, rest=2.2)
-stumm(9, "F002", "clip4.mp4", 5.6, rest=2.3)
-stumm(10, "F002", "clip1a.mp4", 0.4, (60, 60, 660, 495), rest=4.5)
+stumm(0, "F008", "clip1.mp4", 4.4, JON, [tag_png("Jonas", "Tims Mitbewohner", y=60)], 2.6)
+stumm(1, "F008", "clip1.mp4", 0.2, TIM, [tag_png("Tim", y=60)], 6.5)
+stumm(2, "F002", "clip2.mp4", 5.6, ov=[zaehler(1, "das Date", True)], rest=2.3)
+stumm(3, "F008", "clip1.mp4", 0.4, WIDE, [zaehler(2, "das Geständnis", True)])
+stumm(4, "F010", "clip1.mp4", 3.0, (0, 165, 420, 315), [zaehler(3, "der Kuss", True)], 1.6)
+stumm(5, "F008", "clip1.mp4", 4.9, JON, rest=2)
+stumm(6, "F002", "clip3.mp4", 7.7, rest=2.2)
+stumm(7, "F002", "clip4.mp4", 5.6, rest=2.3)
+shot("NEU", "sophie_intro.mp4", N2[0], N2[1] - N2[0], ov=ep([(T3[0] - N2[0], T3[1] - N2[0] + .2, "Und die dritte Probe war die schlimmste.")]))
 
 
 def folie(bid, els, musik_bis=None, extra=0.0):
@@ -245,7 +248,8 @@ TOTAL = NOW
 # ---------------------------------------------------------------- Bild
 def clip_seg(k, out):
     src, tempo = k["src"], k["tempo"]; ins = ["-ss", k["ss"], "-i", src]; T = f"setpts=PTS/{tempo:.4f}," if tempo < .999 else ""
-    if k["crop"]:
+    if k["voll"]: z = f"{T}scale={W}:{H}:flags=lanczos"
+    elif k["crop"]:
         x, y, w, h = k["crop"]; z = f"{T}crop={w}:{h}:{x}:{y},scale=1440:1080:flags=lanczos{k['extra']}"
     else: z = f"{T}null{k['extra']},crop=720:720:0:'{k['y']}',scale=1080:1080:flags=lanczos"
     fc = [f"[0:v]split[a][b];[a]{T}null{k['extra']},scale=96:170,crop=96:54,gblur=sigma=5,scale={W}:{H}:flags=bicubic,eq=brightness=-0.12:saturation=0.8[bg];[b]{z}[fg];[bg][fg]overlay=(W-w)/2:0,fps={FPS},tpad=stop_mode=clone:stop_duration=2,format=yuv420p,setsar=1[v0]"]
