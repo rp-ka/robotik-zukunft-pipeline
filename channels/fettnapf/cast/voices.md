@@ -56,3 +56,16 @@ Bild: `sophie/master.png` = `master_v1.png` (Wahl RP), `sophie/sheet.png`. Stimm
 | `sophie/voice_try3.mp3` | Klara, Energetic (Library, standard + Tag) | `t4AkGs3ddjtlBkzxszFo` | verständlich, bairisch hörbar, energischer |
 
 **Festgelegt (RP, 21.12.2026):** Sophie = `sophie/voice_ref.mp3` (Kopie von `voice_try1.mp3`, Bettina Bayrisch `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, Tag „[strong Bavarian German accent]“).
+
+## G001 (24.12.2026)
+
+ElevenLabs Voice Library, eleven_v3, `language_code` de, ohne Tags, Standardeinstellungen. Beide laut Library „standard“ (kein Dialekt). Auswahl nach Whisper-Check und gemessener Tonhöhe, noch nicht von RP angehört.
+
+| Figur | Probe | Stimme | voice_id | Länge | Grundton (Median) | Whisper-Check |
+| --- | --- | --- | --- | --- | --- | --- |
+| Junge | 1 (gewählt) | Milly Maple - Cool and Bright | `VD1if7jDVYtAKs4P0FIY` | 8,6 s | 296 Hz | alle Sätze vollständig |
+| Junge | 2 | Quirky - Animated character | `D2z0vTYS2LVarc0bUt1u` | 8,0 s | 232 Hz | alle Sätze vollständig, tiefer |
+| Zenturio | 1 | Helmut - German Epic Trailer Voice | `g1jpii0iyvtRs8fqXsd1` | 7,3 s | 113 Hz | „Drückste nochmal“ verschliffen, zu kurz |
+| Zenturio | 2 (gewählt) | Frederick - Deep and Historical | `uVKHymY7OYMd6OailpG5` | 8,2 s | 88 Hz | alle Sätze vollständig |
+
+Dateien: `gaeste/junge_voice.mp3` (Pegel um 8 dB angehoben, mit Limiter), `gaeste/zenturio_voice.mp3` (unverändert). Milly Maple ist in der Library als junge weibliche Figurenstimme geführt. Frederick kostet laut Library den doppelten Zeichensatz. Verbrauch der vier Proben: 434 Zeichen Text, 219 berechnete Credits.
