@@ -28,13 +28,14 @@ Peinliche Alltagsmomente so erzählen, dass man mitleidet, den Twist rät und da
 | Wer ist hier das Problem? | 18–25 Sek. | Moralisches Dilemma, endet mit Abstimmungsfrage. Auflösung im Wochenrückblick |
 | Chatverlauf | 18–25 Sek. | Animierte Textnachrichten, gern mit kurzem Reaktionsclip, Twist in der letzten Nachricht |
 | Jonas erzählt's anders | 18–25 Sek. | Eine alte Folge aus Jonas' Sicht, mit vorhandenen Clips, neuer Erzählung und neuer Pointe |
-| Tims Wochenbericht | ca. 6–7 Min., 16:9 | Sonntags: Tims beschönigende Folien, Sophie erzählt aus dem Off die Wahrheit. Mindestens die Hälfte ist neues Material |
+| Typisch deutsch | 18–25 Sek. | Dienstags, ab 05.01.2027 (RP 23.12.2026): eine Alltagsregel, die jeder kennt, und wie ernst sie alle nehmen. Der Witz ist die Regel, nie eine Herkunft. Reihenname steht klein über dem Hook. Ideen: `ideen/longlist.md`, Nr. 13 bis 22 |
+| Wochenrückblick | 3:30–5 Min., 16:9 | Sonntags: Sophie erzählt eine zusammenhängende Geschichte aus drei bis fünf Shorts, mit eigenen kleinen Folien als Lückenfüller. Muss ohne Vorwissen funktionieren (RP 23.12.2026). Mindestens die Hälfte ist neu, alle gedrehten Clips stammen aus Shorts. Aufbau und Messwerte: `langvideos.md` |
 
 **Themenwelten** (rotieren, nie zweimal dieselbe hintereinander): Job und Kantine, Dates und Beziehung, Familie und Feiertage, WG und Nachbarn, Schule und Uni, Hochzeiten und Feiern, Urlaub, Behörden und Alltag. Saisonal: Weihnachtsfeier im Dezember, Abiball im Juni, Silvester, Urlaub im Sommer.
 
 ## Aufbau eines Shorts
 
-Standard seit 22.12.2026 (RP): **18 bis 25 Sekunden**, etwa 45 bis 65 gesprochene Wörter, höchstens 25 erzeugte Muse-Sekunden inklusive Neudrehs. Eine Situation, ein Fettnapf, eine Pointe. Specials wie F009 dürfen länger sein.
+Standard seit 22.12.2026 (RP): **18 bis 25 Sekunden**, etwa 45 bis 65 gesprochene Wörter, höchstens 25 erzeugte Muse-Sekunden inklusive Neudrehs. Eine Situation, ein Fettnapf, eine Pointe. Das gilt auch für Specials (RP 22.12.2026: F009 mit 90 Sekunden war zu lang). Für den Wochenrückblick wird nichts gedreht, das nicht auch als Short läuft (RP 22.12.2026).
 
 1. **Hook (0–3 Sek.):** Direkt in die Szene, ohne Begrüßung. Das peinlichste Bild läuft ab dem ersten Bild, darüber liegt der Hook als große bewegte Titelkarte (siehe unten).
 2. **Aufbau (4–14 Sek.):** Nur was man für die Pointe braucht, schnelles Tempo, keine Pausen. Ein Detail hier trägt den Twist.

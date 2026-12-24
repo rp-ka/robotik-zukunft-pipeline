@@ -1,6 +1,6 @@
 # Kanal 2: Fettnapf (Arbeitstitel)
 
-Realistische Kurzfilme (18 bis 25 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat („Tims Wochenbericht“, `rueckblicke/`).
+Realistische Kurzfilme (18 bis 25 Sekunden) über Fremdschäm-Momente mit Plot-Twist, komplett mit Muse Video 2 erzeugt, im Hochformat für TikTok, YouTube Shorts und Instagram Reels. Dazu kommt sonntags ein Wochenrückblick im Querformat (`rueckblicke/`).
 
 Konzept mit Begründungen: Projektdokument „Konzept: Reddit-Storys-Kanal (Fettnäppchen & Plot-Twists)".
 
@@ -9,6 +9,7 @@ Dieser Ordner nutzt dieselben Skripte unter `scripts/` wie Kanal 1 (Stimme, Zeit
 | Datei | Inhalt |
 | --- | --- |
 | `bible.md` | Zielgruppe, Ton, Serien, Quellenregeln, Leitplanken. Gilt für jeden Text. |
+| `langvideos.md` | Best Practices für Langvideos: Verpackung, Einstieg, Aufbau, Messwerte |
 | `twists.md` | Hook- und Twist-Bibliothek, Varianzregeln, Protokoll |
 | `prompts.md` | Bildstil, Prompt-Vorlagen für Hintergründe, Untertitel-Regeln |
 | `review-regeln.md` | Prüfregeln des Review-Agenten, wächst mit jeder Korrektur von RP |

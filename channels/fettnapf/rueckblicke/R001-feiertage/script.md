@@ -1,152 +1,189 @@
-# R001 Tims Wochenbericht: Die Feiertage (Pilot)
+# R001 Mein Freund übt alles (Langvideo 1)
 
-Stand 22.12.2026, Status `skript-entwurf`, wartet auf Freigabe 2 (RP). Terminvorschlag: Sonntag, 03.01.2027, 16:00.
+Stand 23.12.2026, Status `skript-geprueft`, wartet auf Freigabe 2 (RP). Vereinfacht nach RPs Rückmeldung vom 23.12.2026: Die Geschichte muss für Leute funktionieren, die keinen Short und keine Figur kennen. Terminvorschlag: Sonntag, 03.01.2027, 10:00.
 
-- **Idee:** Seit der Sache mit dem Teamchat (F004) muss Tim regelmäßig einen Bericht über seine Fettnäpfchen abgeben. Seine Folien reden alles schön, Sophie erzählt aus dem Off, wie es wirklich war.
-- **Format:** Querformat 16:9, 1920×1080. Die hochkanten Shorts laufen groß auf der Folie, daneben Tims Notizen.
-- **Länge:** rund 8 Minuten mit allen sechs Folgen, davon etwa die Hälfte neu.
-- **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichterer Akzent als in den Shorts, damit man ihr acht Minuten entspannt zuhört. Kein einzelnes „o“ am Satzende. Untertitel in normalem Hochdeutsch.
-- **Tim und Jonas** sprechen nur über vorhandene Töne aus den Shorts: „Safe.“ (F001) und „Krass.“ (F002). Das kostet nichts und wird zum Running Gag.
+- **Die Geschichte in einem Satz:** Sophie erzählt, wie sie und Tim ein Paar wurden, obwohl er alles vorher übt, und zwar immer mit den Falschen.
+- **Versprechen (RP 23.12.2026):** Drei Proben, drei Katastrophen, und trotzdem ein Paar. Die dritte ist die schlimmste. Zuschauer wissen nach 25 Sekunden, was sie bekommen und warum sie bis zum Ende bleiben.
+- **Offene Frage:** Was geht bei der dritten Probe schief? Antwort in Teil 4, danach die Schlusspointe mit der Liste.
+- **Figuren:** Sophie (erzählt), Tim, Jonas. Am Ende kommt Tante Gabi dazu. Mehr nicht.
+- **Vier Szenen in zeitlicher Reihenfolge:** F002, F006, F008, F010.
+- **Format:** Querformat 16:9, 1920×1080. Hochkant-Clips stehen groß im Bild. Dazwischen zeigt Sophie ihre eigene kleine Präsentation: vier einfache Folien, je ein Witz.
+- **Länge:** rund 4:01 Minuten, davon rund 2:06 Minuten Erzählung. Neu gedreht wird nur Sophies Vorstellung (8 s, Wunsch RP 24.12.2026), sie taugt auch für spätere Langvideos.
+- **Stimme:** Sophie, ElevenLabs Bettina `1kRkkTk6CySAmbtAq5Qe`, eleven_v3, leichter Akzent. Untertitel in normalem Hochdeutsch.
 - **Quelle:** Frei erfunden, nur eigenes Material.
+
+## Clips
+
+Neu aus den Einzelclips schneiden, ohne Hook-Text, Mitmach-Standbild und Endtext. Untertitel satzweise zum gesprochenen Wort.
+
+| Folge | Verwendet | Länge |
+| --- | --- | --- |
+| Neu | Sophie auf dem Sofa, spricht in die Kamera (Takt 1 und 2) | 8 s |
+| F008 | Einstieg: Tim kniet, sein Satz, dazu stumme Schnitte aus F002, F008 und F010 | 4 s |
+| F002 | Kaffeeküche, Spiegel, Treppenhaus, Abend | 27 s |
+| F006 | ganz | 22 s |
+| F008 | ganz | 22 s |
+| F010 | ganz | 21 s |
+
+**Namensschilder:** Einstieg „Tim“ und „Jonas · Tims Mitbewohner“, Sophie im neuen Clip „Sophie“, außerdem „Jonas“ im Treppenhaus, F010 „Tante Gabi“ erst, wenn das Licht angeht. Sonst keine.
+
+**F002 kürzen:** Bleiben müssen Sophies Frage, der Spiegelspruch, „Umzugskistn“, „Im Hemd“, „Nächstn Samstag hob i übrigens frei. Ohne Kistn.“ und „Safe“. Gekürzt werden Pausen, Kragenrichten und Kistenabstellen.
+
+**Proben-Zähler:** „Probe 1: das Date“ (F002, Spiegel), „Probe 2: das Geständnis“ (F008), „Probe 3: der Kuss“ (F010, erster Clip), wie im Einstieg. Erst die Zeitangabe (0 bis 1,5 s), danach der Zähler (1,5 bis 3,5 s), nie beide zugleich.
+
+**Zeitangaben:** F002 „Samstag, 10:00“ und „Samstagabend“ · F006 „16:00“, „Am nächsten Morgen“, „03:12“, „Abends“ · F008 „Ein paar Tage später“ (nur in Teil 3, nicht im Einstieg) · F010 „Silvester, 22:45“.
+
+In F006 bleiben „Kühlschrank-Cam“, die Schlaf-Einblendung und der Zettel „Für heute Nacht. S.“.
 
 ## Ablauf
 
-Clips ohne Titelkarte, Standbildfrage und Endtext einsetzen, sonst wirkt es wie eine Playlist.
+### 0. Einstieg (0 bis 25 s)
 
-### 0. Einstieg (ca. 15 s)
+**Clip F008, ab dem ersten Bild mit Ton:** Tim kniet vor Jonas mit blonder Perücke: „Sophie … ick bin in dich verknallt.“
 
-**Bild:** F004, Jonas dreht sich um: „DAS is der Teamchat.“ Tims Grinsen friert ein, Standbild.
+**Neuer Clip, Takt 1 (4 s):** Harter Schnitt auf dieselbe Stelle auf demselben Sofa. Jetzt sitzt dort Sophie, bei Tageslicht, schaut direkt in die Kamera und spricht selbst: „Schön, gell? Nur: I bin die Sophie.“
 
-> Des is der Tim. Und des is genau der Moment, in dem er merkt, dass seine Chefin mitliest.
-> Wie's so weit kommen is, erklärt er euch heut selber. Mit Folien. Leider.
+> Des da is der Jonas, sein Mitbewohner.
 
-### 1. Folie 1: „Dezember: Alles im Griff“ (ca. 30 s)
+**Bild:** Zurück zu F008, Zoom auf Jonas mit Perücke, ohne Ton.
 
-**Bild:** Clipart mit Händedruck, Wasserzeichen „ENTWURF_final_final2“. Unten: „Verfasser: T. Okafor. Geprüft: niemand.“ Der rote Napf steht als Clipart in der Ecke.
+> Mein Freund, der Tim, übt nämlich alles vorher. Des Date. Des Liebesgeständnis. Den Kuss an Silvester.
 
-> Servus, i bin die Sophie. Der Tim muss jetzt regelmäßig einen Bericht abgeben, über alles, was schiefgangen is. Anordnung von der Frau Doktor Berger.
-> Die Folien sind von ihm. Die Wahrheit is von mir.
-> Er hat den Bericht übrigens „Alles im Griff“ genannt. I hab ihn gfragt, was genau. Er hat gsagt:
+**Bild:** Drei schnelle Schnitte genau zum Wort, je mit Einblendung: „Probe 1: das Date“ (Tim vor dem Spiegel), „Probe 2: das Geständnis“ (Tim kniet), „Probe 3: der Kuss“ (Tim mit Partyhut und Kussmund, eng geschnitten, weder Sophie noch Tante Gabi sind zu sehen).
 
-**Ton:** Tim „… Safe.“
+**Bild:** Jonas auf dem Sofa, dann Jonas mit der Hand vorm Gesicht (F002), Tim und Sophie lachend im Treppenhaus (F002). Originalton aus, die Erzählung läuft darüber.
 
-### 2. Folie 2: „Networking im Nahverkehr“ (ca. 30 s), dann F001
+> Immer mit den Falschen.
+> Drei Proben, drei Katastrophen. Und trotzdem sind wir heut ein Paar.
 
-**Bild:** Tortendiagramm „Wer war schuld?“: Tim 4 %, Umstände 96 %. Fußnote in winziger Schrift, Zoom darauf: „Umstände: telefonieren, laut, im Zug.“
+**Neuer Clip, Takt 2 (4 s):** Wieder Sophie auf dem Sofa. Sie beugt sich zur Kamera und sagt leise: „Und die dritte Probe war die schlimmste.“
 
-> Fangen wir harmlos an. Der Tim fährt Zug und telefoniert. So laut, dass der Lokführer mitreden könnt.
-> Er lästert über die Chefin von der Agentur, bei der er am nächsten Tag ein Vorstellungsgespräch hat.
-> Schuld waren zu sechsundneunzig Prozent die Umstände. Die Umstände heißen mit Nachnamen Okafor.
-> Schaut's euch die Frau neben ihm an. Die mit dem Kreuzworträtsel.
+### 1. Der Umzug (F002)
 
-**Clip:** F001 (ca. 38 s)
+**Bild:** Sophies erste Folie, handgemalt und schief: „Wie ich zu meinem Freund kam“. Darunter zwei Strichmännchen mit Kaffeetassen.
 
-> Er hat den Job kriegt. Wegen ehrlichem Feedback. Seitdem glaubt er, des is eine Strategie.
+> Angfangen hat's in der Arbeit. Der Tim is mein Kollege. Nett. Bissl laut.
+> I hab ihm in der Kaffeeküche eine ganz normale Frage gstellt.
 
-### 3. Folie 3: „Nachhaltigkeit in der Familie“ (ca. 30 s), dann F005
+**Clip:** F002 (27 s)
 
-**Bild:** Balkendiagramm „Teilnahme an Familienfeiern“: Tim 2, Jonas 3, Duschgel 4. Das Duschgel bekommt eine Clipart-Medaille.
+**Bild:** Zweite Folie: „Mein Umzug in Zahlen“. Kisten: 34. Helfer: 2. Helfer im Hemd: 1.
 
-> Folie drei: Nachhaltigkeit. Klingt gut. Gemeint is, dass er ein Weihnachtsgeschenk weiterverschenkt hat.
-> Ein Duschgel. Winterzauber. Des war inzwischen auf mehr Familienfeiern als er selber.
-> Weiterverschenken is ja okay. Man sollt halt vorher neischaun. Zum Beispiel, ob noch eine Karte drin is. Mit seinem Namen.
+> Der Jonas hat gwusst, dass's ein Umzug is. Gsagt hat er nix.
+> Und der Tim hat sogar vor dem Spiegel geübt.
+> Aber dann hat er vierunddreißig Kistn tragen. Im guten Hemd. Und hat sich net einmal beschwert.
+> Da hab i des erste Mal denkt: Mei. Der is ja süß.
 
-**Clip:** F005 (ca. 36 s)
+### 2. Der Joghurt (F006)
 
-> Drei Jahre unterwegs, und keiner hat's benutzt. Des Duschgel hat mehr von der Welt gsehn als der Jonas.
+**Bild:** Es tropft auf die Folie, die Farbe verläuft.
 
-**Ton:** Jonas „… Krass.“
+> An meinem freien Samstag regnet's dann in der neuen Wohnung durchs Dach. Statt Date sagt der Tim: Zieh doch zu uns.
+> „Uns“ heißt: er und der Jonas. Drei Leut, ein Kühlschrank.
+> Geübt hat er da ausnahmsweise nix. Dafür verschwindet jeden Tag ein Joghurt.
 
-### 4. Folie 4: „Interne Kommunikation“ (ca. 35 s), dann F004
+**Clip:** F006 (22 s)
 
-**Bild:** Organigramm „Wer liest im Teamchat mit?“ Die Pfeile erscheinen einzeln, alle zeigen auf Dr. Berger. Der letzte Pfeil kommt vom Kopierer.
+**Bild:** Auf die verlaufene Folie malt sich ein Kühlschrank mit Vorhängeschloss.
 
-> Jetzt wird's beruflich. Der Tim hat eine Übersicht gmacht, wer im Teamchat alles mitliest.
-> *(Pfeile erscheinen)* Die Frau Doktor Berger. Die Frau Doktor Berger. Und … die Frau Doktor Berger.
-> Des is kein Organigramm. Des is eine Warnung.
-> Die hätt er vorher machen sollen.
+> Der Jonas hat's mir natürlich sofort erzählt. Und i denk mir: Wenn i mit dem zusammen bin, brauch ma ein Schloss am Kühlschrank.
+> Moment. „Wenn i mit dem zusammen bin“?
 
-**Clip:** F004 (ca. 36 s)
+### 3. Das Geständnis (F008)
 
-> Kuchendienst. Jede Woche. Und wer hat am Ende gebacken? Der Tim sagt: Teamarbeit. Der Jonas sagt:
+**Bild:** Dritte Folie: Balkendiagramm „Wer hat sich getraut?“. Tim: 0. Sophie: 0.
 
-**Ton:** Jonas „… Krass.“
+> Ja. I war verknallt. Und gsagt hab i natürlich nix.
+> Der Tim hat auch nix gsagt. Der hat lieber geübt. Diesmal mit dem Jonas.
+> Des is die Szene vom Anfang. Aber da war sie noch net vorbei.
 
-### 5. Folie 5: „Eventplanung Samstag“ (ca. 35 s), dann F002
+**Clip:** F008 (22 s)
 
-**Bild:** Checkliste, Häkchen erscheinen einzeln: Hemd ✓, Tulpen ✓, vor dem Spiegel geübt ✓. Letzter Punkt offen: „Fragen, ob es ein Date ist ☐“.
+**Bild:** Das Balkendiagramm kommt zurück, beide Balken springen von 0 auf 1.
 
-> So. Folie fünf. Da komm i drin vor, da bin i jetzt ganz neutral.
-> I hab ihn gfragt, ob er am Samstag Zeit hat. I hab gsagt: Zieh was Bequemes an.
-> Gemeint hab i eine Jogginghose. Verstanden hat er: Blumen.
-> Schaut's euch die Checkliste an. Drei von vier Punkten erledigt. Der vierte wär halt der wichtige gwesen.
+> Also ja. I hab am selben Tag auch geübt. Bei mir hat der Jonas den Tim gspielt. Des war weniger Aufwand.
+> Und so sind wir zusammenkommen.
 
-**Clip:** F002 (ca. 38 s)
+### 4. Silvester (F010)
 
-> Er hat alle Kisten tragen. Im Hemd. Und i sag's, wie's is: Die Tulpen stehn immer noch bei mir.
+**Bild:** Die Balken bekommen Partyhüte, Konfetti fällt.
 
-### 6. Folie 6: „Probenarbeit“ (ca. 30 s), dann F008 *(nur wenn F008 online ist)*
+> Jetzt könnt des a schönes Ende sein. Aber dann war Silvester. Bei seiner Familie.
+> Und jetzt kommt Probe drei.
 
-**Bild:** Probenplan mit Mittwoch, Freitag, Sonntag. Bei Mittwoch steht in anderer Handschrift „besetzt“.
+**Clip:** F010 (21 s)
 
-> Folie sechs. Die wollt er weglassen. I hab sie wieder neitan.
-> Der Tim wollt mir was sagen. Und weil er sich net traut hat, hat er's vorher geübt. Mit dem Jonas. In meiner Jacke.
-> Achtet's bitte auf den Mittwoch. Über den Mittwoch reden wir danach.
+### 5. Schluss (höchstens 20 s, mit Endkarte)
 
-**Clip:** F008 (ca. 42 s)
+**Bild:** Vierte Folie: „Mit wem Tim schon geübt hat“. Häkchen erscheinen zu Sophies Stimme: Spiegel ✓, Jonas ✓, Tante Gabi ✓. Erst auf „nur eine“ erscheint, offen: „Sophie ☐“.
 
-> Ja. Mittwoch war i. Mehr sag i dazu net. Nächste Folie.
+> Der Spiegel. Der Jonas. Die Tante Gabi.
+> Auf der Liste fehlt eigentlich nur eine.
 
-### 7. Folie 7: „Technik: läuft“ (ca. 30 s), dann F009 *(nur wenn F009 online ist)*
+**Bild und Ton:** Tims Grinsen mit „… Safe.“ (F008, Ende von Clip 4) neben dem offenen Kästchen „Sophie ☐“.
 
-**Bild:** Ein USB-Stick mit Glücksschwein, daneben zwei Dateien: „countdown.mp4“ und „fuer_sophie.mp4“. Beide sind mit „WICHTIG“ beschriftet.
+**Bild:** Endkarte: links Sprechblase „Wie seid ihr zusammengekommen?“, dann „Nächste Folge“ mit der Chefin vor der Tür, zum Wort „Abonniert's“ ein großer Abo-Knopf.
 
-> Silvester bei der Tante Gabi. Vierzig Leut, ein Beamer, und der Tim hat gsagt, er kümmert sich um die Technik.
-> Er hat genau eine Aufgabe ghabt: um zwölf auf die richtige Datei klicken. Es waren zwei zur Auswahl.
-> I sag amal so: Die Chancen standen fünfzig-fünfzig.
+> Habt's ihr's peinlicher gschafft? Dann schreibt's mir, wie ihr zusammenkommen seid.
+> Und in der nächsten Folge will dem Tim seine Chefin bei uns einziehen. Ja. Wirklich.
+> Abonniert's den Kanal, dann verpasst's des net.
 
-**Clip:** F009, gekürzt auf die beiden Leinwand-Momente und Jonas' Schlusssatz (ca. 45 s)
+## Abhängigkeiten
 
-> Den Countdown hat bis heut keiner gsehn. Aber die Tante Gabi will des jetzt jedes Jahr so.
+- Alle vier Folgen sind freigegeben und bis 31.12. geplant. Fällt F002, F008 oder F010 aus, verschiebt sich das Video. Ohne F006 entfällt Teil 2, dann beginnt Teil 3 mit „An meinem freien Samstag hat's durchs Dach geregnet. Seitdem wohn i beim Tim und beim Jonas in der WG. I war verknallt.“
+- „In der nächsten Folge“ meint F007 am Montag, 04.01.2027. Läuft F007 nicht als nächste Folge, heißt es „Und bald will dem Tim seine Chefin bei uns einziehen“, auf der Endkarte steht „Demnächst“.
+- F001, F004, F005 und F009 kommen nicht vor. F001, F004, F009 und F007 ergeben zusammen das nächste Langvideo: „Tim und seine Chefin“.
 
-### 8. Folie 81: „Fragen?“ (ca. 30 s)
+## Neuer Clip: Sophie stellt sich vor (8 s, 16:9)
 
-**Bild:** Leere weiße Folie, nur „Fragen?“ und riesig „81“ in Napf-Rot. Danach die Abstimmung mit einem Bild pro Folge.
+**Was man sieht:** Sophie allein auf dem grünen WG-Sofa, genau dort, wo in F008 Jonas mit der Perücke saß. Sie trägt wieder ihre eigene Jeansjacke. Tageslicht, der Rahmen bleibt gleich. Takt 1 (0 bis 4 s): Sie schaut in die Kamera, zieht eine Augenbraue hoch, legt eine Hand auf die Brust und stellt sich trocken vor. Takt 2 (4 bis 8 s): Sie beugt sich zur Kamera und verrät leise den zweiten Satz.
 
-> Und des war die letzte Folie. Nummer einundachtzig. Es waren acht. I hab nachgfragt. Er hat gsagt, einundachtzig wirkt professioneller.
-> Jetzt seid ihr dran: Was war der Fettnapf des Monats? Schreibt's die Nummer in die Kommentare. Der Sieger kommt nächste Woche auf Folie eins.
-> Und falls euch einer eingfallen is, dem des auch passiert wär: Ihr wisst's, was zu tun is. Aber schaut's vorher, in welchem Chat ihr seid.
+| Takt | Figur | Gesprochen | Untertitel |
+| --- | --- | --- | --- |
+| 1 | Sophie | Schön, gell? Nur: I bin die Sophie. | Schön, oder? Nur: Ich bin die Sophie. |
+| 2 | Sophie | Und die dritte Probe war die schlimmste. | Und die dritte Probe war die schlimmste. |
 
-**Ton:** Tim „… Safe.“, Folie klickt weg.
+**Referenzen für Muse:** @Image1 Sophie master, @Image2 Sophie sheet, @Image3 WG-Wohnzimmer, @Image4 Napf · @Audio1 Sophie
 
-## Fassung ohne F008 und F009
+```text
+Horizontal 16:9 photorealistic sitcom scene, bright soft daylight from a window, locked-off camera at eye level.
+Sophie is exactly the woman from @Image1 and @Image2 (strikingly attractive, long glossy honey-blonde waves, off-the-shoulder cream knit top, cropped denim jacket covered in enamel pins worn open).
+Location: the green sofa in the shared-flat living room from @Image3, by day. The small red enamel bowl from @Image4 stands on the wooden coffee table in the lower corner of the frame. Sophie is the only person in this shot.
+Sophie sits upright in the center of the sofa, facing the camera, face fully visible, and talks straight into the lens like a mockumentary interview. Her left hand rests on her knee for the whole shot.
+Beat 1 (seconds 0 to 4): she raises one eyebrow, puts her right hand flat on her chest and introduces herself, deadpan. She closes her mouth and holds the look for half a second.
+Beat 2 (seconds 4 to 8): she lowers her right hand to her knee, leans toward the lens, keeps looking straight into it and says the second line in a low, confidential voice. A small smile stays on her face.
+Dialogue:
+Sophie (seconds 0.3 to 3.3, dry, clearly stressing "I"): "Schön, gell? Nur: I bin die Sophie."
+Sophie (seconds 5 to 7.4, low and confidential): "Und die dritte Probe war die schlimmste."
+@Audio1 is Sophie's voice.
+Camera: medium-wide shot from the knees up, the edge of the coffee table with the bowl visible in the lower corner, eye level, static, no zoom, no cuts.
+Sound: quiet room. No music. No on-screen text, no subtitles, no logos.
+Sophie speaks with the voice and accent from her @Audio reference, warm, with a clearly audible Bavarian German accent. She pronounces every line exactly as spelled. All dialogue is in German.
+```
 
-Sind die beiden bis zum 02.01. nicht online, entfallen Teil 6 und 7. Der Rückblick dauert dann knapp 6 Minuten. In Teil 8 heißt es „Es waren sechs.“
+**Prüfen nach dem Dreh:** Gesicht, Haare und Jacke wie Referenz, zwei Hände, Lippen passen zum Ton, beide Sätze vollständig und bayerisch. Klingt sie anders als die Erzählung, wird ihre Stimme mit Speech-to-Speech angeglichen.
 
 ## Produktion
 
 | Posten | Menge | Kosten (Listenpreis) |
 | --- | --- | --- |
-| Neue Muse-Clips | keine | 0 $ |
-| Folien und Diagramme | komplett im Render | 0 $ |
-| Bilder für Folien (Muse Image 2) | höchstens 5 | 0,05 $ |
-| Sophies Stimme | rund 3.200 Zeichen, mit Wiederholungen rund 4.200 | im ElevenLabs-Abo |
+| Neuer Muse-Clip Sophie | 8 s, ein Take im Querformat | 0,64 $ (bis 01.01.2027 mit Rabatt 0,32 $), mit einem Nachdreh höchstens 1,28 $ |
+| Vier Folien | komplett im Render | 0 $ |
+| Sophies Stimme | rund 1.800 Zeichen, mit Wiederholungen rund 2.300 | im ElevenLabs-Abo |
 
-Die Folien sehen absichtlich nach schlechter Firmenpräsentation aus, wie Folie 81 in F004. Sie bewegen sich ständig leicht: Zoom, Pfeile, Häkchen, Mauszeiger. Kein Standbild länger als 4 Sekunden.
+- Kein Bild steht länger als 3 Sekunden still. Musik leise unter der Erzählung, sie stoppt kurz vor jeder Pointe.
 
 ## Veröffentlichung
 
-- **Titel:** „Tims Fettnäpfchen im Dezember: Er hat Folien gemacht. 😬“
-- **Thumbnail-Idee:** Tims eingefrorenes Grinsen neben dem Tortendiagramm „Wer war schuld?“, Text „ICH NICHT.“
-- **Angepinnter Kommentar:** „Fettnapf des Monats? 1 Zug, 2 Duschgel, 3 Teamchat, 4 Umzug, 5 Generalprobe, 6 Beamer“ (ohne F008/F009 nur 1 bis 4)
-- **Beschreibung:** Kapitelmarken je Folge, dann „Frei erfundene Geschichten. Video, Stimmen und Figuren mit KI erstellt.“
+- **Titel (Test mit drei Fassungen):**
+  1. „Mein Freund übt alles. Leider mit den Falschen.“
+  2. „So peinlich sind wir zusammengekommen“
+  3. „Er hat mir seine Liebe gestanden. Ich war nicht dabei.“
+- **Thumbnail (drei Fassungen, kaum Text):**
+  1. Tim kniet vor Jonas mit Perücke, Text „DAS BIN NICHT ICH.“
+  2. Sophie groß mit hochgezogener Augenbraue, dahinter unscharf Tim und Jonas.
+  3. Tim mit Tulpen und Hemd zwischen Umzugskisten, Text „EIN DATE?“
+- **Angepinnter Kommentar:** „Wie seid ihr zusammengekommen? Die peinlichste Geschichte gewinnt.“
+- **Beschreibung:** ein Satz zur Geschichte, Kapitelmarken ohne Pointen, dann „Frei erfundene Geschichte. Video, Stimmen und Figuren mit KI erstellt.“
+- **Verlinken:** nach der Veröffentlichung in den vier Shorts als „Ähnliches Video“ eintragen, Playlist für die Langvideos, Endkarte auf die Playlist.
 - **KI-Kennzeichnung:** `contains_synthetic_media: true`
-
-## Checks
-
-| Check | Ergebnis |
-| --- | --- |
-| Eigenanteil | Etwa die Hälfte neu (rund 3:50 Sprechzeit): Erzählung, Folien, eigener roter Faden. Keine reine Aneinanderreihung. |
-| Leitplanken | Niemand wird bloßgestellt. Sophie zieht Tim auf und mag ihn hörbar. Kein Witz über Dialekt oder Herkunft. |
-| Anschluss | Teil 6 und 7 setzen voraus, dass F008 vor F009 gelaufen ist. |
-| Verständlich ohne Vorwissen | Jede Folge wird in zwei Sätzen eingeführt, der Twist aber nicht verraten. |
