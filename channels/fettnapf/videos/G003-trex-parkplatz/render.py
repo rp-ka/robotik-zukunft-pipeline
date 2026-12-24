@@ -4,9 +4,11 @@
 zeiten.json (optional) korrigiert von Hand: {"schnitt": {"2": [[0, 6]]}, "worte": {"3": [[start, ende], ...]}, "muenze": 6.5}
 "schnitt" sind die behaltenen Bereiche eines Clips, optional mit Tempo ([1.9, 4.3, 2.2] = 2,2-fach, kürzt Stille ohne Bildsprung), "worte" die Zeilen in Reihenfolge, "muenze" Sekunde des Einwurfs in Clip 3 (das Klappern aus dem Clip wird dort angehoben).
 "flicken" ersetzt Ton: {"1": [[von, bis, quelle]]} legt ab "quelle" gleich langen Raumton über von..bis (Clip 1: überzähliges „Zwei“).
+Mit --stimme <name> ersetzt die neue Sprachaufnahme aus stimme/<name>/ (siehe stimme.py) Bergers Clip-Ton, Ausgabe render_<name>.mp4.
 "winseln" [von, bis] aus Clip 3 erklingt zusätzlich, etwas tiefer, als Tonbrücke über den Schnitt 2 auf 3.
 """
-import json, pathlib, subprocess
+import json, pathlib, subprocess, sys, wave
+import numpy as np
 from PIL import Image, ImageDraw, ImageEnhance, ImageFilter, ImageFont
 HERE = pathlib.Path(__file__).resolve().parent
 C = HERE / "clips"; TMP = HERE / "render_tmp"; TMP.mkdir(exist_ok=True)
@@ -25,6 +27,13 @@ SCHILD, SCHILD_Y = "Dr. Berger · Ordnungsamt", 1500
 GAG, GAG_X, GAG_Y = (0.8, 2.5), -290, 330  # „KOMMT NICHT RAN.“ in Clip 3, dreizeilig links auf dem Rumpf, nicht auf dem Kopf
 NAH = (0.55, 1.3, 0.48, 0.58)  # Clip 3: nah bis, aufgezogen ab (Sekunden im ersten Schnittbereich), Mitte des Ausschnitts
 T = json.loads((HERE / "zeiten.json").read_text(encoding="utf-8")) if (HERE / "zeiten.json").exists() else {}
+STIMME = sys.argv[sys.argv.index("--stimme") + 1] if "--stimme" in sys.argv else None
+# Neue Stimme: Satz -> (Clip, Mund beginnt, Mund endet); Clip-Ton weg in (von, bis), gefüllt mit Raumton aus (von, bis)
+EINSATZ = [(1, 2.5, 2.95), (1, 3.78, 5.0), (1, 5.8, 6.95), (2, 2.56, 4.16), (3, 2.72, 3.45), (3, 6.66, 7.66), (3, 8.22, 9.45)]
+STILLE = {1: [(2.3, 3.3, 5.2, 5.7), (3.7, 5.18, 5.2, 5.7), (5.74, 7.0, 5.2, 5.7)], 2: [(2.35, 4.4, 4.5, 5.3)], 3: [(2.62, 3.75, 3.8, 4.4), (6.5, 7.8, 3.8, 4.4), (8.1, 10.0, 3.8, 4.4)]}
+if STIMME:  # das überzählige Wort in Clip 1 wird zum „So.“, deshalb dort kaum noch beschleunigt
+    LINES[1][0] = "So. " + LINES[1][0]
+    T["schnitt"]["1"] = [[0, 1.0], [1.0, 2.4, 1.6], [2.4, 3.7, 1.35], [3.7, 7.0]]; T["flicken"] = {}
 KEEP = {n: [(*x, 1.0)[:3] for x in T.get("schnitt", {}).get(str(n), [[0, LEN[n]]])] for n in LEN}  # (von, bis, Tempo)
 
 
@@ -105,6 +114,19 @@ def to_out(n, t):
 
 
 TOTAL = sum((b - a) / v for n in KEEP for a, b, v in KEEP[n])
+saetze = []  # (Datei, Beginn im Video, Tempo, Verstärkung)
+if STIMME:
+    ton = []
+    for i in range(len(EINSATZ)):
+        with wave.open(str(HERE / "stimme" / STIMME / f"z{i}.wav")) as w:
+            ton.append((np.frombuffer(w.readframes(w.getnframes()), np.int16) / 32768, w.getframerate()))
+    alles = np.concatenate([x for x, _ in ton]); laut = 10 ** (-17 / 20) / np.sqrt(np.mean(alles[np.abs(alles) > 0.01] ** 2))
+    enden = []
+    for i, (n, a, b) in enumerate(EINSATZ):
+        dauer = len(ton[i][0]) / ton[i][1]; tempo = min(1.3, max(0.85, dauer / (b - a)))
+        saetze.append((HERE / "stimme" / STIMME / f"z{i}.wav", to_out(n, a), tempo, laut)); enden.append(a + dauer / tempo)
+        print(f"Satz {i}: {dauer:.2f} s, Mund {b-a:.2f} s, Tempo {tempo:.2f}, endet {a + dauer / tempo:.2f} statt {b:.2f}")
+    T["worte"] = {"1": [[EINSATZ[0][1], enden[1]], [EINSATZ[2][1], enden[2]]], "2": [[EINSATZ[3][1], enden[3]]], "3": [[EINSATZ[i][1], enden[i]] for i in (4, 5, 6)]}
 # 1. Grundspur
 fc, tags, atags, k = [], "", "", 0
 fc.append(f"[0:v]scale={W}:{H}:flags=lanczos[c1];[c1][{len(KEEP)}:v]overlay=eof_action=pass,split={len(KEEP[1])}" + "".join(f"[h{j}]" for j in range(len(KEEP[1]))))
@@ -115,6 +137,12 @@ for n in KEEP:
         fc.append(f"[p{n}{j}]volume=0:enable='between(t,{a},{b})'[pm{n}{j}]")
         fc.append(f"[r{n}{j}]atrim={von}:{von+b-a},asetpts=PTS-STARTPTS,adelay={int(a*1000)}:all=1[rd{n}{j}]")
         fc.append(f"[pm{n}{j}][rd{n}{j}]amix=inputs=2:duration=first:normalize=0[f{n}{j}]"); q = f"[f{n}{j}]"
+    for j, (a, b, r0, r1) in enumerate(STILLE[n] if STIMME else []):
+        fc.append(f"{q}aresample=48000,aformat=channel_layouts=stereo,asplit[sp{n}{j}][sr{n}{j}]")
+        fc.append(f"[sp{n}{j}]volume=0:enable='between(t,{a},{b})'[sm{n}{j}]")
+        fc.append(f"[sr{n}{j}]atrim={r0}:{r1},asetpts=PTS-STARTPTS,asplit[va{n}{j}][vb{n}{j}];[vb{n}{j}]areverse[vc{n}{j}];[va{n}{j}][vc{n}{j}]concat=v=0:a=1,"
+                  f"aloop=loop=-1:size={int((r1-r0)*96000)},atrim=0:{b-a},asetpts=PTS-STARTPTS,adelay={int(a*1000)}:all=1[sd{n}{j}]")
+        fc.append(f"[sm{n}{j}][sd{n}{j}]amix=inputs=2:duration=first:normalize=0[sf{n}{j}]"); q = f"[sf{n}{j}]"
     if n == 3 and "muenze" in T:
         fc.append(f"{q}volume=2.5:enable='between(t,{T['muenze']-0.03},{T['muenze']+0.3})'[mz]"); q = "[mz]"
     fc.append(f"{q}asplit={len(KEEP[n])}" + "".join(f"[t{k+j}]" for j in range(len(KEEP[n]))))
@@ -138,7 +166,10 @@ fc.append(f"anoisesrc=c=brown:a=0.03:r=48000:d={TOTAL},lowpass=f=900,aformat=cha
 wa, wb = T.get("winseln", [0, 0.05])
 wt = int((sum((b - a) / v for n in (1, 2) for a, b, v in KEEP[n]) - 0.25) * 1000)
 fc.append(f"[2:a]atrim={wa}:{wb},asetpts=PTS-STARTPTS,aresample=48000,asetrate=43200,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.05,volume=2,adelay={wt}:all=1[wins]")
-fc.append("[mix0][raum][wins]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
+erste_stimme = len(KEEP) + 1
+for i, (p, ab, tempo, laut) in enumerate(saetze):  # leichter Nachhall wie draußen vor den Häusern
+    fc.append(f"[{erste_stimme+i}:a]atempo={tempo:.3f},volume={laut:.3f},highpass=f=90,aecho=0.9:0.9:31|57:0.10|0.05,aresample=48000,aformat=channel_layouts=stereo,adelay={int(ab*1000)}:all=1[z{i}]")
+fc.append("[mix0][raum][wins]" + "".join(f"[z{i}]" for i in range(len(saetze))) + f"amix=inputs={3+len(saetze)}:duration=first:normalize=0,loudnorm=I=-14.5:TP=-1.5:LRA=11,aresample=48000[aout]")
 # 2. Einblendungen: (png, y, start, ende)
 subs = []
 for n, lines in LINES.items():
@@ -149,8 +180,8 @@ for n, lines in LINES.items():
         subs.append((text_png(f"sub{n}{i}", parts, 76, 760 if n == 3 else 880), SUB_Y[n], to_out(n, s), to_out(n, min(e + 0.4, nxt - 0.03, LEN[n]))))
 subs.append((text_png("schild", [(SCHILD, "white")], 46), SCHILD_Y, HOOK_END, to_out(1, LEN[1])))
 subs.append((text_png("gag", [("KOMMT NICHT RAN.", RED)], 100, 420), GAG_Y, to_out(3, GAG[0]), to_out(3, GAG[1])))
-inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")] + ["-framerate", "24", "-i", hecke()]
-last, idx = "[base]", len(KEEP) + 1
+inputs = [x for n in KEEP for x in ("-i", C / f"clip{n}.mp4")] + ["-framerate", "24", "-i", hecke()] + [x for z in saetze for x in ("-i", z[0])]
+last, idx = "[base]", len(KEEP) + 1 + len(saetze)
 for i, (p, y, a, b) in enumerate(subs):
     x = GAG_X if p.stem == "gag" else 0
     inputs += ["-loop", "1", "-framerate", "30", "-t", f"{TOTAL:.2f}", "-i", p]
@@ -161,7 +192,7 @@ inputs += ["-loop", "1", "-framerate", "30", "-t", "3", "-i", text_png("hook", H
 fc.append(f"[{idx}:v]scale=w='trunc({W}*(1+0.12*max(0,1-t/0.25))/2)*2':h=-2:eval=frame[hk]")
 fc.append(f"{last}[hk]overlay=x='(W-w)/2{HOOK_X:+d}':y=230:eval=frame:enable='lt(t,{HOOK_END})'[h1]")
 fc.append(f"[h1][{idx+1}:v]overlay={HOOK_X}:150:enable='lt(t,{HOOK_END})'[vout]")
-out = HERE / "render.mp4"
+out = HERE / (f"render_{STIMME}.mp4" if STIMME else "render.mp4")
 run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", f"{TOTAL:.2f}",
      "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", out])
 print("Fertig:", out, f"{TOTAL:.1f} s")
