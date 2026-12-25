@@ -69,3 +69,7 @@ ElevenLabs Voice Library, eleven_v3, `language_code` de, ohne Tags, Standardeins
 | Zenturio | 2 (gewählt) | Frederick - Deep and Historical | `uVKHymY7OYMd6OailpG5` | 8,2 s | 88 Hz | alle Sätze vollständig |
 
 Dateien: `gaeste/junge_voice.mp3` (Pegel um 8 dB angehoben, mit Limiter), `gaeste/zenturio_voice.mp3` (unverändert). Milly Maple ist in der Library als junge weibliche Figurenstimme geführt. Frederick kostet laut Library den doppelten Zeichensatz. Verbrauch der vier Proben: 434 Zeichen Text, 219 berechnete Credits.
+
+## Dr. Berger in G003 (25.12.2026)
+
+RP hat „Viktoria“ gewählt (`jhIIBq3by2TfwALvg97s`, Hochdeutsch, Modell `eleven_v4`), statt der Stimme aus dem Muse-Clip, die gelangweilt und unnatürlich klang. Regie je Satz steht in `videos/G003-trex-parkplatz/stimme.py`, Schnitt in `stimme_schnitt.py`. Gilt bisher nur für G003; für andere Folgen vorher RP fragen.
